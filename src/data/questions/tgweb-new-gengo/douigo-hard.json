@@ -1,0 +1,1190 @@
+[
+ {
+  "id": "tng-douigoh-001",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「逐次」と最も意味が近い語はどれか。",
+  "choices": [
+   "瑕疵",
+   "推移",
+   "手段",
+   "欠陥",
+   "順次"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「逐次」「順次」は、どれも「順を追って次々に」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-002",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「順次」と最も意味が近い語はどれか。",
+  "choices": [
+   "逐次",
+   "達成",
+   "一生",
+   "価格",
+   "完遂"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「逐次」「順次」は、どれも「順を追って次々に」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-003",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「漸次」と最も意味が近い語はどれか。",
+  "choices": [
+   "希少",
+   "徐々",
+   "推量",
+   "案外",
+   "解任"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「漸次」「徐々」は、どれも「少しずつ、だんだんと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-004",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「徐々」と最も意味が近い語はどれか。",
+  "choices": [
+   "漸次",
+   "懇意",
+   "追憶",
+   "督促",
+   "出版"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「漸次」「徐々」は、どれも「少しずつ、だんだんと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-005",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「嘱望」と最も意味が近い語はどれか。",
+  "choices": [
+   "凡庸",
+   "解任",
+   "刹那",
+   "腐心",
+   "期待"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「嘱望」「期待」は、どれも「将来に望みをかけること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-006",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「期待」と最も意味が近い語はどれか。",
+  "choices": [
+   "催促",
+   "回顧",
+   "外観",
+   "緻密",
+   "嘱望"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「嘱望」「期待」は、どれも「将来に望みをかけること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-007",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「看過」と最も意味が近い語はどれか。",
+  "choices": [
+   "黙認",
+   "短所",
+   "啓蒙",
+   "切迫",
+   "堅実"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「看過」「黙認」は、どれも「見ていながら、そのままにしておくこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-008",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「黙認」と最も意味が近い語はどれか。",
+  "choices": [
+   "不意",
+   "是認",
+   "緻密",
+   "看過",
+   "抜群"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「看過」「黙認」は、どれも「見ていながら、そのままにしておくこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-009",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「瑕疵」と最も意味が近い語はどれか。",
+  "choices": [
+   "大切",
+   "欠陥",
+   "機知",
+   "傑作",
+   "無口"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「瑕疵」「欠陥」は、どれも「きず、欠点」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-010",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「欠陥」と最も意味が近い語はどれか。",
+  "choices": [
+   "一掃",
+   "凡庸",
+   "払拭",
+   "瑕疵",
+   "経験"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「瑕疵」「欠陥」は、どれも「きず、欠点」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-011",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「払拭」と最も意味が近い語はどれか。",
+  "choices": [
+   "一掃",
+   "一瞥",
+   "進歩",
+   "刹那",
+   "詳細"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「払拭」「一掃」は、どれも「すっかり取り除くこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-012",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「一掃」と最も意味が近い語はどれか。",
+  "choices": [
+   "価格",
+   "明白",
+   "努力",
+   "払拭",
+   "突然"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「払拭」「一掃」は、どれも「すっかり取り除くこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-013",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「逼迫」と最も意味が近い語はどれか。",
+  "choices": [
+   "黙認",
+   "切迫",
+   "生涯",
+   "貢献",
+   "逐次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「逼迫」「切迫」は、どれも「事態がさしせまること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-014",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「切迫」と最も意味が近い語はどれか。",
+  "choices": [
+   "興味",
+   "黙認",
+   "吐露",
+   "逼迫",
+   "手腕"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「逼迫」「切迫」は、どれも「事態がさしせまること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-015",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「斟酌」と最も意味が近い語はどれか。",
+  "choices": [
+   "固執",
+   "逼迫",
+   "将来",
+   "考慮",
+   "委嘱"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「斟酌」「考慮」は、どれも「事情をくみ取って考えに入れること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-016",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「考慮」と最も意味が近い語はどれか。",
+  "choices": [
+   "支度",
+   "逐次",
+   "承知",
+   "歴然",
+   "斟酌"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「斟酌」「考慮」は、どれも「事情をくみ取って考えに入れること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-017",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「懸念」と最も意味が近い語はどれか。",
+  "choices": [
+   "措置",
+   "黙認",
+   "追憶",
+   "危惧",
+   "欠乏"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「懸念」「危惧」は、どれも「気にかかって不安に思うこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-018",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「危惧」と最も意味が近い語はどれか。",
+  "choices": [
+   "順次",
+   "苦心",
+   "懸念",
+   "着実",
+   "綿密"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「懸念」「危惧」は、どれも「気にかかって不安に思うこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-019",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「踏襲」と最も意味が近い語はどれか。",
+  "choices": [
+   "粗雑",
+   "落胆",
+   "錯誤",
+   "継承",
+   "体験"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「踏襲」「継承」は、どれも「それまでのやり方を受け継ぐこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-020",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「継承」と最も意味が近い語はどれか。",
+  "choices": [
+   "用心",
+   "成就",
+   "加盟",
+   "踏襲",
+   "緻密"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「踏襲」「継承」は、どれも「それまでのやり方を受け継ぐこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-021",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「稀有」と最も意味が近い語はどれか。",
+  "choices": [
+   "一瞥",
+   "委細",
+   "冷淡",
+   "一見",
+   "希少"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「稀有」「希少」は、どれも「めったにないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-022",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「希少」と最も意味が近い語はどれか。",
+  "choices": [
+   "公表",
+   "稀有",
+   "名作",
+   "決意",
+   "変遷"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「稀有」「希少」は、どれも「めったにないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-023",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「頓挫」と最も意味が近い語はどれか。",
+  "choices": [
+   "挫折",
+   "不足",
+   "経験",
+   "指図",
+   "弁明"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「頓挫」「挫折」は、どれも「途中で行き詰まってだめになること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-024",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「挫折」と最も意味が近い語はどれか。",
+  "choices": [
+   "向上",
+   "変遷",
+   "傑出",
+   "頓挫",
+   "敏捷"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「頓挫」「挫折」は、どれも「途中で行き詰まってだめになること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-025",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「未曾有」と最も意味が近い語はどれか。",
+  "choices": [
+   "催促",
+   "進歩",
+   "模範",
+   "空前",
+   "虚構"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「未曾有」「空前」は、どれも「これまでに一度もなかったこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-026",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「空前」と最も意味が近い語はどれか。",
+  "choices": [
+   "頒布",
+   "催促",
+   "切迫",
+   "努力",
+   "未曾有"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「未曾有」「空前」は、どれも「これまでに一度もなかったこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-027",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「啓発」と最も意味が近い語はどれか。",
+  "choices": [
+   "親密",
+   "短所",
+   "啓蒙",
+   "一掃",
+   "凡庸"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「啓発」「啓蒙」は、どれも「人々に知識を与え、理解を深めさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-028",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「啓蒙」と最も意味が近い語はどれか。",
+  "choices": [
+   "貯金",
+   "落胆",
+   "体験",
+   "啓発",
+   "大切"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「啓発」「啓蒙」は、どれも「人々に知識を与え、理解を深めさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-029",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「逡巡」と最も意味が近い語はどれか。",
+  "choices": [
+   "体験",
+   "天然",
+   "値段",
+   "躊躇",
+   "経験"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「逡巡」「躊躇」は、どれも「ためらうこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-030",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「躊躇」と最も意味が近い語はどれか。",
+  "choices": [
+   "寄与",
+   "期待",
+   "同意",
+   "瞬間",
+   "逡巡"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「逡巡」「躊躇」は、どれも「ためらうこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-031",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「拘泥」と最も意味が近い語はどれか。",
+  "choices": [
+   "固執",
+   "賛成",
+   "倹約",
+   "斟酌",
+   "徐々"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「拘泥」「固執」は、どれも「こだわって離れないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-032",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「固執」と最も意味が近い語はどれか。",
+  "choices": [
+   "処置",
+   "逐次",
+   "看病",
+   "拘泥",
+   "決心"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「拘泥」「固執」は、どれも「こだわって離れないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-033",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「貫徹」と最も意味が近い語はどれか。",
+  "choices": [
+   "沈着",
+   "大切",
+   "完遂",
+   "刊行",
+   "寄与"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「貫徹」「完遂」は、どれも「最後までやり通すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-034",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「完遂」と最も意味が近い語はどれか。",
+  "choices": [
+   "秀逸",
+   "委細",
+   "達成",
+   "貫徹",
+   "生涯"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「貫徹」「完遂」は、どれも「最後までやり通すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-035",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「披瀝」と最も意味が近い語はどれか。",
+  "choices": [
+   "貫徹",
+   "加盟",
+   "吐露",
+   "簡単",
+   "委細"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「披瀝」「吐露」は、どれも「心の中を包み隠さず打ち明けること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-036",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「吐露」と最も意味が近い語はどれか。",
+  "choices": [
+   "委細",
+   "是認",
+   "瑣末",
+   "披瀝",
+   "躊躇"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「披瀝」「吐露」は、どれも「心の中を包み隠さず打ち明けること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-037",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「杜撰」と最も意味が近い語はどれか。",
+  "choices": [
+   "看過",
+   "敏捷",
+   "粗雑",
+   "命令",
+   "傑出"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「杜撰」「粗雑」は、どれも「いいかげんで手落ちが多いこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-038",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「粗雑」と最も意味が近い語はどれか。",
+  "choices": [
+   "杜撰",
+   "決心",
+   "秀逸",
+   "寡黙",
+   "踏襲"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「杜撰」「粗雑」は、どれも「いいかげんで手落ちが多いこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-039",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「瑣末」と最も意味が近い語はどれか。",
+  "choices": [
+   "力量",
+   "是認",
+   "払拭",
+   "機知",
+   "些細"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「瑣末」「些細」は、どれも「取るに足りない小さなこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-040",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「些細」と最も意味が近い語はどれか。",
+  "choices": [
+   "瑣末",
+   "関心",
+   "決心",
+   "沈着",
+   "発表"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「瑣末」「些細」は、どれも「取るに足りない小さなこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-041",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「卑近」と最も意味が近い語はどれか。",
+  "choices": [
+   "身近",
+   "公表",
+   "稀有",
+   "欠陥",
+   "歴然"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「卑近」「身近」は、どれも「身の回りにあって、ありふれていること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-042",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「身近」と最も意味が近い語はどれか。",
+  "choices": [
+   "平凡",
+   "卑近",
+   "肯定",
+   "凡庸",
+   "懇意"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「卑近」「身近」は、どれも「身の回りにあって、ありふれていること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-043",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「敏捷」と最も意味が近い語はどれか。",
+  "choices": [
+   "平凡",
+   "落胆",
+   "興味",
+   "関心",
+   "機敏"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「敏捷」「機敏」は、どれも「動作や判断がすばやいこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-044",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「機敏」と最も意味が近い語はどれか。",
+  "choices": [
+   "敏捷",
+   "名作",
+   "踏襲",
+   "秀逸",
+   "興味"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「敏捷」「機敏」は、どれも「動作や判断がすばやいこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-045",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「懇意」と最も意味が近い語はどれか。",
+  "choices": [
+   "名作",
+   "身近",
+   "躊躇",
+   "発表",
+   "親密"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「懇意」「親密」は、どれも「親しく付き合っていること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-046",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「親密」と最も意味が近い語はどれか。",
+  "choices": [
+   "期待",
+   "一掃",
+   "介抱",
+   "懇意",
+   "披瀝"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「懇意」「親密」は、どれも「親しく付き合っていること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-047",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「回顧」と最も意味が近い語はどれか。",
+  "choices": [
+   "永遠",
+   "追憶",
+   "変遷",
+   "永久",
+   "用意"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「回顧」「追憶」は、どれも「過去を思い返すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-048",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「追憶」と最も意味が近い語はどれか。",
+  "choices": [
+   "達成",
+   "警戒",
+   "回顧",
+   "明白",
+   "傑作"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「回顧」「追憶」は、どれも「過去を思い返すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-049",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「頒布」と最も意味が近い語はどれか。",
+  "choices": [
+   "一生",
+   "吐露",
+   "配布",
+   "経験",
+   "決心"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「頒布」「配布」は、どれも「広く配ること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-050",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「配布」と最も意味が近い語はどれか。",
+  "choices": [
+   "杜撰",
+   "貫徹",
+   "頒布",
+   "是認",
+   "出版"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「頒布」「配布」は、どれも「広く配ること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-051",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「督促」と最も意味が近い語はどれか。",
+  "choices": [
+   "披瀝",
+   "突然",
+   "永遠",
+   "催促",
+   "自然"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「督促」「催促」は、どれも「早くするように促すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-052",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「催促」と最も意味が近い語はどれか。",
+  "choices": [
+   "節約",
+   "督促",
+   "方法",
+   "名作",
+   "吐露"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「督促」「催促」は、どれも「早くするように促すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-053",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「罷免」と最も意味が近い語はどれか。",
+  "choices": [
+   "配布",
+   "抜群",
+   "熟知",
+   "互角",
+   "解任"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「罷免」「解任」は、どれも「職をやめさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-054",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「解任」と最も意味が近い語はどれか。",
+  "choices": [
+   "出版",
+   "本音",
+   "賛成",
+   "罷免",
+   "重要"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「罷免」「解任」は、どれも「職をやめさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-055",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「委嘱」と最も意味が近い語はどれか。",
+  "choices": [
+   "失望",
+   "挫折",
+   "依頼",
+   "返答",
+   "粗雑"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「委嘱」「依頼」は、どれも「仕事を人に頼んで任せること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-056",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「依頼」と最も意味が近い語はどれか。",
+  "choices": [
+   "消息",
+   "委嘱",
+   "切迫",
+   "架空",
+   "本音"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「委嘱」「依頼」は、どれも「仕事を人に頼んで任せること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-057",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「誤謬」と最も意味が近い語はどれか。",
+  "choices": [
+   "発表",
+   "錯誤",
+   "瑕疵",
+   "意外",
+   "漸次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「誤謬」「錯誤」は、どれも「考えや知識の誤り」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-058",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「錯誤」と最も意味が近い語はどれか。",
+  "choices": [
+   "永遠",
+   "賛成",
+   "自然",
+   "出版",
+   "誤謬"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「誤謬」「錯誤」は、どれも「考えや知識の誤り」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-059",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「一瞥」と最も意味が近い語はどれか。",
+  "choices": [
+   "漸次",
+   "逡巡",
+   "払拭",
+   "粗雑",
+   "一見"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「一瞥」「一見」は、どれも「ちらっと見ること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-060",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「一見」と最も意味が近い語はどれか。",
+  "choices": [
+   "力量",
+   "委嘱",
+   "一瞥",
+   "消息",
+   "値段"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「一瞥」「一見」は、どれも「ちらっと見ること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-061",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「刹那」と最も意味が近い語はどれか。",
+  "choices": [
+   "配布",
+   "瞬間",
+   "委嘱",
+   "凡庸",
+   "本音"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「刹那」「瞬間」は、どれも「きわめて短い時間」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-062",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「瞬間」と最も意味が近い語はどれか。",
+  "choices": [
+   "一掃",
+   "刹那",
+   "外見",
+   "傑作",
+   "粗雑"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「刹那」「瞬間」は、どれも「きわめて短い時間」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-063",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「凡庸」と最も意味が近い語はどれか。",
+  "choices": [
+   "平凡",
+   "瞬間",
+   "倹約",
+   "外観",
+   "本音"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「凡庸」「平凡」は、どれも「ありふれていて、特に優れたところがないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-064",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「平凡」と最も意味が近い語はどれか。",
+  "choices": [
+   "配布",
+   "力量",
+   "凡庸",
+   "不足",
+   "一生"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「凡庸」「平凡」は、どれも「ありふれていて、特に優れたところがないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-065",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「傑出」と最も意味が近い語はどれか。",
+  "choices": [
+   "短所",
+   "簡単",
+   "秀逸",
+   "瑣末",
+   "欠陥"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「傑出」「秀逸」は、どれも「ほかより特に優れていること」という意味です。"
+ },
+ {
+  "id": "tng-douigoh-066",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「秀逸」と最も意味が近い語はどれか。",
+  "choices": [
+   "重要",
+   "弁明",
+   "一生",
+   "空前",
+   "傑出"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「傑出」「秀逸」は、どれも「ほかより特に優れていること」という意味です。"
+ }
+]

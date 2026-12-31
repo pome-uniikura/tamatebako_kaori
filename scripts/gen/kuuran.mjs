@@ -192,9 +192,98 @@ function scale(rng) {
   };
 }
 
-const RULES = { product, linear, ratio, growth, work, scale };
 
-export function genKuuran(rng, { count, id, domain, weights }) {
+/** 料金 = 基本料金 + 単価 A × 量 A + 単価 B × 量 B（2 つの量で決まる） */
+function twoVar(rng) {
+  const ctx = rng.pick([
+    { title: '携帯電話の利用状況と料金', a: '通話（分）', b: 'データ（GB）', y: '月額料金（円）', ua: [10, 40], ub: [150, 600], base: [900, 2500], ar: [20, 180], br: [1, 20], noise: '契約年数（年）' },
+    { title: '配送の距離・重さと運賃', a: '距離（km）', b: '重さ（kg）', y: '運賃（円）', ua: [30, 90], ub: [20, 80], base: [500, 1500], ar: [5, 80], br: [2, 30], noise: '箱の数（個）' },
+    { title: 'イベント会場の利用時間・人数と使用料', a: '利用時間（時間）', b: '参加人数（人）', y: '使用料（円）', ua: [1500, 4000], ub: [100, 300], base: [5000, 15000], ar: [2, 9], br: [20, 150], noise: '机の数（台）' },
+  ]);
+  const ua = Math.round(rng.int(ctx.ua[0], ctx.ua[1]) / 5) * 5;
+  const ub = Math.round(rng.int(ctx.ub[0], ctx.ub[1]) / 5) * 5;
+  const base = Math.round(rng.int(ctx.base[0], ctx.base[1]) / 10) * 10;
+  // 1 行目と 2 行目は B が同じ、1 行目と 3 行目は A が同じ（そこから単価がわかる）
+  const a1 = rng.int(ctx.ar[0], ctx.ar[1]);
+  const b1 = rng.int(ctx.br[0], ctx.br[1]);
+  let a2 = rng.int(ctx.ar[0], ctx.ar[1]);
+  if (a2 === a1) a2 = a1 + 1;
+  let b3 = rng.int(ctx.br[0], ctx.br[1]);
+  if (b3 === b1) b3 = b1 + 1;
+  const rows = [
+    [a1, b1],
+    [a2, b1],
+    [a1, b3],
+    [rng.int(ctx.ar[0], ctx.ar[1]), rng.int(ctx.br[0], ctx.br[1])],
+    [rng.int(ctx.ar[0], ctx.ar[1]), rng.int(ctx.br[0], ctx.br[1])],
+  ];
+  const ys = rows.map(([a, b]) => base + ua * a + ub * b);
+  const order = rng.shuffle([0, 1, 2, 3, 4]);
+  const r = order.indexOf(rng.pick([3, 4]));
+  const names = ['ア', 'イ', 'ウ', 'エ', 'オ'];
+  const shown = order.map((k) => ({ a: rows[k][0], b: rows[k][1], y: ys[k] }));
+  const p1 = names[order.indexOf(0)];
+  const p2 = names[order.indexOf(1)];
+  const p3 = names[order.indexOf(2)];
+  const x = shown[r];
+  return {
+    figure: {
+      kind: 'table',
+      title: ctx.title,
+      head: ['', ctx.a, ctx.b, ctx.y, ctx.noise],
+      rows: shown.map((v, i) => [names[i], comma(v.a), comma(v.b), i === r ? Q : comma(v.y), rng.int(1, 12)]),
+    },
+    question: `表の ${Q} に入る数値として最も近いものはどれか。`,
+    correct: x.y,
+    extra: [x.y - base, (ys[0] / (a1 + b1)) * (x.a + x.b)],
+    step: 0.06,
+    explanation: `${ctx.y.replace(/（.*）/, '')}は「基本の額 + ${ctx.a.replace(/（.*）/, '')} × 単価 + ${ctx.b.replace(/（.*）/, '')} × 単価」で決まっています。\n${p1}と${p2}は${ctx.b.replace(/（.*）/, '')}が同じなので、差から ${ctx.a.replace(/（.*）/, '')} 1 あたり ${comma(Math.abs(ys[1] - ys[0]))} ÷ ${Math.abs(a2 - a1)} = ${comma(ua)}\n${p1}と${p3}は${ctx.a.replace(/（.*）/, '')}が同じなので、${ctx.b.replace(/（.*）/, '')} 1 あたり ${comma(Math.abs(ys[2] - ys[0]))} ÷ ${Math.abs(b3 - b1)} = ${comma(ub)}\n基本の額 = ${comma(ys[0])} − ${comma(ua)} × ${a1} − ${comma(ub)} × ${b1} = ${comma(base)}\n${names[r]}: ${comma(base)} + ${comma(ua)} × ${x.a} + ${comma(ub)} × ${x.b} = ${comma(x.y)}\n${ctx.noise.replace(/（.*）/, '')}は関係しません。片方の量だけが違う 2 行を探すのがコツです。`,
+  };
+}
+
+/** 売上 = 来店客数 × 購入率 × 客単価（3 つの掛け算、% の列あり） */
+function threeFactor(rng) {
+  const names = ['A 店', 'B 店', 'C 店', 'D 店', 'E 店'];
+  const rows = names.map(() => {
+    const n = rng.int(8, 60) * 50;
+    const rate = rng.pick([20, 24, 25, 30, 32, 35, 40, 45, 48, 50, 60]);
+    const p = rng.int(40, 300) * 10;
+    return { n, rate, p, s: (n * rate * p) / 100 / 1000 };
+  });
+  for (const x of rows) while (!Number.isInteger(x.s)) {
+    x.n += 50;
+    x.s = (x.n * x.rate * x.p) / 100 / 1000;
+  }
+  const r = rng.int(0, 4);
+  const ask = rng.pick(['s', 'p', 'n']);
+  const x = rows[r];
+  const ex = rows[(r + 1) % 5];
+  const correct = ask === 's' ? x.s : ask === 'p' ? x.p : x.n;
+  return {
+    figure: {
+      kind: 'table',
+      title: '店舗別の営業データ（1 日）',
+      head: ['店舗', '来店客数（人）', '購入率（%）', '客単価（円）', '売上高（千円）'],
+      rows: rows.map((y, i) => [names[i], i === r && ask === 'n' ? Q : comma(y.n), y.rate, i === r && ask === 'p' ? Q : comma(y.p), i === r && ask === 's' ? Q : comma(y.s)]),
+      note: '購入率は来店客のうち商品を買った人の割合、客単価は買った人 1 人あたりの金額',
+    },
+    question: `表の ${Q} に入る数値として最も近いものはどれか。`,
+    correct,
+    extra: ask === 's' ? [(x.n * x.p) / 1000] : ask === 'p' ? [(x.s * 1000) / x.n] : [(x.s * 1000) / x.p],
+    step: 0.07,
+    explanation: `「来店客数 × 購入率 × 客単価 ÷ 1,000 = 売上高（千円）」の関係です。\n例: ${names[(r + 1) % 5]} ${comma(ex.n)} × ${ex.rate / 100} × ${comma(ex.p)} ÷ 1,000 = ${comma(ex.s)}\n${
+      ask === 's'
+        ? `${names[r]}: ${comma(x.n)} × ${x.rate / 100} × ${comma(x.p)} ÷ 1,000 = ${comma(x.s)}`
+        : ask === 'p'
+          ? `${names[r]}の客単価 = ${comma(x.s)} × 1,000 ÷ (${comma(x.n)} × ${x.rate / 100}) = ${comma(x.p)}`
+          : `${names[r]}の来店客数 = ${comma(x.s)} × 1,000 ÷ (${x.rate / 100} × ${comma(x.p)}) = ${comma(x.n)}`
+    }\n購入率を掛け忘れると、選択肢の中の間違いの値を選んでしまいます。`,
+  };
+}
+
+const RULES = { product, linear, ratio, growth, work, scale, twoVar, threeFactor };
+
+export function genKuuran(rng, { count, id, domain, weights, hard = false }) {
   const bag = Object.entries(weights).flatMap(([k, w]) => Array(w).fill(k));
   const out = [];
   while (out.length < count) {
@@ -209,7 +298,7 @@ export function genKuuran(rng, { count, id, domain, weights }) {
       choices = all.map((v) => comma(v));
       answer = all.indexOf(t.correct);
     } else ({ choices, answer } = spreadChoices(rng, t.correct, { step: t.step ?? 0.12, extra: t.extra ?? [] }));
-    out.push({ id: id(), domain, type: 'single', question: t.question, figure: t.figure, choices, answer: [answer], explanation: t.explanation });
+    out.push({ id: id(), domain, type: 'single', ...(hard ? { hard: true } : {}), question: t.question, figure: t.figure, choices, answer: [answer], explanation: t.explanation });
   }
   return out;
 }

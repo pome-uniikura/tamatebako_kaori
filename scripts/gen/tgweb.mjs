@@ -4,7 +4,7 @@ import { comma } from './lib.mjs';
 const sortNum = (arr) => arr.slice().sort((a, b) => a - b);
 
 /** 数値の選択肢（正解のまわりの整数） */
-function numChoices(rng, correct, spread = [1, 2, 3, 4, 5, 6], n = 5, extra = []) {
+export function numChoices(rng, correct, spread = [1, 2, 3, 4, 5, 6], n = 5, extra = []) {
   const set = new Set([correct]);
   for (const e of rng.shuffle(extra)) if (e > 0 && Number.isInteger(e) && set.size < 3) set.add(e);
   // 正解の位置がかたよらないよう、正解より小さい数の個数をランダムに決める
@@ -29,8 +29,8 @@ function numChoices(rng, correct, spread = [1, 2, 3, 4, 5, 6], n = 5, extra = []
 
 /* ---------- 暗号 ---------- */
 
-const EN_WORDS = ['DOG', 'CAT', 'SUN', 'BOX', 'PEN', 'MAP', 'BIRD', 'FISH', 'TREE', 'BOOK', 'DESK', 'LAMP', 'STAR', 'MOON', 'RAIN', 'SNOW', 'WIND', 'ROSE', 'MILK', 'CAKE', 'SHIP', 'KING', 'GOLD', 'TOWN', 'LAKE', 'HAND', 'BELL', 'CLOCK', 'TRAIN', 'MUSIC', 'PLANT', 'LIGHT', 'WATER'];
-const shiftChar = (c, k) => String.fromCharCode(((c.charCodeAt(0) - 65 + k + 26 * 10) % 26) + 65);
+export const EN_WORDS = ['DOG', 'CAT', 'SUN', 'BOX', 'PEN', 'MAP', 'BIRD', 'FISH', 'TREE', 'BOOK', 'DESK', 'LAMP', 'STAR', 'MOON', 'RAIN', 'SNOW', 'WIND', 'ROSE', 'MILK', 'CAKE', 'SHIP', 'KING', 'GOLD', 'TOWN', 'LAKE', 'HAND', 'BELL', 'CLOCK', 'TRAIN', 'MUSIC', 'PLANT', 'LIGHT', 'WATER'];
+export const shiftChar = (c, k) => String.fromCharCode(((c.charCodeAt(0) - 65 + k + 26 * 10) % 26) + 65);
 const shiftWord = (w, k) => [...w].map((c) => shiftChar(c, k)).join('');
 const posShift = (w, sign = 1) => [...w].map((c, i) => shiftChar(c, sign * (i + 1))).join('');
 
@@ -82,11 +82,11 @@ const GOJUON = [
   ['ら', 'り', 'る', 'れ', 'ろ'],
   ['わ', null, null, null, null],
 ];
-const KANA_POS = new Map();
+export const KANA_POS = new Map();
 GOJUON.forEach((row, r) => row.forEach((k, c) => k && KANA_POS.set(k, [r + 1, c + 1])));
 const JA_WORDS_ALL = ['さくら', 'ねこ', 'いぬ', 'はな', 'そら', 'うみ', 'やま', 'かわ', 'もり', 'ほし', 'つき', 'ゆき', 'あめ', 'かぜ', 'くも', 'とり', 'さかな', 'たまご', 'からす', 'すいか', 'みかん', 'きつね', 'たぬき', 'ひかり', 'こころ', 'つくえ', 'いちご', 'めがね', 'ふね', 'なつ', 'あき', 'ふゆ', 'はる', 'まくら', 'ほたる', 'ひまわり', 'あさひ', 'ゆうひ', 'こけし', 'おかし', 'ほたて', 'うさぎ', 'すすき', 'ひよこ', 'にわとり', 'かもめ', 'くじら', 'あひる', 'さくらもち', 'ふくろう', 'もみじ', 'こよみ', 'やまびこ', 'たけのこ', 'ゆりかご'];
 // 濁音・「ん」などは五十音表の位置で表せないので除く
-const JA_WORDS = JA_WORDS_ALL.filter((w) => [...w].every((k) => KANA_POS.has(k)));
+export const JA_WORDS = JA_WORDS_ALL.filter((w) => [...w].every((k) => KANA_POS.has(k)));
 
 function angouGojuon(rng) {
   const [w1, w2] = rng.sample(JA_WORDS, 2);
@@ -292,13 +292,19 @@ export function genShugo(rng, { count, id, domain }) {
 
 /* ---------- 推論（順位・席） ---------- */
 
-const PEOPLE = ['A', 'B', 'C', 'D', 'E'];
+// 人数は genSuiron で 5 人か 6 人に切り替える
+let PEOPLE = ['A', 'B', 'C', 'D', 'E'];
 function perms(arr) {
   if (arr.length <= 1) return [arr];
   return arr.flatMap((x, i) => perms([...arr.slice(0, i), ...arr.slice(i + 1)]).map((p) => [x, ...p]));
 }
 /** 並び（index 0 が 1 位 / 左端） */
-const ALL = perms(PEOPLE);
+let ALL = perms(PEOPLE);
+const N = () => PEOPLE.length;
+const intro = (mode) =>
+  mode === 'rank'
+    ? `A〜${PEOPLE[N() - 1]} の ${N()} 人が競走をした。順位について次のことがわかっている（同じ順位の人はいない）。`
+    : `A〜${PEOPLE[N() - 1]} の ${N()} 人が、横一列に並んだ ${N()} つの席に 1 人ずつ座った。次のことがわかっている。`;
 
 function makeClue(rng, order, mode) {
   const pos = (p) => order.indexOf(p);
@@ -316,8 +322,8 @@ function makeClue(rng, order, mode) {
     return { text: d === 1 ? `${u} のすぐ右に ${v} が座った。` : `${u} と ${v} の間には ${d - 1} 人が座っていて、${u} のほうが左だった。`, test: (o) => o.indexOf(v) - o.indexOf(u) === d };
   }
   if (t === 'not') {
-    let r = rng.int(0, 4);
-    if (r === pos(x)) r = (r + rng.int(1, 4)) % 5;
+    let r = rng.int(0, N() - 1);
+    if (r === pos(x)) r = (r + rng.int(1, N() - 1)) % N();
     return { text: R ? `${x} は ${r + 1} 位ではなかった。` : `${x} は左から ${r + 1} 番目の席ではなかった。`, test: (o) => o.indexOf(x) !== r };
   }
   if (t === 'adj') {
@@ -326,9 +332,10 @@ function makeClue(rng, order, mode) {
     return { text: R ? `${x} と ${y} の順位は続いていなかった。` : `${x} と ${y} は隣どうしではなかった。`, test: (o) => Math.abs(o.indexOf(x) - o.indexOf(y)) !== 1 };
   }
   if (t === 'notEdge') {
-    const edge = pos(x) === 0 || pos(x) === 4;
-    if (edge) return { text: R ? `${x} は 1 位か 5 位のどちらかだった。` : `${x} は端の席に座った。`, test: (o) => o.indexOf(x) === 0 || o.indexOf(x) === 4 };
-    return { text: R ? `${x} は 1 位でも 5 位でもなかった。` : `${x} は端の席ではなかった。`, test: (o) => o.indexOf(x) !== 0 && o.indexOf(x) !== 4 };
+    const L = N() - 1;
+    const edge = pos(x) === 0 || pos(x) === L;
+    if (edge) return { text: R ? `${x} は 1 位か ${L + 1} 位のどちらかだった。` : `${x} は端の席に座った。`, test: (o) => o.indexOf(x) === 0 || o.indexOf(x) === L };
+    return { text: R ? `${x} は 1 位でも ${L + 1} 位でもなかった。` : `${x} は端の席ではなかった。`, test: (o) => o.indexOf(x) !== 0 && o.indexOf(x) !== L };
   }
   const d = Math.abs(pos(x) - pos(y)) - 1;
   if (d === 0) return { text: R ? `${x} と ${y} の順位は続いていた。` : `${x} と ${y} は隣どうしに座った。`, test: (o) => Math.abs(o.indexOf(x) - o.indexOf(y)) === 1 };
@@ -337,12 +344,13 @@ function makeClue(rng, order, mode) {
 
 const orderText = (o, mode) => (mode === 'rank' ? o.map((p, i) => `${i + 1} 位 ${p}`).join('、') : `左から ${o.join(' ・ ')}`);
 
-function suironUnique(rng, mode) {
-  for (let attempt = 0; attempt < 200; attempt++) {
+function suironUnique(rng, mode, minClues = 3) {
+  const maxClues = minClues > 3 ? 7 : 6;
+  for (let attempt = 0; attempt < (minClues > 3 ? 400 : 200); attempt++) {
     const order = rng.shuffle(PEOPLE);
     const clues = [];
     let sols = ALL;
-    while (clues.length < 6 && sols.length > 1) {
+    while (clues.length < maxClues && sols.length > 1) {
       const c = makeClue(rng, order, mode);
       if (clues.some((x) => x.text === c.text)) continue;
       const next = sols.filter(c.test);
@@ -350,27 +358,29 @@ function suironUnique(rng, mode) {
       clues.push(c);
       sols = next;
     }
-    if (sols.length !== 1 || clues.length < 3) continue;
-    const r = rng.int(0, 4);
+    if (sols.length !== 1 || clues.length < minClues) continue;
+    const r = rng.int(0, N() - 1);
     const ans = order[r];
-    const intro = mode === 'rank' ? 'A〜E の 5 人が競走をした。順位について次のことがわかっている（同じ順位の人はいない）。' : 'A〜E の 5 人が、横一列に並んだ 5 つの席に 1 人ずつ座った。次のことがわかっている。';
+    // 選択肢は 5 つ（6 人のときは答え以外から 4 人）
+    const choices = N() <= 5 ? PEOPLE.slice() : [ans, ...rng.sample(PEOPLE.filter((p) => p !== ans), 4)].sort();
     const ask = mode === 'rank' ? `${r + 1} 位は誰か。` : `左から ${r + 1} 番目に座ったのは誰か。`;
     return {
-      q: `${intro}\n${clues.map((c) => `・${c.text}`).join('\n')}\n${ask}`,
-      choices: PEOPLE.slice(),
-      answer: PEOPLE.indexOf(ans),
+      q: `${intro(mode)}\n${clues.map((c) => `・${c.text}`).join('\n')}\n${ask}`,
+      choices,
+      answer: choices.indexOf(ans),
       exp: `条件をすべて満たす並びは 1 通りだけです。\n${orderText(order, mode)}\nよって答えは ${ans}。\n解き方: 「〜の 2 つ上」「隣どうし」のように位置の差が決まる条件から、考えられる並びを書き出します。そこに「〜ではない」などの条件を当てはめて絞り込むと速く解けます。`,
     };
   }
   return null;
 }
 
-function suironCertain(rng, mode) {
+function suironCertain(rng, mode, minClues = 3) {
+  const maxClues = minClues > 3 ? 6 : 5;
   for (let attempt = 0; attempt < 300; attempt++) {
     const order = rng.shuffle(PEOPLE);
     const clues = [];
     let sols = ALL;
-    while (clues.length < 5 && sols.length > 4) {
+    while (clues.length < maxClues && sols.length > 4) {
       const c = makeClue(rng, order, mode);
       if (clues.some((x) => x.text === c.text)) continue;
       const next = sols.filter(c.test);
@@ -378,11 +388,11 @@ function suironCertain(rng, mode) {
       clues.push(c);
       sols = next;
     }
-    if (sols.length < 2 || sols.length > 4 || clues.length < 3) continue;
+    if (sols.length < 2 || sols.length > 4 || clues.length < minClues) continue;
     // 文の候補
     const stmts = [];
     for (const p of PEOPLE)
-      for (let r = 0; r < 5; r++) stmts.push({ text: mode === 'rank' ? `${p} は ${r + 1} 位だった。` : `${p} は左から ${r + 1} 番目に座った。`, test: (o) => o.indexOf(p) === r });
+      for (let r = 0; r < N(); r++) stmts.push({ text: mode === 'rank' ? `${p} は ${r + 1} 位だった。` : `${p} は左から ${r + 1} 番目に座った。`, test: (o) => o.indexOf(p) === r });
     for (const p of PEOPLE)
       for (const q of PEOPLE) if (p < q) stmts.push({ text: mode === 'rank' ? `${p} は ${q} より順位が上だった。` : `${p} は ${q} より左に座った。`, test: (o) => o.indexOf(p) < o.indexOf(q) }, { text: mode === 'rank' ? `${q} は ${p} より順位が上だった。` : `${q} は ${p} より左に座った。`, test: (o) => o.indexOf(q) < o.indexOf(p) });
     const clueTexts = new Set(clues.map((c) => c.text));
@@ -394,9 +404,8 @@ function suironCertain(rng, mode) {
     const wrong = rng.sample(notMust.length >= 3 ? notMust : [...notMust, ...never], 4);
     if (wrong.length < 4) continue;
     const list = rng.shuffle([correct, ...wrong]);
-    const intro = mode === 'rank' ? 'A〜E の 5 人が競走をした。順位について次のことがわかっている（同じ順位の人はいない）。' : 'A〜E の 5 人が、横一列に並んだ 5 つの席に 1 人ずつ座った。次のことがわかっている。';
     return {
-      q: `${intro}\n${clues.map((c) => `・${c.text}`).join('\n')}\n確実にいえるものはどれか。`,
+      q: `${intro(mode)}\n${clues.map((c) => `・${c.text}`).join('\n')}\n確実にいえるものはどれか。`,
       choices: list.map((s) => s.text.replace(/。$/, '')),
       answer: list.indexOf(correct),
       exp: `条件を満たす並びは次の ${sols.length} 通りです。\n${sols.map((o) => orderText(o, mode)).join('\n')}\nどの並びでも正しいのは「${correct.text.replace(/。$/, '')}」だけです。ほかの選択肢は、成り立たない並びがあるので「確実」とはいえません。`,
@@ -405,15 +414,18 @@ function suironCertain(rng, mode) {
   return null;
 }
 
-export function genSuiron(rng, { count, id, domain }) {
+export function genSuiron(rng, { count, id, domain, people = 5, hard = false }) {
+  PEOPLE = ['A', 'B', 'C', 'D', 'E', 'F'].slice(0, people);
+  ALL = perms(PEOPLE);
+  const minClues = hard ? 4 : 3;
   const out = [];
   const seen = new Set();
   while (out.length < count) {
     const mode = rng.chance(0.6) ? 'rank' : 'seat';
-    const t = rng.chance(0.55) ? suironUnique(rng, mode) : suironCertain(rng, mode);
+    const t = rng.chance(0.55) ? suironUnique(rng, mode, minClues) : suironCertain(rng, mode, minClues);
     if (!t || seen.has(t.q)) continue;
     seen.add(t.q);
-    out.push({ id: id(), domain, type: 'single', question: t.q, choices: t.choices, answer: [t.answer], explanation: t.exp });
+    out.push({ id: id(), domain, type: 'single', ...(hard ? { hard: true } : {}), question: t.q, choices: t.choices, answer: [t.answer], explanation: t.exp });
   }
   return out;
 }
@@ -421,7 +433,7 @@ export function genSuiron(rng, { count, id, domain }) {
 /* ---------- 図形：展開図 ---------- */
 
 /** 立方体の展開図（11 種類）を、6 マスの形をすべて試して見つける */
-function cubeNets() {
+export function cubeNets() {
   const key = (cells) => cells.map(([x, y]) => `${x},${y}`).sort().join(';');
   const norm = (cells) => {
     const mx = Math.min(...cells.map((c) => c[0]));
@@ -462,7 +474,7 @@ function cubeNets() {
 }
 
 /** 展開図のマスごとに、立方体のどの面になるか（0〜5。0-1, 2-3, 4-5 が向かい合う） */
-function foldNet(cells) {
+export function foldNet(cells) {
   const idx = (x, y) => cells.findIndex(([a, b]) => a === x && b === y);
   const faces = Array(cells.length).fill(null);
   const roll = {
@@ -490,7 +502,7 @@ function foldNet(cells) {
 
 const opposite = (f) => (f % 2 === 0 ? f + 1 : f - 1);
 
-function netSvg(cells, labels, size = 40) {
+export function netSvg(cells, labels, size = 40) {
   const w = Math.max(...cells.map((c) => c[0])) + 1;
   const h = Math.max(...cells.map((c) => c[1])) + 1;
   const pad = 2;

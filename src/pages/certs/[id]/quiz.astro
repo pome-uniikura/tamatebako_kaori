@@ -79,9 +79,10 @@ const settings = {
           mock: { certId: s.certId, domain: domain?.id, minutes, passingScore: s.line.value, scoreLabel: s.line.label },
         });
       } else {
-        const pool = domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions;
+        const hardOnly = params.get('level') === 'hard';
+        const pool = (domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions).filter((q) => !hardOnly || q.hard);
         const questions = pickPractice(pool, PRACTICE_COUNT, loadProgress().questions);
-        const name = domain ? `練習問題: ${domain.name}` : `全形式から演習: ${s.shortName}`;
+        const name = `${domain ? `練習問題: ${domain.name}` : `全形式から演習: ${s.shortName}`}${hardOnly ? '（難問）' : ''}`;
         runQuiz({ ...common, mode: 'practice', questions, title: questions.length < pool.length ? `${name}（${questions.length} 問）` : name });
       }
     }

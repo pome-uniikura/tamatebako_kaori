@@ -79,7 +79,7 @@ export function certSummaries(lessonKeys: Set<string>) {
     studyHours: c.study?.hours ?? null,
     format: c.exam.format,
     domains: c.domains.map((d) => ({ id: d.id, name: d.name, weight: d.weight, hours: domainStudyHours(c, d.id), exam: d.exam ?? null })),
-    questions: getQuestions(c.id).map((q) => ({ id: q.id, domain: q.domain })),
+    questions: getQuestions(c.id).map((q) => ({ id: q.id, domain: q.domain, ...(q.hard ? { hard: true } : {}) })),
     lessonDomains: c.domains.map((d) => d.id).filter((d) => lessonKeys.has(`${c.id}/${d}`)),
   }));
 }

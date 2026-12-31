@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "tng-taigigoh-001",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「漠然」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "判然",
+   "謙虚",
+   "既決",
+   "直接",
+   "肯定"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「漠然」（ぼんやりしている）の対義語は「判然」（はっきりしている）です。"
+ },
+ {
+  "id": "tng-taigigoh-002",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「判然」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "漠然",
+   "生産",
+   "野党",
+   "明確",
+   "剛健"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「判然」（はっきりしている）の対義語は「漠然」（ぼんやりしている）です。"
+ },
+ {
+  "id": "tng-taigigoh-003",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「謙虚」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "消費",
+   "実践",
+   "承認",
+   "傲慢",
+   "暫定"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「謙虚」（ひかえめで素直）の対義語は「傲慢」（おごりたかぶる）です。"
+ },
+ {
+  "id": "tng-taigigoh-004",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「傲慢」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "明確",
+   "利益",
+   "主観",
+   "謙虚",
+   "後天"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「傲慢」（おごりたかぶる）の対義語は「謙虚」（ひかえめで素直）です。"
+ },
+ {
+  "id": "tng-taigigoh-005",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「卑屈」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "緩慢",
+   "尊大",
+   "往路",
+   "左遷",
+   "相違"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「卑屈」（必要以上にへりくだる）の対義語は「尊大」（いばってえらそうにする）です。"
+ },
+ {
+  "id": "tng-taigigoh-006",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「尊大」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "卑屈",
+   "質素",
+   "厳寒",
+   "曖昧",
+   "上昇"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「尊大」（いばってえらそうにする）の対義語は「卑屈」（必要以上にへりくだる）です。"
+ },
+ {
+  "id": "tng-taigigoh-007",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「緩慢」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "原則",
+   "迅速",
+   "受動",
+   "冗長",
+   "歓喜"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「緩慢」（動きがゆっくりしている）の対義語は「迅速」（非常にすばやい）です。"
+ },
+ {
+  "id": "tng-taigigoh-008",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「迅速」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "偶然",
+   "緩慢",
+   "潜在",
+   "拙速",
+   "特殊"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「迅速」（非常にすばやい）の対義語は「緩慢」（動きがゆっくりしている）です。"
+ },
+ {
+  "id": "tng-taigigoh-009",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「冗長」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "簡潔",
+   "拡大",
+   "受動",
+   "卑屈",
+   "明確"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「冗長」（むだが多く長い）の対義語は「簡潔」（短くまとまっている）です。"
+ },
+ {
+  "id": "tng-taigigoh-010",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「簡潔」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "柔弱",
+   "冗長",
+   "卑屈",
+   "輸出",
+   "自立"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「簡潔」（短くまとまっている）の対義語は「冗長」（むだが多く長い）です。"
+ },
+ {
+  "id": "tng-taigigoh-011",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「凡庸」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "与党",
+   "支配",
+   "需要",
+   "野党",
+   "非凡"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「凡庸」（ありふれている）の対義語は「非凡」（普通より優れている）です。"
+ },
+ {
+  "id": "tng-taigigoh-012",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「非凡」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "革新",
+   "支出",
+   "隆起",
+   "帰納",
+   "凡庸"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「非凡」（普通より優れている）の対義語は「凡庸」（ありふれている）です。"
+ },
+ {
+  "id": "tng-taigigoh-013",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「帰納」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "希薄",
+   "濃厚",
+   "稚拙",
+   "演繹",
+   "相対"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「帰納」（個々の事例から法則を導く）の対義語は「演繹」（一般的な原理から個々の結論を導く）です。"
+ },
+ {
+  "id": "tng-taigigoh-014",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「演繹」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "消費",
+   "傲慢",
+   "帰納",
+   "理想",
+   "巧妙"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「演繹」（一般的な原理から個々の結論を導く）の対義語は「帰納」（個々の事例から法則を導く）です。"
+ },
+ {
+  "id": "tng-taigigoh-015",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「拙速」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "需要",
+   "保守",
+   "巧遅",
+   "消費",
+   "理想"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「拙速」（できは悪いが速い）の対義語は「巧遅」（できはよいが遅い）です。"
+ },
+ {
+  "id": "tng-taigigoh-016",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「巧遅」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "一般",
+   "退化",
+   "既決",
+   "自立",
+   "拙速"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「巧遅」（できはよいが遅い）の対義語は「拙速」（できは悪いが速い）です。"
+ },
+ {
+  "id": "tng-taigigoh-017",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「隆起」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "厳格",
+   "悲観",
+   "加害",
+   "形式",
+   "沈降"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「隆起」（土地が盛り上がる）の対義語は「沈降」（土地が沈む）です。"
+ },
+ {
+  "id": "tng-taigigoh-018",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「沈降」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "華美",
+   "隆起",
+   "終了",
+   "希薄",
+   "間接"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「沈降」（土地が沈む）の対義語は「隆起」（土地が盛り上がる）です。"
+ },
+ {
+  "id": "tng-taigigoh-019",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「酷暑」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "一時",
+   "野党",
+   "間接",
+   "厳寒",
+   "稚拙"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「酷暑」（ひどい暑さ）の対義語は「厳寒」（厳しい寒さ）です。"
+ },
+ {
+  "id": "tng-taigigoh-020",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「厳寒」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "特殊",
+   "寡黙",
+   "例外",
+   "酷暑",
+   "理論"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「厳寒」（厳しい寒さ）の対義語は「酷暑」（ひどい暑さ）です。"
+ },
+ {
+  "id": "tng-taigigoh-021",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「粗略」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "丁重",
+   "帰納",
+   "減少",
+   "異端",
+   "総合"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「粗略」（扱いがぞんざい）の対義語は「丁重」（礼儀正しく手厚い）です。"
+ },
+ {
+  "id": "tng-taigigoh-022",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「丁重」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "粗略",
+   "需要",
+   "異端",
+   "濃厚",
+   "左遷"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「丁重」（礼儀正しく手厚い）の対義語は「粗略」（扱いがぞんざい）です。"
+ },
+ {
+  "id": "tng-taigigoh-023",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「暫定」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "暗黒",
+   "原因",
+   "創造",
+   "確定",
+   "服従"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「暫定」（一時的に仮に決める）の対義語は「確定」（はっきり決まる）です。"
+ },
+ {
+  "id": "tng-taigigoh-024",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「確定」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "暫定",
+   "利益",
+   "野党",
+   "与党",
+   "必然"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「確定」（はっきり決まる）の対義語は「暫定」（一時的に仮に決める）です。"
+ },
+ {
+  "id": "tng-taigigoh-025",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「稚拙」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "与党",
+   "乾燥",
+   "巧妙",
+   "軽率",
+   "革新"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「稚拙」（子どもっぽくへた）の対義語は「巧妙」（非常にたくみ）です。"
+ },
+ {
+  "id": "tng-taigigoh-026",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「巧妙」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "冗長",
+   "悲哀",
+   "正統",
+   "稚拙",
+   "主観"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「巧妙」（非常にたくみ）の対義語は「稚拙」（子どもっぽくへた）です。"
+ },
+ {
+  "id": "tng-taigigoh-027",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「承認」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "進取",
+   "質素",
+   "解散",
+   "否認",
+   "簡潔"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「承認」（よいと認める）の対義語は「否認」（認めない）です。"
+ },
+ {
+  "id": "tng-taigigoh-028",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「否認」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "人工",
+   "結果",
+   "承認",
+   "好転",
+   "拙速"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「否認」（認めない）の対義語は「承認」（よいと認める）です。"
+ },
+ {
+  "id": "tng-taigigoh-029",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「寡黙」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "原則",
+   "未決",
+   "饒舌",
+   "悲観",
+   "理論"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「寡黙」（口数が少ない）の対義語は「饒舌」（口数が多い）です。"
+ },
+ {
+  "id": "tng-taigigoh-030",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「饒舌」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "危険",
+   "寡黙",
+   "先天",
+   "人工",
+   "絶対"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「饒舌」（口数が多い）の対義語は「寡黙」（口数が少ない）です。"
+ },
+ {
+  "id": "tng-taigigoh-031",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「剛健」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "寡黙",
+   "柔弱",
+   "勤勉",
+   "特殊",
+   "開放"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「剛健」（強くたくましい）の対義語は「柔弱」（弱々しい）です。"
+ },
+ {
+  "id": "tng-taigigoh-032",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「柔弱」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "剛健",
+   "承諾",
+   "必須",
+   "客観",
+   "拒否"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「柔弱」（弱々しい）の対義語は「剛健」（強くたくましい）です。"
+ },
+ {
+  "id": "tng-taigigoh-033",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「進取」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "巧妙",
+   "栄転",
+   "勤勉",
+   "退嬰",
+   "増加"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「進取」（進んで新しいことに取り組む）の対義語は「退嬰」（しりごみして新しいことをしない）です。"
+ },
+ {
+  "id": "tng-taigigoh-034",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「退嬰」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "架空",
+   "凶作",
+   "進取",
+   "主観",
+   "進化"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「退嬰」（しりごみして新しいことをしない）の対義語は「進取」（進んで新しいことに取り組む）です。"
+ },
+ {
+  "id": "tng-taigigoh-035",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「既決」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "支配",
+   "理想",
+   "希薄",
+   "未決",
+   "緊張"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「既決」（すでに決まっている）の対義語は「未決」（まだ決まっていない）です。"
+ },
+ {
+  "id": "tng-taigigoh-036",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「未決」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "既決",
+   "結果",
+   "豊作",
+   "漠然",
+   "饒舌"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「未決」（まだ決まっていない）の対義語は「既決」（すでに決まっている）です。"
+ },
+ {
+  "id": "tng-taigigoh-037",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「顕在」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "絶対",
+   "慎重",
+   "主観",
+   "潜在",
+   "明確"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「顕在」（はっきりと表に現れている）の対義語は「潜在」（内に隠れている）です。"
+ },
+ {
+  "id": "tng-taigigoh-038",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「潜在」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "自立",
+   "顕在",
+   "隆起",
+   "漠然",
+   "恒久"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「潜在」（内に隠れている）の対義語は「顕在」（はっきりと表に現れている）です。"
+ },
+ {
+  "id": "tng-taigigoh-039",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「必須」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "分離",
+   "任意",
+   "敏感",
+   "拙速",
+   "相違"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「必須」（必ず必要）の対義語は「任意」（自由に選べる）です。"
+ },
+ {
+  "id": "tng-taigigoh-040",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「任意」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "必須",
+   "承諾",
+   "支出",
+   "饒舌",
+   "肉体"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「任意」（自由に選べる）の対義語は「必須」（必ず必要）です。"
+ },
+ {
+  "id": "tng-taigigoh-041",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「歓喜」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "怠惰",
+   "悲哀",
+   "卑屈",
+   "複雑",
+   "乾燥"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「歓喜」（大きな喜び）の対義語は「悲哀」（悲しく哀れなこと）です。"
+ },
+ {
+  "id": "tng-taigigoh-042",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「悲哀」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "過失",
+   "肯定",
+   "輸入",
+   "豊作",
+   "歓喜"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「悲哀」（悲しく哀れなこと）の対義語は「歓喜」（大きな喜び）です。"
+ },
+ {
+  "id": "tng-taigigoh-043",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「正統」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "乾燥",
+   "異端",
+   "原則",
+   "能動",
+   "権利"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「正統」（正しい系統・考え）の対義語は「異端」（正統から外れたもの）です。"
+ },
+ {
+  "id": "tng-taigigoh-044",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「異端」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "損失",
+   "冗長",
+   "正統",
+   "演繹",
+   "安全"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「異端」（正統から外れたもの）の対義語は「正統」（正しい系統・考え）です。"
+ },
+ {
+  "id": "tng-taigigoh-045",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「秩序」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "混沌",
+   "義務",
+   "上昇",
+   "総合",
+   "巧遅"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「秩序」（整った決まり）の対義語は「混沌」（入り乱れて区別がつかない状態）です。"
+ },
+ {
+  "id": "tng-taigigoh-046",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「混沌」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "凶作",
+   "顕在",
+   "模倣",
+   "尊敬",
+   "秩序"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「混沌」（入り乱れて区別がつかない状態）の対義語は「秩序」（整った決まり）です。"
+ },
+ {
+  "id": "tng-taigigoh-047",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「収縮」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "具体",
+   "凡庸",
+   "減少",
+   "膨張",
+   "損失"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「収縮」（縮む）の対義語は「膨張」（ふくれる）です。"
+ },
+ {
+  "id": "tng-taigigoh-048",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「膨張」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "否認",
+   "輸出",
+   "判然",
+   "収縮",
+   "一時"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「膨張」（ふくれる）の対義語は「収縮」（縮む）です。"
+ },
+ {
+  "id": "tng-taigigoh-049",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「希釈」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "実在",
+   "緊張",
+   "結合",
+   "集合",
+   "濃縮"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「希釈」（薄める）の対義語は「濃縮」（濃くする）です。"
+ },
+ {
+  "id": "tng-taigigoh-050",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「濃縮」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "保守",
+   "厳格",
+   "希釈",
+   "必然",
+   "一時"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「濃縮」（濃くする）の対義語は「希釈」（薄める）です。"
+ },
+ {
+  "id": "tng-taigigoh-051",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「開放」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "客観",
+   "丁重",
+   "楽観",
+   "閉鎖",
+   "顕在"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「開放」（開け放つ）の対義語は「閉鎖」（閉ざす）です。"
+ },
+ {
+  "id": "tng-taigigoh-052",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「閉鎖」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "分析",
+   "開放",
+   "希薄",
+   "鈍感",
+   "悲観"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「閉鎖」（閉ざす）の対義語は「開放」（開け放つ）です。"
+ },
+ {
+  "id": "tng-taigigoh-053",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「先天」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "後天",
+   "実践",
+   "過失",
+   "集合",
+   "必然"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「先天」（生まれつき）の対義語は「後天」（生まれた後に身につく）です。"
+ },
+ {
+  "id": "tng-taigigoh-054",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「後天」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "支配",
+   "巧妙",
+   "獲得",
+   "複雑",
+   "先天"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「後天」（生まれた後に身につく）の対義語は「先天」（生まれつき）です。"
+ },
+ {
+  "id": "tng-taigigoh-055",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「好転」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "依存",
+   "演繹",
+   "結合",
+   "否認",
+   "悪化"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「好転」（よい方へ向かう）の対義語は「悪化」（悪い方へ向かう）です。"
+ },
+ {
+  "id": "tng-taigigoh-056",
+  "domain": "taigigo",
+  "type": "single",
+  "hard": true,
+  "question": "「悪化」の対義語として最も適切なものはどれか。",
+  "choices": [
+   "加害",
+   "好転",
+   "湿潤",
+   "獲得",
+   "服従"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「悪化」（悪い方へ向かう）の対義語は「好転」（よい方へ向かう）です。"
+ }
+]

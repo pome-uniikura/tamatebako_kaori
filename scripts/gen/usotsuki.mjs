@@ -232,3 +232,73 @@ export function genUsotsuki(_rng, { id, domain }) {
   }
   return out;
 }
+
+/* ---- 犯人探しのうそつき問題を自動で作る（全通りを調べて答えが 1 つのものだけ使う） ---- */
+
+const STORIES = [
+  ['会議室の時計を壊した', '時計を壊したのは誰か。'],
+  ['共有の冷蔵庫のプリンを食べた', 'プリンを食べたのは誰か。'],
+  ['コピー機の紙を切らしたままにした', '紙を切らしたままにしたのは誰か。'],
+  ['抽選で特賞を当てた', '特賞を当てたのは誰か。'],
+  ['社内コンテストで 1 位になった', '1 位になったのは誰か。'],
+];
+
+function makeStatement(rng, speaker, people, saysTruth) {
+  const others = people.filter((p) => p !== speaker);
+  const t = rng.pick(['is', 'isnt', 'self', 'either', 'other']);
+  if (t === 'is') {
+    const x = rng.pick(others);
+    return { text: `${x} だ。`, test: (w) => w === x };
+  }
+  if (t === 'isnt') {
+    const x = rng.pick(others);
+    return { text: `${x} ではない。`, test: (w) => w !== x };
+  }
+  if (t === 'self') return { text: '私ではない。', test: (w) => w !== speaker };
+  if (t === 'either') {
+    const [x, y] = rng.sample(others, 2).sort();
+    return { text: `${x} か ${y} のどちらかだ。`, test: (w) => w === x || w === y };
+  }
+  const prev = rng.pick(Object.keys(saysTruth).filter((p) => p !== speaker));
+  if (!prev) return { text: '私ではない。', test: (w) => w !== speaker };
+  const f = saysTruth[prev];
+  return { text: `${prev} の言っていることはうそだ。`, test: (w) => !f(w) };
+}
+
+export function genUsotsukiRandom(rng, { count, id, domain }) {
+  const out = [];
+  const seen = new Set();
+  while (out.length < count) {
+    const n = rng.pick([5, 5, 6]);
+    const people = ['A', 'B', 'C', 'D', 'E', 'F'].slice(0, n);
+    const liars = rng.pick([1, 2, 2, n - 1]);
+    const says = {};
+    const saysTruth = {};
+    for (const p of people) {
+      const st = makeStatement(rng, p, people, saysTruth);
+      says[p] = st;
+      saysTruth[p] = st.test;
+    }
+    const rows = people.map((w) => ({ w, lying: people.filter((p) => !says[p].test(w)) }));
+    const ok = rows.filter((r) => r.lying.length === liars);
+    if (ok.length !== 1) continue;
+    const ans = ok[0].w;
+    const [story, ask] = rng.pick(STORIES);
+    const rule = liars === n - 1 ? '本当のことを言っているのは 1 人だけである' : `${liars} 人だけがうそをついている`;
+    const q = `${people[0]}〜${people[n - 1]} の ${n} 人のうち 1 人が${story}。${n} 人は次のように話している。このうち${rule}。\n${people.map((p) => `${p}「${says[p].text}」`).join('\n')}\n${ask}`;
+    if (seen.has(q)) continue;
+    seen.add(q);
+    const choices = n <= 5 ? people.slice() : [ans, ...rng.sample(people.filter((p) => p !== ans), 4)].sort();
+    out.push({
+      id: id(),
+      domain,
+      type: 'single',
+      hard: true,
+      question: q,
+      choices,
+      answer: [choices.indexOf(ans)],
+      explanation: `「答えが〇〇だとしたら、うそをついているのは誰か」を全員分調べます。\n${rows.map((r) => `${r.w} だとすると → うそは ${r.lying.length ? r.lying.join('・') : 'なし'}（${r.lying.length} 人）`).join('\n')}\nうそつきが ${liars} 人になるのは ${ans} の場合だけです。\n「〇〇の言っていることはうそだ」という発言は、〇〇の発言と真偽が必ず逆になります。2 人のうちどちらか一方だけがうそつき、と考えると速く絞り込めます。`,
+    });
+  }
+  return out;
+}

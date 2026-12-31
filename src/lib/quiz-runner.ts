@@ -103,8 +103,14 @@ export function pickMockQuestions(all: QuizQuestion[], domains: DomainInfo[], co
   let pickedCount = 0;
   const used = new Set<QuizQuestion[]>();
   const allUnits = units(all);
+  // 本番形式では難問が多めに出るようにする
+  const weighted = (list: QuizQuestion[][]) =>
+    list
+      .map((u) => ({ u, k: Math.random() * (u.some((q) => q.hard) ? 0.55 : 1) }))
+      .sort((a, b) => a.k - b.k)
+      .map((x) => x.u);
   for (const d of domains) {
-    const pool = shuffle(allUnits.filter((u) => u[0].domain === d.id));
+    const pool = weighted(allUnits.filter((u) => u[0].domain === d.id));
     const want = totalWeight ? Math.round((count * (d.weight ?? 0)) / totalWeight) : Math.round(count / domains.length);
     let got = 0;
     for (const u of pool) {
@@ -319,6 +325,7 @@ export function runQuiz(opts: QuizOptions): void {
         { class: 'quiz-meta small muted' },
         el('span', {}, domainName(q.domain)),
         groupInfo ? el('span', {}, `・ ${groupInfo}`) : null,
+        q.hard ? el('span', { class: 'tag tag-danger' }, '難問') : null,
         q.type === 'multi' ? el('span', { class: 'tag tag-accent' }, `${q.answer.length} つ選択`) : null,
       ),
       passageBlock(passage),

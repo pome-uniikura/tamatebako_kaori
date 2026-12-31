@@ -89,6 +89,7 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
       cert.domains.map((d, i) => {
         const hasLesson = lessonKeys.has(`${cert.id}/${d.id}`);
         const qCount = summary.questions.filter((q) => q.domain === d.id).length;
+        const hardCount = summary.questions.filter((q) => q.domain === d.id && q.hard).length;
         const hours = domainStudyHours(cert, d.id);
         return (
           <li class:list={['domain', { 'row-link': hasLesson }]} data-domain={d.id}>
@@ -130,6 +131,11 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
                 <a class="btn btn-sm" href={url(`certs/${cert.id}/quiz/?domain=${d.id}`)}>
                   練習 {qCount} 問
                 </a>
+                {hardCount > 0 && (
+                  <a class="btn btn-sm btn-hard" href={url(`certs/${cert.id}/quiz/?domain=${d.id}&level=hard`)}>
+                    難問 {hardCount}
+                  </a>
+                )}
                 {d.exam && (
                   <a class="btn btn-sm btn-mock" href={url(`certs/${cert.id}/quiz/?mode=mock&domain=${d.id}`)}>
                     本番形式
@@ -506,6 +512,10 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
     flex-wrap: wrap;
     gap: 6px;
     justify-content: flex-end;
+  }
+  .btn-hard {
+    border-color: var(--danger);
+    color: var(--danger);
   }
   .btn-mock {
     border-color: var(--step-color, var(--accent));

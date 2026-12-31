@@ -131,6 +131,8 @@ export interface Question {
   shuffle?: boolean;
   /** 英語の問題 */
   lang?: 'ja' | 'en';
+  /** 難問（選択肢が近い・手順が多い） */
+  hard?: boolean;
   refs?: string[];
 }
 

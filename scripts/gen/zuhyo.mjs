@@ -351,13 +351,195 @@ function sceneDensity(rng, P) {
   return { passage, qs };
 }
 
-const SCENES = { trend: sceneTrend, share: sceneShare, bar: sceneBar, pie: scenePie, product: sceneProduct, density: sceneDensity };
+
+/* ---------- 難しい場面（複数の計算を組み合わせる・選択肢が近い） ---------- */
+
+/** 指数の表（基準年 = 100）。実数は基準年の値 × 指数 ÷ 100 */
+function sceneIndex(rng, P) {
+  const topic = rng.pick(TOPICS);
+  const years = [2021, 2022, 2023, 2024, 2025];
+  const items = topic.items.slice(0, 4);
+  const baseVals = items.map(() => rng.int(topic.base[0], topic.base[1]));
+  const idx = items.map(() => {
+    let v = 100;
+    return years.map((_, i) => {
+      if (i > 0) v = roundTo(v * (1 + (rng.next() * 0.28 - 0.08)), 1);
+      return v;
+    });
+  });
+  const pid = P.passageId();
+  const passage = {
+    id: pid,
+    figure: {
+      kind: 'table',
+      title: `${topic.title}（指数：2021 年 = 100）`,
+      head: ['', '2021 年の実数', ...years.slice(1).map((y) => `${y} 年`)],
+      rows: items.map((it, i) => [it, comma(baseVals[i]), ...idx[i].slice(1).map((v) => v.toFixed(1))]),
+      note: `2021 年の実数の単位：${topic.unit.replace('単位：', '')}。各年の数値は 2021 年を 100 とした指数。`,
+    },
+  };
+  const qs = [];
+  const i = rng.int(0, 3);
+  const y = rng.int(2, 4);
+  const actual = (baseVals[i] * idx[i][y]) / 100;
+  qs.push({
+    question: `${years[y]} 年の${items[i]}の${topic.what}は約いくらか。`,
+    ...spreadChoices(rng, Math.round(actual), { step: 0.04, format: (v) => `${comma(v)} ${topic.amountUnit}`, extra: [baseVals[i] + idx[i][y]] }),
+    explanation: `指数は 2021 年を 100 としたときの大きさです。\n${comma(baseVals[i])} × ${idx[i][y].toFixed(1)} ÷ 100 ≒ ${comma(Math.round(actual))}（${topic.amountUnit}）`,
+  });
+  const y0 = rng.int(1, 3);
+  const y1 = y0 + 1;
+  const rate = (idx[i][y1] / idx[i][y0] - 1) * 100;
+  if (Math.abs(rate) >= 3) {
+    const diffPt = idx[i][y1] - idx[i][y0];
+    qs.push({
+      question: `${items[i]}の${topic.what}は、${years[y1]} 年に前年と比べて約何 % ${rate > 0 ? '増加' : '減少'}したか。`,
+      ...spreadChoices(rng, roundTo(Math.abs(rate), 1), { digits: 1, step: 0.09, format: pct, extra: [Math.abs(diffPt)] }),
+      explanation: `指数どうしの「差」ではなく「比」で求めます。\n${idx[i][y1].toFixed(1)} ÷ ${idx[i][y0].toFixed(1)} ≒ ${roundTo(idx[i][y1] / idx[i][y0], 4)} → 約 ${comma(roundTo(Math.abs(rate), 1), 1)}% の${rate > 0 ? '増加' : '減少'}\n指数の差（${roundTo(Math.abs(diffPt), 1)} ポイント）を % と取り違えるのがよくある間違いです。`,
+    });
+  }
+  // 実数で比べる（指数が大きくても実数が大きいとは限らない）
+  const a25 = items.map((_, k) => (baseVals[k] * idx[k][4]) / 100);
+  const max = Math.max(...a25);
+  if (a25.filter((v) => Math.abs(v - max) < 1e-9).length === 1) {
+    const best = items[a25.indexOf(max)];
+    qs.push({
+      question: `2025 年の${topic.what}（実数）が最も大きいのはどれか。`,
+      choices: items.slice(),
+      answer: items.indexOf(best),
+      explanation: `指数ではなく実数（2021 年の実数 × 指数 ÷ 100）で比べます。\n${items.map((it, k) => `${it}: ${comma(baseVals[k])} × ${idx[k][4].toFixed(1)} ÷ 100 ≒ ${comma(Math.round(a25[k]))}`).join('\n')}\n最も大きいのは${best}です。`,
+      fixedTextChoices: true,
+    });
+  }
+  return { passage, qs };
+}
+
+/** 推移の表で、複数年の変化・増加分の内訳・同じ率での予測を問う */
+function sceneTrendHard(rng, P) {
+  const topic = rng.pick(TOPICS);
+  const years = YEARS;
+  const data = trendTable(rng, topic, years);
+  const pid = P.passageId();
+  const passage = {
+    id: pid,
+    figure: { kind: 'table', title: topic.title, unit: topic.unit, head: ['', ...years.map((y) => `${y} 年`)], rows: topic.items.map((it, i) => [it, ...data[i]]) },
+  };
+  const qs = [];
+  const last = years.length - 1;
+  const kinds = rng.shuffle(['multi', 'shareOfInc', 'project', 'shareChange']).slice(0, 3);
+  for (const k of kinds) {
+    const i = rng.int(0, 4);
+    const name = topic.items[i];
+    if (k === 'multi') {
+      const y0 = rng.int(0, 1);
+      const rate = (data[i][last] / data[i][y0] - 1) * 100;
+      if (Math.abs(rate) < 3) continue;
+      const yrs = last - y0;
+      const naive = ((data[i][last] / data[i][last - 1] - 1) * 100) * yrs;
+      qs.push({
+        question: `${years[last]} 年の${name}の${topic.what}は、${years[y0]} 年に比べて約何 % ${rate > 0 ? '増加' : '減少'}したか。`,
+        ...spreadChoices(rng, roundTo(Math.abs(rate), 1), { digits: 1, step: 0.08, format: pct, extra: [Math.abs(naive)] }),
+        explanation: `${comma(data[i][last])} ÷ ${comma(data[i][y0])} ≒ ${roundTo(data[i][last] / data[i][y0], 4)} → 約 ${comma(roundTo(Math.abs(rate), 1), 1)}% の${rate > 0 ? '増加' : '減少'}\n${yrs} 年分の前年比を足し合わせても正しい答えにはなりません。始めと終わりの年を直接比べます。`,
+      });
+    } else if (k === 'shareOfInc') {
+      const t1 = data.reduce((a, r) => a + r[last], 0);
+      const t0 = data.reduce((a, r) => a + r[last - 1], 0);
+      const inc = t1 - t0;
+      const own = data[i][last] - data[i][last - 1];
+      if (inc <= 0 || own <= 0) continue;
+      const share = (own / inc) * 100;
+      if (share > 95) continue;
+      qs.push({
+        question: `${years[last]} 年の 5 つの${topic.what}の合計は前年より増えた。その増加分のうち、${name}の増加分が占める割合は約何 % か。`,
+        ...spreadChoices(rng, roundTo(share, 1), { digits: 1, step: 0.1, format: pct, extra: [(data[i][last] / t1) * 100] }),
+        explanation: `合計の増加分: ${comma(t1)} − ${comma(t0)} = ${comma(inc)}\n${name}の増加分: ${comma(data[i][last])} − ${comma(data[i][last - 1])} = ${comma(own)}\n${comma(own)} ÷ ${comma(inc)} ≒ ${roundTo(own / inc, 4)} → 約 ${comma(roundTo(share, 1), 1)}%\n「${years[last]} 年の合計に占める割合」（${comma(roundTo((data[i][last] / t1) * 100, 1), 1)}%）と取り違えないようにしましょう。`,
+      });
+    } else if (k === 'project') {
+      const r = data[i][last] / data[i][last - 1];
+      const next = data[i][last] * r;
+      const sameDiff = data[i][last] + (data[i][last] - data[i][last - 1]);
+      // 「同じ増加数」と答えが近すぎると、ひっかけにならないので出さない
+      if (Math.abs(next - sameDiff) / next < 0.02) continue;
+      qs.push({
+        question: `${name}の${topic.what}が、${years[last] + 1} 年も ${years[last]} 年と同じ前年比で変化すると仮定すると、${years[last] + 1} 年は約いくらになるか。`,
+        ...spreadChoices(rng, Math.round(next), { step: 0.03, format: (v) => `${comma(v)} ${topic.amountUnit}`, extra: [data[i][last] + (data[i][last] - data[i][last - 1])] }),
+        explanation: `${years[last]} 年の前年比: ${comma(data[i][last])} ÷ ${comma(data[i][last - 1])} ≒ ${roundTo(r, 4)}\n${years[last] + 1} 年: ${comma(data[i][last])} × ${roundTo(r, 4)} ≒ ${comma(Math.round(next))}\n「同じ増加数」で計算した ${comma(data[i][last] + (data[i][last] - data[i][last - 1]))} とは異なります。`,
+      });
+    } else {
+      const t0 = data.reduce((a, r) => a + r[0], 0);
+      const t1 = data.reduce((a, r) => a + r[last], 0);
+      const s0 = (data[i][0] / t0) * 100;
+      const s1 = (data[i][last] / t1) * 100;
+      const d = s1 - s0;
+      if (Math.abs(d) < 0.3) continue;
+      qs.push({
+        question: `5 つの合計に占める${name}の割合は、${years[0]} 年から ${years[last]} 年にかけて約何ポイント${d > 0 ? '上昇' : '低下'}したか。`,
+        ...spreadChoices(rng, roundTo(Math.abs(d), 1), { digits: 1, step: 0.15, format: (v) => `${Number(v).toFixed(1)} ポイント`, extra: [Math.abs((s1 / s0 - 1) * 100)] }),
+        explanation: `${years[0]} 年: ${comma(data[i][0])} ÷ ${comma(t0)} ≒ ${roundTo(s0, 2)}%\n${years[last]} 年: ${comma(data[i][last])} ÷ ${comma(t1)} ≒ ${roundTo(s1, 2)}%\n差は約 ${comma(roundTo(Math.abs(d), 1), 1)} ポイント。割合どうしの差は「%」ではなく「ポイント」で表します。`,
+      });
+    }
+  }
+  return { passage, qs };
+}
+
+/** 2 つの表を組み合わせる（売上と従業員数 → 1 人あたり） */
+function scenePerCapita(rng, P) {
+  const items = ['A 社', 'B 社', 'C 社', 'D 社', 'E 社'];
+  const sales = items.map(() => rng.int(80, 950) * 10);
+  const staff = items.map(() => rng.int(40, 480));
+  const pid = P.passageId();
+  const passage = {
+    id: pid,
+    figure: {
+      kind: 'table',
+      title: '主要 5 社の売上高と従業員数（2025 年）',
+      head: ['', '売上高（百万円）', '従業員数（人）', '前年比（売上高）'],
+      rows: items.map((it, i) => [it, comma(sales[i]), comma(staff[i]), `${rng.pick(['+', '−'])}${(rng.int(5, 180) / 10).toFixed(1)}%`]),
+    },
+  };
+  const per = sales.map((v, i) => (v * 100) / staff[i]); // 万円
+  const qs = [];
+  const max = Math.max(...per);
+  if (per.filter((v) => Math.abs(v - max) < 1e-9).length === 1) {
+    const best = items[per.indexOf(max)];
+    qs.push({
+      question: '従業員 1 人あたりの売上高が最も大きいのはどれか。',
+      choices: items.slice(),
+      answer: items.indexOf(best),
+      explanation: `売上高 ÷ 従業員数 を比べます（百万円 ÷ 人）。\n${items.map((it, i) => `${it}: ${comma(sales[i])} ÷ ${staff[i]} ≒ ${roundTo(sales[i] / staff[i], 2)}`).join('\n')}\n最も大きいのは${best}です。`,
+      fixedTextChoices: true,
+    });
+  }
+  const i = rng.int(0, 4);
+  let j = rng.int(0, 4);
+  if (j === i) j = (i + 2) % 5;
+  const diff = Math.abs(per[i] - per[j]);
+  if (diff > 5) {
+    qs.push({
+      question: `${items[i]}と${items[j]}の従業員 1 人あたりの売上高の差は約何万円か。`,
+      ...spreadChoices(rng, Math.round(diff), { step: 0.08, format: (v) => `${comma(v)} 万円` }),
+      explanation: `単位に注意します（1 百万円 = 100 万円）。\n${items[i]}: ${comma(sales[i])} ÷ ${staff[i]} × 100 ≒ ${comma(Math.round(per[i]))} 万円\n${items[j]}: ${comma(sales[j])} ÷ ${staff[j]} × 100 ≒ ${comma(Math.round(per[j]))} 万円\n差は約 ${comma(Math.round(diff))} 万円`,
+    });
+  }
+  const k = rng.int(0, 4);
+  const growthStr = passage.figure.rows[k][3];
+  const g = Number(growthStr.replace('−', '-').replace('+', '').replace('%', ''));
+  const prev = sales[k] / (1 + g / 100);
+  qs.push({
+    question: `${items[k]}の 2024 年の売上高は約何百万円か。`,
+    ...spreadChoices(rng, Math.round(prev), { step: 0.03, format: (v) => `${comma(v)} 百万円`, extra: [sales[k] * (1 - g / 100)] }),
+    explanation: `2025 年 = 2024 年 × (1 + 前年比) なので、2024 年 = ${comma(sales[k])} ÷ ${roundTo(1 + g / 100, 3)} ≒ ${comma(Math.round(prev))}\n${comma(sales[k])} × ${roundTo(1 - g / 100, 3)}（前年比の分を引く）と計算すると、少しずれるので注意しましょう。`,
+  });
+  return { passage, qs };
+}
+
+const SCENES = { trend: sceneTrend, share: sceneShare, bar: sceneBar, pie: scenePie, product: sceneProduct, density: sceneDensity, index: sceneIndex, trendHard: sceneTrendHard, perCapita: scenePerCapita };
 
 /**
  * 図表の問題を作る。
  * weights: 場面ごとの出やすさ。count: おおよその問題数。
  */
-export function genZuhyo(rng, { count, id, passageId, domain, weights, nChoices = 5 }) {
+export function genZuhyo(rng, { count, id, passageId, domain, weights, nChoices = 5, hard = false }) {
   const passages = [];
   const questions = [];
   const bag = Object.entries(weights).flatMap(([k, w]) => Array(w).fill(k));
@@ -383,7 +565,7 @@ export function genZuhyo(rng, { count, id, passageId, domain, weights, nChoices 
           choices = sorted;
         }
       }
-      questions.push({ id: id(), domain, type: 'single', question: q.question, choices, answer: [answer], explanation: q.explanation, passage: passage.id });
+      questions.push({ id: id(), domain, type: 'single', ...(hard ? { hard: true } : {}), question: q.question, choices, answer: [answer], explanation: q.explanation, passage: passage.id });
     }
   }
   return { passages, questions };

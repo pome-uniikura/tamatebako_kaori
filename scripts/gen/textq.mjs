@@ -7,6 +7,7 @@
 //   @choices gab       決まった選択肢を使う（gab / images / eng-gab）。none で解除
 //   @shuffle on        選択肢を毎回並べ替える（off で解除）
 //   @lang en           英語の問題（ja で解除）
+//   @hard on           以降の問題を難問にする（off で解除）
 //   @mix on            本文ごとに問題の順番を混ぜる（正解の並びが読まれないように。毎回同じ順になる）
 //   ### タイトル        ここから新しい本文（タイトルは省略可）。空行で段落を分ける
 //   ### -              本文のない問題に切り替える
@@ -41,6 +42,7 @@ export function parseTextQuestions(path) {
   let shuffle = false;
   let lang = 'ja';
   let mix = false;
+  let hard = false;
   let passage = null;
   let mode = null; // 'passage' | 'q' | 'e'
   let cur = null;
@@ -80,6 +82,7 @@ export function parseTextQuestions(path) {
       else if (key === 'shuffle') shuffle = v === 'on';
       else if (key === 'lang') lang = v;
       else if (key === 'mix') mix = v === 'on';
+      else if (key === 'hard') hard = v === 'on';
       else err(i, `不明な指定 @${key}`);
       return;
     }
@@ -105,6 +108,7 @@ export function parseTextQuestions(path) {
       cur = { id: `${prefix}-${String(qn).padStart(2, '0')}`, domain, type: 'single', question: line.slice(2).trim(), choices: [], answer: [], explanation: '' };
       if (passage) cur.passage = passage.id;
       if (mix) cur.mix = true;
+      if (hard) cur.hard = true;
       if (shuffle && !preset) cur.shuffle = true;
       if (lang === 'en') cur.lang = 'en';
       mode = 'q';

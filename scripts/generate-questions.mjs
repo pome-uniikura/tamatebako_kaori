@@ -10,8 +10,9 @@ import { genKuuran } from './gen/kuuran.mjs';
 import { genKeisan } from './gen/keisan.mjs';
 import { genAngou, genDice, genHitofude, genShugo, genSuiron, genTenkai } from './gen/tgweb.mjs';
 import { parseTextQuestions } from './gen/textq.mjs';
-import { genDouigo, genKotowaza, genTaigigo } from './gen/goi.mjs';
-import { genUsotsuki } from './gen/usotsuki.mjs';
+import { genDouigo, genKotowaza, genKotowazaHard, genTaigigo } from './gen/goi.mjs';
+import { genUsotsuki, genUsotsukiRandom } from './gen/usotsuki.mjs';
+import { genAngouHard, genDiceHard, genDiceNet, genHitofudeHard, genShugoHard } from './gen/tgweb-hard.mjs';
 
 const root = new URL('..', import.meta.url).pathname;
 const qDir = join(root, 'src/data/questions');
@@ -30,7 +31,7 @@ function write(cert, name, data) {
 }
 
 // はじめに: 計算の基礎
-write('guide', 'keisan-generated', genKeisan(makeRng(101), { count: 80, id: idMaker('gd-keisan'), domain: 'keisan' }));
+write('guide', 'keisan-generated', genKeisan(makeRng(101), { count: 140, id: idMaker('gd-keisan'), domain: 'keisan' }));
 
 // 玉手箱 計数
 write('tamatebako-keisu', 'shisoku-generated', genShisoku(makeRng(201), { count: 300, id: idMaker('tbk-shisoku'), domain: 'shisoku' }));
@@ -73,10 +74,37 @@ write('tgweb-keisu', 'zukei-generated', [
   ...genDice(makeRng(406), { count: 16, id: idMaker('tgk-dice'), domain: 'zukei' }),
 ]);
 
+// ---- 難問（hard: true。選択肢が近い・計算や推論の手順が多い） ----
+write('tamatebako-keisu', 'shisoku-hard', genShisoku(makeRng(211), { count: 250, id: idMaker('tbk-shisokuh'), domain: 'shisoku', hard: true }));
+write(
+  'tamatebako-keisu',
+  'zuhyo-hard',
+  genZuhyo(makeRng(212), { count: 220, id: idMaker('tbk-zuhyoh'), passageId: idMaker('tbk-zuhyoh-fig'), domain: 'zuhyo', hard: true, weights: { index: 2, trendHard: 3, perCapita: 2 } }),
+);
+write('tamatebako-keisu', 'kuuran-hard', genKuuran(makeRng(213), { count: 140, id: idMaker('tbk-kuuranh'), domain: 'kuuran', hard: true, weights: { twoVar: 3, threeFactor: 2 } }));
+write('tgweb-new-keisu', 'shisoku-hard', genShisoku(makeRng(311), { count: 150, id: idMaker('tnk-shisokuh'), domain: 'shisoku', hard: true, easy: true, nChoices: 4 }));
+write(
+  'tgweb-new-keisu',
+  'zuhyo-hard',
+  genZuhyo(makeRng(312), { count: 120, id: idMaker('tnk-zuhyoh'), passageId: idMaker('tnk-zuhyoh-fig'), domain: 'zuhyo', hard: true, nChoices: 4, weights: { index: 1, trendHard: 2, perCapita: 1 } }),
+);
+write('tgweb-keisu', 'suiron-hard', genSuiron(makeRng(413), { count: 60, id: idMaker('tgk-suironh'), domain: 'suiron', people: 6, hard: true }));
+write('tgweb-keisu', 'usotsuki-hard', genUsotsukiRandom(makeRng(417), { count: 40, id: idMaker('tgk-usoh'), domain: 'suiron' }));
+write('tgweb-keisu', 'zukei-hard', [
+  ...genDiceNet(makeRng(414), { count: 30, id: idMaker('tgk-dicenet'), domain: 'zukei' }),
+  ...genHitofudeHard(makeRng(415), { count: 25, id: idMaker('tgk-hitofudeh'), domain: 'zukei' }),
+  ...genDiceHard(makeRng(416), { count: 25, id: idMaker('tgk-diceh'), domain: 'zukei' }),
+]);
+write('tgweb-keisu', 'shugo-hard', genShugoHard(makeRng(412), { count: 70, id: idMaker('tgk-shugoh'), domain: 'shugo' }));
+write('tgweb-keisu', 'angou-hard', genAngouHard(makeRng(411), { count: 40, id: idMaker('tgk-angouh'), domain: 'angou' }));
+
 // TG-WEB 新型 言語（語彙の一覧から作る）
 write('tgweb-new-gengo', 'douigo-generated', genDouigo(makeRng(501), { id: idMaker('tng-douigo'), domain: 'douigo' }));
 write('tgweb-new-gengo', 'taigigo-generated', genTaigigo(makeRng(502), { id: idMaker('tng-taigigo'), domain: 'taigigo' }));
 write('tgweb-new-gengo', 'kotowaza-generated', genKotowaza(makeRng(503), { id: idMaker('tng-kotowaza'), domain: 'kotowaza' }));
+write('tgweb-new-gengo', 'douigo-hard', genDouigo(makeRng(511), { id: idMaker('tng-douigoh'), domain: 'douigo', hard: true }));
+write('tgweb-new-gengo', 'taigigo-hard', genTaigigo(makeRng(512), { id: idMaker('tng-taigigoh'), domain: 'taigigo', hard: true }));
+write('tgweb-new-gengo', 'kotowaza-hard', genKotowazaHard(makeRng(513), { id: idMaker('tng-kotowazah'), domain: 'kotowaza' }));
 
 // 手書きの問題（src/data/text/<科目>/<名前>.txt → src/data/questions/<科目>/<名前>.json）
 const textDir = join(root, 'src/data/text');

@@ -1,0 +1,97 @@
+// 玉手箱 英語 論理的読解（GAB 形式）の難問。条件・範囲・相関と因果などの読み取り
+@domain eng-gab
+@prefix tbe-gabh
+@choices eng-gab
+@lang en
+@mix on
+@hard on
+
+### Graduate Recruitment
+A large engineering firm recruits graduates through a two-stage process. Only applicants who pass an online aptitude test are invited to an assessment day, where they complete group exercises and an interview. Applicants who are invited but cannot attend on the scheduled date are not offered an alternative date. In recent years, around one in five applicants has been invited to the assessment day, and roughly half of those who attend receive a job offer. The firm has stated that it does not consider an applicant's university when deciding whom to invite.
+
+Q: Everyone who received a job offer passed the online aptitude test.
+A: A
+E: アセスメントデーに招かれるのはテストに合格した人だけで、内定はアセスメントデーに参加した人に出ます。したがって内定者は全員テストに合格しています（True）。
+
+Q: All applicants who pass the online test attend the assessment day.
+A: B
+E: 招待されても日程に参加できない人には別日が用意されない、とあるので、合格者でも参加しない人がいます。"All" は本文と矛盾します（False）。
+
+Q: Applicants from certain universities are more likely to pass the aptitude test.
+A: C
+E: 会社は招待の判断に大学を考慮しないと述べていますが、大学によってテストの合格しやすさが違うかどうかは書かれていません（Cannot say）。
+
+### Coffee Shops and Productivity
+A survey of 2,000 office workers found that those who regularly worked from coffee shops reported higher job satisfaction than those who always worked in the office. However, the researchers noted that the coffee shop group was made up mainly of employees in creative roles, who also tend to report higher satisfaction when working in the office. They therefore cautioned against concluding that working from coffee shops makes people more satisfied with their jobs. A follow-up study, in which the same employees alternated between locations, is planned for next year.
+
+Q: The survey shows that working from coffee shops causes higher job satisfaction.
+A: B
+E: 研究者は「コーヒーショップで働くと満足度が上がると結論づけないように」と注意しています。因果関係を示したという内容は本文と矛盾します（False）。
+
+Q: Most of the workers in the coffee shop group had creative roles.
+A: A
+E: "the coffee shop group was made up mainly of employees in creative roles" とあるので、正しいといえます（True）。
+
+Q: The follow-up study will show that location has no effect on satisfaction.
+A: C
+E: 追跡調査は来年予定されているだけで、結果は書かれていません（Cannot say）。
+
+### Electric Buses
+A city council replaced half of its diesel buses with electric buses three years ago. Since then, air pollution levels along the routes served by electric buses have fallen, while levels along other routes have stayed roughly the same. The council plans to replace the remaining diesel buses, but only if it receives funding from the national government. Electric buses cost more to buy than diesel buses, although their running costs are lower.
+
+Q: The council will definitely replace all of its remaining diesel buses.
+A: B
+E: 残りの入れ替えは「国からの資金を得た場合に限り」行うとあり、確定していません。"definitely" は本文と矛盾します（False）。
+
+Q: Electric buses are cheaper to run than diesel buses.
+A: A
+E: "their running costs are lower" とあるので、運行費は電気バスのほうが安いといえます（True）。
+
+Q: Over their whole lifetime, electric buses cost less than diesel buses.
+A: C
+E: 購入費は高く運行費は安いと書かれていますが、全期間で合計するとどちらが安いかは書かれていません（Cannot say）。
+
+### Language Learning Apps
+Language learning apps have attracted millions of users with short daily lessons and game-like rewards. Studies suggest that users who practise for at least ten minutes a day make faster progress in vocabulary than those who practise less often. However, most apps focus on reading and listening, and few provide meaningful speaking practice. Teachers therefore recommend combining an app with regular conversation, either in a class or with a language partner.
+
+Q: Practising for ten minutes a day is enough to become fluent in a language.
+A: C
+E: 1 日 10 分以上の練習で語彙の伸びが速いとは書かれていますが、それで流ちょうに話せるようになるかどうかは書かれていません（Cannot say）。
+
+Q: Some language learning apps provide meaningful speaking practice.
+A: A
+E: "few provide meaningful speaking practice" は「ほとんどない」という意味ですが、「少しはある」ことを示しています。"Some ... provide" は正しいといえます（True）。few と a few の違いに注意しましょう。
+
+Q: Teachers recommend using an app instead of attending a conversation class.
+A: B
+E: 先生はアプリと会話の練習を「組み合わせる」ことを勧めています。"instead of"（代わりに）は本文と矛盾します（False）。
+
+### Museum Opening Hours
+Last year, a national museum extended its opening hours on Fridays until 9 p.m. Visitor numbers on Friday evenings have been high, especially among people in their twenties and thirties. Overall visitor numbers for the year, however, were similar to the previous year. The museum's director suggested that some visitors who would previously have come at the weekend may have chosen Friday evenings instead.
+
+Q: Extending the opening hours increased the museum's total number of visitors for the year.
+A: B
+E: 年間の来館者数は前年と同程度だったとあります。総数が増えたという内容は本文と矛盾します（False）。
+
+Q: The director is certain that weekend visitors moved to Friday evenings.
+A: B
+E: 館長は "may have chosen"（〜したのかもしれない）と推測を述べているだけです。"is certain" は本文と矛盾します（False）。
+
+Q: Friday evening visitors in their twenties and thirties outnumbered all other age groups combined.
+A: C
+E: 20 代・30 代の来館者が多かったことは書かれていますが、ほかの年代すべてを合わせた数より多いかどうかはわかりません（Cannot say）。
+
+### Remote Work Policy
+A software company allows employees to work remotely for up to three days a week, provided their manager approves. Employees who have been with the company for less than six months must work in the office every day. A recent internal survey found that teams with more remote days had slightly lower levels of informal communication, but there was no difference in the number of projects completed on time.
+
+Q: An employee who joined the company three months ago can work remotely if their manager approves.
+A: B
+E: 入社 6 か月未満の社員は毎日出社しなければならないので、上司が承認しても在宅勤務はできません。本文と矛盾します（False）。
+
+Q: Teams with more remote days completed fewer projects on time.
+A: B
+E: 期限内に終えたプロジェクトの数には「差がなかった」とあります。本文と矛盾します（False）。
+
+Q: Every employee who has been with the company for over six months works remotely three days a week.
+A: C
+E: 6 か月以上の社員は週 3 日まで在宅勤務が「できる」とあるだけで、実際に全員が週 3 日在宅しているかはわかりません（Cannot say）。

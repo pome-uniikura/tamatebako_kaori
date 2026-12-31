@@ -1,0 +1,1827 @@
+[
+ {
+  "id": "tgk-dicenet-001",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 204 84\" width=\"204\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"162\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"182\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、4、1。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「ア」の面と向かい合うのは、1 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 1 = 6。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-002",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、2、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「ア」の面と向かい合うのは、2 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 2 = 5。\n見えていない目（1・ 3・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-003",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、3、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 4・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-004",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、3、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「ア」の面と向かい合うのは、3 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 3 = 4。\n見えていない目（1・ 4・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-005",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 2、1、3。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「ア」の面と向かい合うのは、2 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 2 = 5。\n見えていない目（4・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-006",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、4、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 3・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-007",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、3、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「ア」の面と向かい合うのは、2 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 2 = 5。\n見えていない目（1・ 4・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-008",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、2、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「ア」の面と向かい合うのは、4 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 4 = 3。\n見えていない目（3・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-009",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、3、6。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 2・ 4）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-010",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 3、5、1。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「ア」の面と向かい合うのは、1 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 1 = 6。\n見えていない目（2・ 4・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-011",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 84 204\" width=\"84\" height=\"204\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"162\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"182\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、3、6。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「ア」の面と向かい合うのは、3 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 3 = 4。\n見えていない目（1・ 2・ 4）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-012",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、3、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「ア」の面と向かい合うのは、3 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 3 = 4。\n見えていない目（1・ 4・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-013",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、3、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「ア」の面と向かい合うのは、1 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 1 = 6。\n見えていない目（4・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-014",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、2、3。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「ア」の面と向かい合うのは、1 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 1 = 6。\n見えていない目（4・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-015",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 3、5、6。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「ア」の面と向かい合うのは、5 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 5 = 2。\n見えていない目（1・ 2・ 4）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-016",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 6、3、5。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 2・ 4）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-017",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 84 204\" width=\"84\" height=\"204\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"2\" y=\"162\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"182\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、5、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「ア」の面と向かい合うのは、5 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 5 = 2。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-018",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、6、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「ア」の面と向かい合うのは、4 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 4 = 3。\n見えていない目（1・ 2・ 3）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-019",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、4、5。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「ア」の面と向かい合うのは、5 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 5 = 2。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-020",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 4、6、5。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 2・ 3）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-021",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、1、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「ア」の面と向かい合うのは、5 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 5 = 2。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-022",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 2、6、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「ア」の面と向かい合うのは、2 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 2 = 5。\n見えていない目（1・ 3・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-023",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">3</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 3、6、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「ア」の面と向かい合うのは、3 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 3 = 4。\n見えていない目（1・ 4・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-024",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 84 204\" width=\"84\" height=\"204\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"2\" y=\"162\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"182\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 2、4、1。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「ア」の面と向かい合うのは、2 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 2 = 5。\n見えていない目（3・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-025",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 5、4、1。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「ア」の面と向かい合うのは、4 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 4 = 3。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-026",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 4、6、2。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「ア」の面と向かい合うのは、4 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 4 = 3。\n見えていない目（1・ 3・ 5）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-027",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">6</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 4、6、5。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「ア」の面と向かい合うのは、6 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 6 = 1。\n見えていない目（1・ 2・ 3）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-028",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">5</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text></svg>",
+   "alt": "サイコロの展開図。見えている目: 1、5、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「ア」の面と向かい合うのは、5 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 5 = 2。\n見えていない目（2・ 3・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-029",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 124 164\" width=\"124\" height=\"164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"142\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 2、4、1。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「ア」の面と向かい合うのは、1 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 1 = 6。\n見えていない目（3・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-dicenet-030",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロの展開図がある。組み立てたとき、「ア」の面の目はいくつか。",
+  "figure": {
+   "kind": "svg",
+   "title": "サイコロの展開図",
+   "svg": "<svg viewBox=\"0 0 164 124\" width=\"164\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">4</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"102\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">1</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"142\" y=\"62\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">ア</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"22\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\"></text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"62\" y=\"102\" text-anchor=\"middle\" dominant-baseline=\"central\" font-size=\"18\" font-weight=\"700\" fill=\"currentColor\">2</text></svg>",
+   "alt": "サイコロの展開図。見えている目: 2、1、4。空いている面のうち 1 つが「ア」"
+  },
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「ア」の面と向かい合うのは、4 が書かれた面です（一直線に並ぶ 3 面の両端、または面を回転させて一直線に並べ直して確かめる）。\n向かい合う面の和は 7 なので、ア = 7 − 4 = 3。\n見えていない目（3・ 5・ 6）のうちどれかを、消去法ではなく「向かい合う面」から決めるのがポイントです。"
+ },
+ {
+  "id": "tgk-hitofudeh-001",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-002",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-003",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-004",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-005",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-006",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-007",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-008",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-009",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-010",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-011",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-012",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-013",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-014",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-015",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-016",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-017",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-018",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-019",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-020",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-021",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 4 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 4 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (4 − 2) ÷ 2 = 1 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-022",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-023",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 8 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 8 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (8 − 2) ÷ 2 = 3 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-024",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-hitofudeh-025",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "次の図形を一筆書きできるようにするには、少なくとも何本の線を書き加える必要があるか。線は図の中の 2 つの点を結ぶものとし、すでにある線と同じ 2 点を結んでもよい。",
+  "figure": {
+   "kind": "svg",
+   "title": "図形",
+   "svg": "<svg viewBox=\"0 0 214 152\" width=\"214\" height=\"152\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"14\" x2=\"76\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"138\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"76\" x2=\"14\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"138\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"76\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"76\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"138\" x2=\"76\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"138\" x2=\"138\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"138\" x2=\"200\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"14\" x2=\"14\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"76\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"14\" x2=\"200\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"14\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"76\" r=\"4\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"76\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"138\" cy=\"138\" r=\"4\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"138\" r=\"4\" fill=\"currentColor\"/></svg>",
+   "alt": "点と線の図形。奇数本の線が集まる点は 6 個"
+  },
+  "choices": [
+   "0 本（そのまま書ける）",
+   "1 本",
+   "2 本",
+   "3 本",
+   "4 本"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "線が奇数本集まる点（奇数点）を数えると 6 個です。\n線を 1 本書き加えると、その両端の点の線の本数が 1 本ずつ増えるので、奇数点を 2 個減らせます。\n一筆書きには奇数点が 0 個か 2 個であればよいので、必要な本数は (6 − 2) ÷ 2 = 2 本。\n図の点 1 つずつに線の本数を書き込んで数えると、数え漏れを防げます。"
+ },
+ {
+  "id": "tgk-diceh-001",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 3、手前の面が 1、右の面が 5 になるように置いた。これを 右、手前、手前、左、奥、右の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 3・手前 1・右 5\n右 → 上 2・手前 1・右 3\n手前 → 上 6・手前 2・右 3\n手前 → 上 5・手前 6・右 3\n左 → 上 3・手前 6・右 2\n奥 → 上 6・手前 4・右 2\n右 → 上 5・手前 4・右 6\n最後は 上 5・手前 4・右 6 なので、右の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-002",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 4、手前の面が 6、右の面が 5 になるように置いた。これを 奥、左、左、奥、右の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 4・手前 6・右 5\n奥 → 上 6・手前 3・右 5\n左 → 上 5・手前 3・右 1\n左 → 上 1・手前 3・右 2\n奥 → 上 3・手前 6・右 2\n右 → 上 5・手前 6・右 3\n最後は 上 5・手前 6・右 3 なので、左の面は 4。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-003",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 3、右の面が 2 になるように置いた。これを 手前、右、奥、左、左、手前の順に 1 回ずつ転がしたとき、下の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 3・右 2\n手前 → 上 4・手前 6・右 2\n右 → 上 5・手前 6・右 4\n奥 → 上 6・手前 2・右 4\n左 → 上 4・手前 2・右 1\n左 → 上 1・手前 2・右 3\n手前 → 上 5・手前 1・右 3\n最後は 上 5・手前 1・右 3 なので、下の面は 2。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-004",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 1、手前の面が 5、右の面が 3 になるように置いた。これを 左、奥、奥、右、奥、左、左の順に 1 回ずつ転がしたとき、下の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 1・手前 5・右 3\n左 → 上 3・手前 5・右 6\n奥 → 上 5・手前 4・右 6\n奥 → 上 4・手前 2・右 6\n右 → 上 1・手前 2・右 4\n奥 → 上 2・手前 6・右 4\n左 → 上 4・手前 6・右 5\n左 → 上 5・手前 6・右 3\n最後は 上 5・手前 6・右 3 なので、下の面は 2。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-005",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 3、手前の面が 5、右の面が 1 になるように置いた。これを 右、右、奥、奥、左、手前、左の順に 1 回ずつ転がしたとき、下の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 3・手前 5・右 1\n右 → 上 6・手前 5・右 3\n右 → 上 4・手前 5・右 6\n奥 → 上 5・手前 3・右 6\n奥 → 上 3・手前 2・右 6\n左 → 上 6・手前 2・右 4\n手前 → 上 5・手前 6・右 4\n左 → 上 4・手前 6・右 2\n最後は 上 4・手前 6・右 2 なので、下の面は 3。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-006",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 1、手前の面が 5、右の面が 4 になるように置いた。これを 手前、右、右、奥、奥、右の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 1・手前 5・右 4\n手前 → 上 2・手前 1・右 4\n右 → 上 3・手前 1・右 2\n右 → 上 5・手前 1・右 3\n奥 → 上 1・手前 2・右 3\n奥 → 上 2・手前 6・右 3\n右 → 上 4・手前 6・右 2\n最後は 上 4・手前 6・右 2 なので、左の面は 5。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-007",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 2、手前の面が 4、右の面が 6 になるように置いた。これを 奥、左、奥、左、左、手前の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 2・手前 4・右 6\n奥 → 上 4・手前 5・右 6\n左 → 上 6・手前 5・右 3\n奥 → 上 5・手前 1・右 3\n左 → 上 3・手前 1・右 2\n左 → 上 2・手前 1・右 4\n手前 → 上 6・手前 2・右 4\n最後は 上 6・手前 2・右 4 なので、奥の面は 5。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-008",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 2、手前の面が 6、右の面が 4 になるように置いた。これを 奥、右、右、右、右の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 2・手前 6・右 4\n奥 → 上 6・手前 5・右 4\n右 → 上 3・手前 5・右 6\n右 → 上 1・手前 5・右 3\n右 → 上 4・手前 5・右 1\n右 → 上 6・手前 5・右 4\n最後は 上 6・手前 5・右 4 なので、右の面は 4。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-009",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 3、手前の面が 1、右の面が 2 になるように置いた。これを 右、手前、右、右、右の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 3・手前 1・右 2\n右 → 上 5・手前 1・右 3\n手前 → 上 6・手前 5・右 3\n右 → 上 4・手前 5・右 6\n右 → 上 1・手前 5・右 4\n右 → 上 3・手前 5・右 1\n最後は 上 3・手前 5・右 1 なので、右の面は 1。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-010",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 4、右の面が 5 になるように置いた。これを 奥、奥、右、奥、右、手前の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 4・右 5\n奥 → 上 4・手前 1・右 5\n奥 → 上 1・手前 3・右 5\n右 → 上 2・手前 3・右 1\n奥 → 上 3・手前 5・右 1\n右 → 上 6・手前 5・右 3\n手前 → 上 2・手前 6・右 3\n最後は 上 2・手前 6・右 3 なので、奥の面は 1。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-011",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 2、手前の面が 1、右の面が 4 になるように置いた。これを 左、左、左、奥、右、手前、右の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 2・手前 1・右 4\n左 → 上 4・手前 1・右 5\n左 → 上 5・手前 1・右 3\n左 → 上 3・手前 1・右 2\n奥 → 上 1・手前 4・右 2\n右 → 上 5・手前 4・右 1\n手前 → 上 3・手前 5・右 1\n右 → 上 6・手前 5・右 3\n最後は 上 6・手前 5・右 3 なので、右の面は 3。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-012",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 1、手前の面が 3、右の面が 2 になるように置いた。これを 左、手前、右、手前、右の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 1・手前 3・右 2\n左 → 上 2・手前 3・右 6\n手前 → 上 4・手前 2・右 6\n右 → 上 1・手前 2・右 4\n手前 → 上 5・手前 1・右 4\n右 → 上 3・手前 1・右 5\n最後は 上 3・手前 1・右 5 なので、奥の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-013",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 5、手前の面が 1、右の面が 4 になるように置いた。これを 左、左、手前、右、右の順に 1 回ずつ転がしたとき、下の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 5・手前 1・右 4\n左 → 上 4・手前 1・右 2\n左 → 上 2・手前 1・右 3\n手前 → 上 6・手前 2・右 3\n右 → 上 4・手前 2・右 6\n右 → 上 1・手前 2・右 4\n最後は 上 1・手前 2・右 4 なので、下の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-014",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 4、右の面が 5 になるように置いた。これを 奥、左、左、手前、手前の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 4・右 5\n奥 → 上 4・手前 1・右 5\n左 → 上 5・手前 1・右 3\n左 → 上 3・手前 1・右 2\n手前 → 上 6・手前 3・右 2\n手前 → 上 4・手前 6・右 2\n最後は 上 4・手前 6・右 2 なので、左の面は 5。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-015",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 4、右の面が 5 になるように置いた。これを 右、奥、左、手前、左、奥の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 4・右 5\n右 → 上 2・手前 4・右 6\n奥 → 上 4・手前 5・右 6\n左 → 上 6・手前 5・右 3\n手前 → 上 2・手前 6・右 3\n左 → 上 3・手前 6・右 5\n奥 → 上 6・手前 4・右 5\n最後は 上 6・手前 4・右 5 なので、左の面は 2。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-016",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 4、手前の面が 5、右の面が 6 になるように置いた。これを 右、右、奥、奥、奥の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 4・手前 5・右 6\n右 → 上 1・手前 5・右 4\n右 → 上 3・手前 5・右 1\n奥 → 上 5・手前 4・右 1\n奥 → 上 4・手前 2・右 1\n奥 → 上 2・手前 3・右 1\n最後は 上 2・手前 3・右 1 なので、左の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-017",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 5、手前の面が 6、右の面が 4 になるように置いた。これを 右、手前、手前、手前、左、奥の順に 1 回ずつ転がしたとき、下の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 5・手前 6・右 4\n右 → 上 3・手前 6・右 5\n手前 → 上 1・手前 3・右 5\n手前 → 上 4・手前 1・右 5\n手前 → 上 6・手前 4・右 5\n左 → 上 5・手前 4・右 1\n奥 → 上 4・手前 2・右 1\n最後は 上 4・手前 2・右 1 なので、下の面は 3。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-018",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 4、手前の面が 6、右の面が 2 になるように置いた。これを 奥、右、手前、手前、右、奥、左の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 4・手前 6・右 2\n奥 → 上 6・手前 3・右 2\n右 → 上 5・手前 3・右 6\n手前 → 上 4・手前 5・右 6\n手前 → 上 2・手前 4・右 6\n右 → 上 1・手前 4・右 2\n奥 → 上 4・手前 6・右 2\n左 → 上 2・手前 6・右 3\n最後は 上 2・手前 6・右 3 なので、左の面は 4。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-019",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 3、手前の面が 5、右の面が 6 になるように置いた。これを 奥、奥、奥、奥、左、手前の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 3・手前 5・右 6\n奥 → 上 5・手前 4・右 6\n奥 → 上 4・手前 2・右 6\n奥 → 上 2・手前 3・右 6\n奥 → 上 3・手前 5・右 6\n左 → 上 6・手前 5・右 4\n手前 → 上 2・手前 6・右 4\n最後は 上 2・手前 6・右 4 なので、左の面は 3。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-020",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 4、右の面が 2 になるように置いた。これを 右、手前、手前、左、奥、右、右の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 4・右 2\n右 → 上 5・手前 4・右 6\n手前 → 上 3・手前 5・右 6\n手前 → 上 2・手前 3・右 6\n左 → 上 6・手前 3・右 5\n奥 → 上 3・手前 1・右 5\n右 → 上 2・手前 1・右 3\n右 → 上 4・手前 1・右 2\n最後は 上 4・手前 1・右 2 なので、右の面は 2。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-021",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 1、手前の面が 2、右の面が 3 になるように置いた。これを 奥、左、奥、奥、左の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 1・手前 2・右 3\n奥 → 上 2・手前 6・右 3\n左 → 上 3・手前 6・右 5\n奥 → 上 6・手前 4・右 5\n奥 → 上 4・手前 1・右 5\n左 → 上 5・手前 1・右 3\n最後は 上 5・手前 1・右 3 なので、奥の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-022",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 6、手前の面が 3、右の面が 5 になるように置いた。これを 手前、手前、手前、手前、手前、手前、手前の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 6・手前 3・右 5\n手前 → 上 4・手前 6・右 5\n手前 → 上 1・手前 4・右 5\n手前 → 上 3・手前 1・右 5\n手前 → 上 6・手前 3・右 5\n手前 → 上 4・手前 6・右 5\n手前 → 上 1・手前 4・右 5\n手前 → 上 3・手前 1・右 5\n最後は 上 3・手前 1・右 5 なので、奥の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-023",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 4、手前の面が 1、右の面が 2 になるように置いた。これを 右、右、奥、奥、左、奥、奥の順に 1 回ずつ転がしたとき、奥の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   5
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 4・手前 1・右 2\n右 → 上 5・手前 1・右 4\n右 → 上 3・手前 1・右 5\n奥 → 上 1・手前 4・右 5\n奥 → 上 4・手前 6・右 5\n左 → 上 5・手前 6・右 3\n奥 → 上 6・手前 2・右 3\n奥 → 上 2・手前 1・右 3\n最後は 上 2・手前 1・右 3 なので、奥の面は 6。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-024",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 4、手前の面が 1、右の面が 5 になるように置いた。これを 左、奥、右、奥、左、奥の順に 1 回ずつ転がしたとき、右の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 4・手前 1・右 5\n左 → 上 5・手前 1・右 3\n奥 → 上 1・手前 2・右 3\n右 → 上 4・手前 2・右 1\n奥 → 上 2・手前 3・右 1\n左 → 上 1・手前 3・右 5\n奥 → 上 3・手前 6・右 5\n最後は 上 3・手前 6・右 5 なので、右の面は 5。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ },
+ {
+  "id": "tgk-diceh-025",
+  "domain": "zukei",
+  "type": "single",
+  "hard": true,
+  "question": "向かい合う面の目の和が 7 になるサイコロを、上の面が 5、手前の面が 4、右の面が 1 になるように置いた。これを 奥、右、手前、左、手前の順に 1 回ずつ転がしたとき、左の面の目はいくつか。",
+  "choices": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「上・手前・右」の 3 面だけを表に書いて追いかけます（反対側は 7 から引く）。\n最初 → 上 5・手前 4・右 1\n奥 → 上 4・手前 2・右 1\n右 → 上 6・手前 2・右 4\n手前 → 上 5・手前 6・右 4\n左 → 上 4・手前 6・右 2\n手前 → 上 1・手前 4・右 2\n最後は 上 1・手前 4・右 2 なので、左の面は 5。\nコツ：「右 → 左」のように同じ向きと逆向きが続けば打ち消し合います。また、同じ向きに 4 回転がすと元に戻ります。"
+ }
+]
