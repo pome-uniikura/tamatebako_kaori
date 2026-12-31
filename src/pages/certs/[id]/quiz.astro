@@ -31,7 +31,7 @@ const settings = {
     import type { MockSpec, QuizPayload } from '../../../lib/types';
     import { readJson } from '../../../lib/progress';
     import { pickMockQuestions, pickPractice, runQuiz, type DomainInfo } from '../../../lib/quiz-runner';
-    import { loadProgress } from '../../../lib/storage';
+    import { isHardMode, loadProgress } from '../../../lib/storage';
 
     /** 練習 1 回分の問題数 */
     const PRACTICE_COUNT = 20;
@@ -62,28 +62,31 @@ const settings = {
       const domainId = params.get('domain');
       const common = { root, passages: data.passages, domains: s.domains, backHref: s.backHref, backLabel: '科目のページに戻る' };
       const domain = s.domains.find((d) => d.id === domainId);
+      // 高難度モード（設定）または「難問」ボタンからのときは、難問だけを出す
+      const hardOnly = isHardMode() || params.get('level') === 'hard';
+      const byLevel = (qs: typeof data.questions) => (hardOnly ? qs.filter((q) => q.hard) : qs);
 
       if (mode === 'mock') {
         // 形式を指定したときはその形式の本番どおり、なければ科目全体の本番どおり
         const spec = domain?.exam ?? (s.exam.questions && s.exam.minutes ? { questions: s.exam.questions, minutes: s.exam.minutes } : null);
-        const pool = domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions;
+        const pool = byLevel(domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions);
         const examCount = spec?.questions ?? 20;
         const count = Math.min(examCount, pool.length);
         const minutes = Math.max(1, Math.round(((spec?.minutes ?? 20) * count * 10) / examCount) / 10);
-        const label = domain ? `${domain.name} 本番形式` : '模擬試験';
+        const label = `${domain ? `${domain.name} 本番形式` : '模擬試験'}`;
         runQuiz({
           ...common,
           mode: 'mock',
+          hard: hardOnly,
           questions: pickMockQuestions(pool, domain ? [domain] : s.domains, count),
-          title: `${label}（${count} 問・${minutes} 分）`,
+          title: `${label}（${count}\u00a0問・${minutes}\u00a0分）`,
           mock: { certId: s.certId, domain: domain?.id, minutes, passingScore: s.line.value, scoreLabel: s.line.label },
         });
       } else {
-        const hardOnly = params.get('level') === 'hard';
-        const pool = (domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions).filter((q) => !hardOnly || q.hard);
+        const pool = byLevel(domain ? data.questions.filter((q) => q.domain === domain.id) : data.questions);
         const questions = pickPractice(pool, PRACTICE_COUNT, loadProgress().questions);
-        const name = `${domain ? `練習問題: ${domain.name}` : `全形式から演習: ${s.shortName}`}${hardOnly ? '（難問）' : ''}`;
-        runQuiz({ ...common, mode: 'practice', questions, title: questions.length < pool.length ? `${name}（${questions.length} 問）` : name });
+        const name = `${domain ? `練習: ${domain.name}` : `全形式から演習: ${s.shortName}`}`;
+        runQuiz({ ...common, mode: 'practice', hard: hardOnly, questions, title: questions.length < pool.length ? `${name}（${questions.length}\u00a0問）` : name });
       }
     }
     main();

@@ -1,0 +1,518 @@
+// 難問用の本文（英語）その 1。すべてオリジナルの英文
+### Supply Chains Under Pressure
+For decades, many manufacturers relied on "just-in-time" production, keeping only small stocks of parts and ordering more as they were needed. The approach reduced storage costs and freed up cash. However, it also left companies exposed when deliveries were delayed. When a single supplier could not ship, entire production lines sometimes stopped. In response, some firms have begun to hold larger reserves of critical components and to buy from several suppliers in different regions. This "just-in-case" strategy is more expensive in normal times, but managers argue that the cost is justified by the protection it offers against disruption. Not every company can afford it, though, and smaller manufacturers in particular may find the extra storage costs difficult to bear.
+
+[EGAB]
+Q: Just-in-time production reduced the cost of storing parts.
+A: A
+E: "The approach reduced storage costs" とあるので正しいといえます（True）。
+
+Q: All manufacturers have now switched to the just-in-case strategy.
+A: B
+E: "some firms have begun" とあり、さらに "Not every company can afford it" とあります。"All" は本文と矛盾します（False）。
+
+Q: Firms using the just-in-case strategy have never experienced production stoppages.
+A: C
+E: just-in-case を採用した会社で生産が止まったことがあるかどうかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: What weakness of just-in-time production does the passage describe?
+- *Production could stop when a supplier was unable to deliver.
+- It required large storage spaces.
+- It used too much cash.
+- It depended on suppliers in many regions.
+E: "When a single supplier could not ship, entire production lines sometimes stopped." とあります。
+
+Q: According to the passage, why do managers support the just-in-case strategy?
+- *It protects against disruption, which justifies its higher cost.
+- It is cheaper than just-in-time production in normal times.
+- It reduces the number of suppliers.
+- It frees up cash for other investments.
+E: "managers argue that the cost is justified by the protection it offers against disruption" とあります。
+
+Q: The word "critical" in the passage is closest in meaning to
+- *essential
+- dangerous
+- negative
+- expensive
+E: critical components は「不可欠な部品」の意味です。critical には「批判的な」「危機的な」の意味もありますが、ここでは文脈から essential が最も近い意味です。
+
+Q: Which companies may find the just-in-case strategy hardest to adopt?
+- *Smaller manufacturers
+- Companies with many suppliers
+- Companies that hold large reserves
+- Firms in different regions
+E: "smaller manufacturers in particular may find the extra storage costs difficult to bear" とあります。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Some firms are accepting higher costs to reduce the risk of supply disruptions.
+- Just-in-time production is always the best approach.
+- Storage costs have fallen sharply in recent years.
+- Small manufacturers are more efficient than large ones.
+E: 本文の中心は、供給の混乱に備えて費用の高い方法に切り替える動きです。
+
+Q: The phrase "freed up cash" is closest in meaning to
+- *made money available for other uses
+- wasted money on storage
+- borrowed money from banks
+- gave money to suppliers
+E: free up は「使えるようにする」という意味です。在庫を減らすことで、その分のお金を別の用途に回せるようになった、という文脈です。
+
+Q: Which of the following is true according to the passage?
+- *The just-in-case strategy involves buying from suppliers in different regions.
+- The just-in-case strategy is cheaper in normal times.
+- Just-in-time production requires large stocks of parts.
+- Managers believe the just-in-case strategy is too expensive.
+E: "to buy from several suppliers in different regions" とあります。
+
+Q: The word "exposed" is closest in meaning to
+- *vulnerable
+- famous
+- protected
+- open-minded
+E: left companies exposed は「会社を無防備な（影響を受けやすい）状態にした」という意味で、vulnerable が最も近い意味です。
+
+### The Science of Queues
+Waiting in line is a common frustration, but research suggests that how long a wait feels can matter as much as how long it actually is. People tend to overestimate waiting times when they have nothing to do, so many businesses provide distractions such as mirrors near lifts or screens in waiting areas. Uncertainty also makes waits feel longer: customers who are told how long they will wait are usually more patient than those who are not, even if the actual wait is the same. Fairness matters too. A single line that feeds several counters is often preferred to separate lines, because no one can be overtaken by a person who arrived later, although the single line may look longer.
+
+[EGAB]
+Q: People who have nothing to do while waiting tend to think the wait is shorter than it really is.
+A: B
+E: 本文は "People tend to overestimate waiting times when they have nothing to do" と述べています（長く感じる）。本文と矛盾します（False）。
+
+Q: Telling customers how long they will wait can make them more patient.
+A: A
+E: 待ち時間を伝えられた客のほうが辛抱強いとあるので、正しいといえます（True）。
+
+Q: A single line that feeds several counters reduces the actual waiting time.
+A: C
+E: 一本の列が好まれる理由は公平さであり、実際の待ち時間が短くなるかどうかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: What is the main point of the passage?
+- *The experience of waiting depends on factors other than its actual length.
+- Businesses should reduce the number of counters.
+- Mirrors near lifts make lifts arrive faster.
+- People always prefer separate lines.
+E: 本文の冒頭で「待ち時間がどう感じられるかも、実際の長さと同じくらい重要」と述べ、その要因を説明しています。
+
+Q: Why do some businesses place mirrors near lifts?
+- *To give people something to do so the wait feels shorter.
+- To make the lift area look larger.
+- To help people check that the lift is safe.
+- To reduce the actual waiting time.
+E: 何もすることがないと待ち時間を長く感じるため、気を紛らわせるものを置く、という文脈です。
+
+Q: Why is a single line often preferred to separate lines?
+- *No one can be overtaken by someone who arrived later.
+- It always looks shorter.
+- It requires fewer staff.
+- It allows customers to choose their counter.
+E: "because no one can be overtaken by a person who arrived later" とあります。
+
+Q: The word "overestimate" is closest in meaning to
+- *think something is larger than it really is
+- think something is smaller than it really is
+- measure something accurately
+- forget something completely
+E: over（過大に）+ estimate（見積もる）で、「実際より大きく見積もる」という意味です。
+
+[TGE]
+Q: According to the passage, which of the following makes a wait feel longer?
+- *Not knowing how long the wait will be
+- Having a screen to watch
+- Standing in a single line
+- Being told the expected waiting time
+E: "Uncertainty also makes waits feel longer" とあります。
+
+Q: The phrase "feeds several counters" means that the line
+- *sends people to a number of service points
+- provides food at the counters
+- grows longer at several counters
+- closes some of the counters
+E: 1 本の列から複数の窓口へ人を送り出す、という意味です。feed には「供給する・送り込む」の意味があります。
+
+Q: What does the passage suggest about a single line?
+- *It may look longer even though it is preferred.
+- It is the fastest way to serve customers.
+- It is unpopular because it looks long.
+- It is used only in banks.
+E: "although the single line may look longer" とあります。
+
+Q: The word "frustration" is closest in meaning to
+- *annoyance
+- celebration
+- surprise
+- relief
+E: frustration は「いら立ち」の意味で、annoyance が最も近い意味です。
+
+### Urban Heat and Trees
+Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Roads and buildings absorb heat during the day and release it at night, while air conditioners and vehicles add further warmth. Planting trees is one of the most widely recommended responses, as shade and evaporation from leaves can lower local temperatures. However, trees take years to grow, and in dense city centres there may be little space for them. Some cities have therefore turned to "cool roofs" painted in light colours that reflect sunlight. Researchers caution that no single measure is sufficient on its own; the greatest benefits are likely to come from combining several approaches.
+
+[EGAB]
+Q: Air conditioners contribute to the warmth of cities.
+A: A
+E: "air conditioners and vehicles add further warmth" とあるので正しいといえます（True）。
+
+Q: Cool roofs are more effective than trees at lowering city temperatures.
+A: C
+E: 涼しい屋根と樹木の効果の比較は書かれていません（Cannot say）。
+
+Q: Researchers believe that planting trees alone is enough to solve the problem.
+A: B
+E: 研究者は "no single measure is sufficient on its own" と注意しています。本文と矛盾します（False）。
+
+[EIMG]
+Q: Why have some cities turned to cool roofs?
+- *Trees take time to grow and there may be little space for them.
+- Cool roofs are cheaper than air conditioners.
+- Trees make cities warmer at night.
+- Light colours absorb more heat.
+E: 樹木は育つのに時間がかかり、都心には植える場所が少ないため、とあります。
+
+Q: How do cool roofs work, according to the passage?
+- *They reflect sunlight because of their light colours.
+- They absorb heat during the day.
+- They provide shade for streets.
+- They release water through evaporation.
+E: "painted in light colours that reflect sunlight" とあります。
+
+Q: What do researchers recommend?
+- *Combining several approaches
+- Relying only on cool roofs
+- Removing roads from city centres
+- Banning vehicles in summer
+E: "the greatest benefits are likely to come from combining several approaches" とあります。
+
+Q: The word "dense" in the passage is closest in meaning to
+- *crowded
+- dark
+- quiet
+- wealthy
+E: dense city centres は「建物が密集した都心」の意味で、crowded が最も近い意味です。
+
+[TGE]
+Q: What is the "urban heat island effect"?
+- *Cities being warmer than the surrounding countryside
+- Islands being warmer than the mainland
+- Buildings losing heat at night
+- Trees cooling the air in parks
+E: 第 1 文で説明されています。
+
+Q: According to the passage, how do trees lower temperatures?
+- *Through shade and evaporation from their leaves
+- By absorbing heat from roads
+- By reflecting sunlight with their roots
+- By reducing the number of vehicles
+E: "shade and evaporation from leaves can lower local temperatures" とあります。
+
+Q: The word "caution" in the passage is closest in meaning to
+- *warn
+- agree
+- prove
+- forget
+E: caution は動詞で「注意を促す・警告する」という意味です。
+
+Q: Which of the following is NOT mentioned as a cause of urban heat?
+- *Factories burning coal
+- Roads absorbing heat
+- Buildings releasing heat at night
+- Vehicles
+E: 工場や石炭については書かれていません。
+
+### Four-Day School Weeks
+In some rural areas, schools have moved to a four-day week, with longer school days to make up for the lost day. Supporters say the change saves money on transport and heating, and helps schools attract teachers who value the extra day off. Research on its effects on learning is mixed. Some studies have found small declines in test scores, particularly in mathematics, while others have found no significant difference. Concerns have also been raised about pupils from low-income families, who may lose access to school meals and supervision on the fifth day. Several districts now offer optional activities on that day, although attendance is often low.
+
+[EGAB]
+Q: Schools with a four-day week have longer school days.
+A: A
+E: "with longer school days to make up for the lost day" とあります（True）。
+
+Q: All studies have found that the four-day week lowers test scores.
+A: B
+E: 下がったとする研究もあれば "no significant difference" とする研究もある、とあります。"All" は本文と矛盾します（False）。
+
+Q: Teachers in four-day-week schools are paid more than teachers in other schools.
+A: C
+E: 先生の給料については書かれていません（Cannot say）。
+
+[EIMG]
+Q: Which benefit of the four-day week is mentioned in the passage?
+- *Savings on transport and heating
+- Higher test scores in mathematics
+- More school meals for pupils
+- Shorter school days
+E: "saves money on transport and heating" とあります。
+
+Q: What concern is raised about pupils from low-income families?
+- *They may lose access to school meals and supervision on the fifth day.
+- They may not be able to afford transport.
+- They may have to attend school on five days.
+- They may find the longer days too tiring.
+E: 第 5 日目に給食や見守りがなくなるおそれがある、とあります。
+
+Q: What does the passage say about the optional activities?
+- *Attendance is often low.
+- They are compulsory for all pupils.
+- They have improved test scores.
+- They are offered by every district.
+E: "although attendance is often low" とあります。"Several districts" であり、すべての地区ではありません。
+
+Q: The word "mixed" in the passage is closest in meaning to
+- *not consistent
+- very positive
+- complete
+- recent
+E: research is mixed は「研究結果がまちまちである」という意味です。
+
+[TGE]
+Q: What is the main purpose of the passage?
+- *To describe the reasons for and concerns about the four-day school week
+- To argue that all schools should adopt a four-day week
+- To explain how to improve mathematics scores
+- To compare rural and urban teachers
+E: 本文は利点・研究結果・懸念をそれぞれ紹介しています。
+
+Q: The phrase "make up for" is closest in meaning to
+- *compensate for
+- invent
+- decorate
+- apologise for
+E: make up for は「埋め合わせる」の意味です。
+
+Q: According to the passage, why may the four-day week help attract teachers?
+- *Some teachers value having an extra day off.
+- Teachers are paid more.
+- Teachers have shorter working days.
+- Teachers do not need to teach mathematics.
+E: "attract teachers who value the extra day off" とあります。
+
+Q: In which subject did some studies find declines in test scores?
+- *Mathematics
+- Reading
+- Science
+- History
+E: "particularly in mathematics" とあります。
+
+### Digital Detox Holidays
+A growing number of hotels offer "digital detox" packages, in which guests hand over their phones on arrival and spend their stay without internet access. The packages appeal to people who feel overwhelmed by constant notifications and want to reconnect with nature or family. Some guests report feeling calmer and sleeping better. However, critics point out that a few days without devices may do little to change long-term habits, and that guests often return to their previous behaviour as soon as they go home. Psychologists suggest that small, regular changes, such as switching off notifications in the evening, may have a more lasting effect than an occasional break.
+
+[EGAB]
+Q: Guests on digital detox packages give their phones to the hotel when they arrive.
+A: A
+E: "guests hand over their phones on arrival" とあります（True）。
+
+Q: Every guest who takes a digital detox package sleeps better.
+A: C
+E: "Some guests report ... sleeping better" とあるだけで、全員かどうかはわかりません（Cannot say）。
+
+Q: Psychologists believe that occasional breaks are more effective than small regular changes.
+A: B
+E: 心理学者は小さな習慣の変化のほうが "more lasting effect" を持つかもしれないと述べています。本文と逆です（False）。
+
+[EIMG]
+Q: Who are digital detox packages designed to appeal to?
+- *People who feel overwhelmed by constant notifications
+- People who want faster internet access
+- People who work in hotels
+- People who cannot afford phones
+E: "appeal to people who feel overwhelmed by constant notifications" とあります。
+
+Q: What do critics say about digital detox packages?
+- *Guests often return to their old habits after going home.
+- They are too expensive for most families.
+- They make guests feel anxious.
+- Hotels do not keep guests' phones safe.
+E: "guests often return to their previous behaviour as soon as they go home" とあります。
+
+Q: What do psychologists suggest?
+- *Making small, regular changes such as switching off notifications in the evening
+- Taking a digital detox holiday every month
+- Giving up phones completely
+- Using phones only at hotels
+E: 最後の文に書かれています。
+
+Q: The word "lasting" is closest in meaning to
+- *long-term
+- final
+- quick
+- expensive
+E: lasting effect は「長続きする効果」の意味です。
+
+[TGE]
+Q: What is the writer's overall view of digital detox holidays?
+- *They may offer short-term benefits but are less effective than regular habit changes.
+- They are the best way to change long-term habits.
+- They have no benefits at all.
+- They should be banned by hotels.
+E: 一部の客には効果があると認めつつ、長期的な習慣の変化には小さな変化のほうが有効かもしれないとしています。
+
+Q: The word "overwhelmed" is closest in meaning to
+- *feeling there is too much to deal with
+- feeling bored
+- feeling excited
+- feeling lonely
+E: overwhelmed は「圧倒されて対処しきれない」という意味です。
+
+Q: Which effect do some guests report?
+- *Feeling calmer
+- Feeling more connected to the internet
+- Working harder
+- Spending less money
+E: "Some guests report feeling calmer" とあります。
+
+Q: The phrase "do little to" in the passage means
+- *have only a small effect on
+- do something quickly
+- make something smaller
+- have a large effect on
+E: do little to change は「変えることにほとんど役立たない」という意味です。
+
+### Repair Cafés
+Repair cafés are community events where volunteers help people fix broken items, from toasters to bicycles, free of charge. The first was held in the Netherlands in 2009, and the idea has since spread to many countries. Organisers say the events reduce waste and teach practical skills, as visitors are encouraged to take part in the repair rather than simply watch. They also provide a place for neighbours to meet. Not every item can be saved, however. Some products are designed in ways that make them difficult to open, and spare parts may be unavailable. Supporters of repair cafés have therefore called on manufacturers to make products easier to repair.
+
+[EGAB]
+Q: Visitors to repair cafés have to pay for repairs.
+A: B
+E: "free of charge" とあります。本文と矛盾します（False）。
+
+Q: The first repair café was held in the Netherlands.
+A: A
+E: "The first was held in the Netherlands in 2009" とあります（True）。
+
+Q: Most items brought to repair cafés are successfully repaired.
+A: C
+E: "Not every item can be saved" とはありますが、どれくらいの割合が直るかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: Which benefit of repair cafés is NOT mentioned?
+- *They help manufacturers sell more products.
+- They reduce waste.
+- They teach practical skills.
+- They give neighbours a place to meet.
+E: 製造業者の売り上げについては書かれていません。
+
+Q: Why can some items not be repaired?
+- *They are hard to open, or spare parts are not available.
+- The volunteers lack enough time.
+- The items are too old to be used safely.
+- Visitors refuse to take part in the repair.
+E: "difficult to open, and spare parts may be unavailable" とあります。
+
+Q: What have supporters of repair cafés asked manufacturers to do?
+- *Make products easier to repair
+- Sponsor repair cafés
+- Lower the prices of their products
+- Stop selling toasters
+E: 最後の文に書かれています。
+
+Q: The phrase "free of charge" is closest in meaning to
+- *without payment
+- without permission
+- without help
+- without delay
+E: free of charge は「無料で」という意味です。
+
+[TGE]
+Q: What are visitors encouraged to do at repair cafés?
+- *Take part in the repair themselves
+- Watch the volunteers silently
+- Leave their items for collection later
+- Buy new spare parts
+E: "visitors are encouraged to take part in the repair rather than simply watch" とあります。
+
+Q: The phrase "called on" in the last sentence is closest in meaning to
+- *asked
+- visited
+- telephoned
+- thanked
+E: call on someone to do は「〜に…するよう求める」という意味です。
+
+Q: What can be inferred about repair cafés?
+- *They have become popular beyond the country where they started.
+- They are run by manufacturers.
+- They only repair electronic items.
+- They were first held in the 1990s.
+E: "the idea has since spread to many countries" から読み取れます。
+
+Q: The word "spare" in "spare parts" is closest in meaning to
+- *replacement
+- free
+- broken
+- extra-large
+E: spare parts は「交換用の部品」という意味です。
+
+### Online Learning for Adults
+Online courses have made it possible for adults to study new subjects without attending a college. Many courses are free or inexpensive, and learners can study at their own pace. However, completion rates are often low; in some free courses, fewer than one in ten people who sign up reach the end. Researchers suggest several reasons. Without fixed deadlines, learners may postpone their studies until they lose interest, and studying alone can make it hard to stay motivated. Courses that include regular group discussions or deadlines tend to have higher completion rates, although they offer less flexibility. Learners who set a specific weekly study time are also more likely to finish.
+
+[EGAB]
+Q: In some free online courses, fewer than ten percent of learners finish.
+A: A
+E: "fewer than one in ten people who sign up reach the end" とあります（True）。
+
+Q: Courses with deadlines offer more flexibility than courses without them.
+A: B
+E: 締め切りのある講座は "offer less flexibility" とあります。本文と逆です（False）。
+
+Q: Paid online courses have higher completion rates than free ones.
+A: C
+E: 有料と無料の講座の修了率の比較は書かれていません（Cannot say）。
+
+[EIMG]
+Q: According to the passage, why do many learners fail to complete online courses?
+- *They put off studying without deadlines and find it hard to stay motivated alone.
+- The courses are too expensive.
+- The courses are too short.
+- They are not allowed to study at their own pace.
+E: 締め切りがないと先延ばしになり、一人ではやる気を保ちにくい、とあります。
+
+Q: Which type of course tends to have higher completion rates?
+- *Courses with regular group discussions or deadlines
+- Courses with no fixed schedule
+- Courses that are completely free
+- Courses that last only one week
+E: 本文に書かれています。
+
+Q: What advice for learners can be taken from the passage?
+- *Set a specific study time each week.
+- Study only when you feel like it.
+- Choose courses without any deadlines.
+- Avoid group discussions.
+E: "Learners who set a specific weekly study time are also more likely to finish." とあります。
+
+Q: The word "postpone" is closest in meaning to
+- *delay
+- finish
+- begin
+- repeat
+E: postpone は「延期する・先延ばしにする」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *Why many adults do not finish online courses and what helps them finish
+- How to create an online course
+- Why colleges are closing
+- How to choose a cheap course
+E: 本文は修了率が低い理由と、修了しやすくなる条件を説明しています。
+
+Q: The phrase "at their own pace" means
+- *at a speed that suits each learner
+- as fast as possible
+- at the same speed as other learners
+- only during the weekend
+E: 自分に合った速さで、という意味です。
+
+Q: According to the passage, what is the trade-off of courses with deadlines?
+- *They have higher completion rates but offer less flexibility.
+- They are cheaper but harder.
+- They are more flexible but less popular.
+- They are shorter but more expensive.
+E: 修了率は高いが柔軟性は低い、という関係です。
+
+Q: The word "motivated" is closest in meaning to
+- *eager to continue
+- tired
+- confused
+- satisfied
+E: stay motivated は「やる気を保つ」という意味です。

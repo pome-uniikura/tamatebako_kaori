@@ -223,6 +223,8 @@ const READING_KEY = 'webtest-study:reading';
 export interface DisplayPrefs {
   theme: 'auto' | 'light' | 'dark';
   size: 'normal' | 'large';
+  /** 高難度モード。hard のときは練習も本番形式も難問だけを出す */
+  level: 'normal' | 'hard';
 }
 
 function readLocal<T>(key: string, fallback: T): T {
@@ -243,7 +245,7 @@ function writeLocal(key: string, value: unknown): void {
 }
 
 export function loadPrefs(): DisplayPrefs {
-  return readLocal<DisplayPrefs>(PREFS_KEY, { theme: 'auto', size: 'normal' });
+  return readLocal<DisplayPrefs>(PREFS_KEY, { theme: 'auto', size: 'normal', level: 'normal' });
 }
 
 /** 設定を保存して、すぐに画面へ反映する */
@@ -254,6 +256,8 @@ export function savePrefs(prefs: DisplayPrefs): void {
   else root.dataset.theme = prefs.theme;
   if (prefs.size === 'normal') delete root.dataset.size;
   else root.dataset.size = prefs.size;
+  if (prefs.level === 'hard') root.dataset.level = 'hard';
+  else delete root.dataset.level;
   // ステータスバー（ホーム画面のアプリ）などの色も合わせる
   const colors = { light: '#ffffff', dark: '#161d25' };
   document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((m) => {
@@ -299,4 +303,14 @@ export function loadListenPrefs(): ListenPrefs {
 
 export function saveListenPrefs(prefs: ListenPrefs): void {
   writeLocal(LISTEN_KEY, prefs);
+}
+
+/** 高難度モードかどうか */
+export function isHardMode(): boolean {
+  return loadPrefs().level === 'hard';
+}
+
+/** 高難度モードを切り替える */
+export function setHardMode(on: boolean): void {
+  savePrefs({ ...loadPrefs(), level: on ? 'hard' : 'normal' });
 }

@@ -1,0 +1,632 @@
+[
+ {
+  "id": "tng-douigom-001",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「順を追って次々に」という意味の語はどれか。",
+  "choices": [
+   "順次",
+   "寡黙",
+   "倹約",
+   "追憶",
+   "成就"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「逐次」「順次」が「順を追って次々に」という意味です。"
+ },
+ {
+  "id": "tng-douigom-002",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「少しずつ、だんだんと」という意味の語はどれか。",
+  "choices": [
+   "催促",
+   "徐々",
+   "貯蓄",
+   "罷免",
+   "欠乏"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「漸次」「徐々」が「少しずつ、だんだんと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-003",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「将来に望みをかけること」という意味の語はどれか。",
+  "choices": [
+   "錯誤",
+   "期待",
+   "催促",
+   "苦心",
+   "方法"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「嘱望」「期待」が「将来に望みをかけること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-004",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「見ていながら、そのままにしておくこと」という意味の語はどれか。",
+  "choices": [
+   "瞬間",
+   "一掃",
+   "綿密",
+   "腐心",
+   "黙認"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「看過」「黙認」が「見ていながら、そのままにしておくこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-005",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「きず、欠点」という意味の語はどれか。",
+  "choices": [
+   "欠陥",
+   "決心",
+   "危惧",
+   "啓発",
+   "案外"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「瑕疵」「欠陥」が「きず、欠点」という意味です。"
+ },
+ {
+  "id": "tng-douigom-006",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「すっかり取り除くこと」という意味の語はどれか。",
+  "choices": [
+   "精通",
+   "杜撰",
+   "重要",
+   "払拭",
+   "介抱"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「払拭」「一掃」が「すっかり取り除くこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-007",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「事態がさしせまること」という意味の語はどれか。",
+  "choices": [
+   "切迫",
+   "経験",
+   "欠乏",
+   "冷静",
+   "不足"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「逼迫」「切迫」が「事態がさしせまること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-008",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「事情をくみ取って考えに入れること」という意味の語はどれか。",
+  "choices": [
+   "用意",
+   "進歩",
+   "是認",
+   "考慮",
+   "吐露"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「斟酌」「考慮」が「事情をくみ取って考えに入れること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-009",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「気にかかって不安に思うこと」という意味の語はどれか。",
+  "choices": [
+   "追憶",
+   "払拭",
+   "啓蒙",
+   "平凡",
+   "懸念"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「懸念」「危惧」が「気にかかって不安に思うこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-010",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「それまでのやり方を受け継ぐこと」という意味の語はどれか。",
+  "choices": [
+   "空前",
+   "了解",
+   "踏襲",
+   "拘泥",
+   "手腕"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「踏襲」「継承」が「それまでのやり方を受け継ぐこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-011",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「めったにないこと」という意味の語はどれか。",
+  "choices": [
+   "応答",
+   "宿命",
+   "帰省",
+   "廉価",
+   "希少"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「稀有」「希少」が「めったにないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-012",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「途中で行き詰まってだめになること」という意味の語はどれか。",
+  "choices": [
+   "警戒",
+   "応答",
+   "頓挫",
+   "重要",
+   "親密"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「頓挫」「挫折」が「途中で行き詰まってだめになること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-013",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「これまでに一度もなかったこと」という意味の語はどれか。",
+  "choices": [
+   "徐々",
+   "空前",
+   "稀有",
+   "歴然",
+   "架空"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「未曾有」「空前」が「これまでに一度もなかったこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-014",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「人々に知識を与え、理解を深めさせること」という意味の語はどれか。",
+  "choices": [
+   "漸次",
+   "啓発",
+   "帰郷",
+   "薄情",
+   "順次"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「啓発」「啓蒙」が「人々に知識を与え、理解を深めさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-015",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「ためらうこと」という意味の語はどれか。",
+  "choices": [
+   "瑣末",
+   "逡巡",
+   "希少",
+   "節約",
+   "手腕"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「逡巡」「躊躇」が「ためらうこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-016",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「こだわって離れないこと」という意味の語はどれか。",
+  "choices": [
+   "同意",
+   "拘泥",
+   "啓発",
+   "一掃",
+   "風潮"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「拘泥」「固執」が「こだわって離れないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-017",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「最後までやり通すこと」という意味の語はどれか。",
+  "choices": [
+   "貫徹",
+   "一掃",
+   "欠如",
+   "有数",
+   "指図"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「貫徹」「完遂」が「最後までやり通すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-018",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「心の中を包み隠さず打ち明けること」という意味の語はどれか。",
+  "choices": [
+   "出版",
+   "安価",
+   "虚構",
+   "披瀝",
+   "推移"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「披瀝」「吐露」が「心の中を包み隠さず打ち明けること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-019",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「いいかげんで手落ちが多いこと」という意味の語はどれか。",
+  "choices": [
+   "沈着",
+   "推移",
+   "加盟",
+   "宿命",
+   "粗雑"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「杜撰」「粗雑」が「いいかげんで手落ちが多いこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-020",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「取るに足りない小さなこと」という意味の語はどれか。",
+  "choices": [
+   "欠陥",
+   "瑣末",
+   "公表",
+   "廉価",
+   "緻密"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「瑣末」「些細」が「取るに足りない小さなこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-021",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「身の回りにあって、ありふれていること」という意味の語はどれか。",
+  "choices": [
+   "卑近",
+   "格別",
+   "欠陥",
+   "推移",
+   "加入"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「卑近」「身近」が「身の回りにあって、ありふれていること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-022",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「動作や判断がすばやいこと」という意味の語はどれか。",
+  "choices": [
+   "敏捷",
+   "欠如",
+   "興味",
+   "屈指",
+   "重要"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「敏捷」「機敏」が「動作や判断がすばやいこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-023",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「親しく付き合っていること」という意味の語はどれか。",
+  "choices": [
+   "運命",
+   "懇意",
+   "拘泥",
+   "欠落",
+   "宿命"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「懇意」「親密」が「親しく付き合っていること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-024",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「過去を思い返すこと」という意味の語はどれか。",
+  "choices": [
+   "手本",
+   "欠如",
+   "卑近",
+   "苦心",
+   "回顧"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「回顧」「追憶」が「過去を思い返すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-025",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「広く配ること」という意味の語はどれか。",
+  "choices": [
+   "歴然",
+   "配布",
+   "漸次",
+   "欠点",
+   "未来"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「頒布」「配布」が「広く配ること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-026",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「早くするように促すこと」という意味の語はどれか。",
+  "choices": [
+   "催促",
+   "期待",
+   "簡単",
+   "返答",
+   "緻密"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「督促」「催促」が「早くするように促すこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-027",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「職をやめさせること」という意味の語はどれか。",
+  "choices": [
+   "消息",
+   "一見",
+   "罷免",
+   "精通",
+   "徐々"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「罷免」「解任」が「職をやめさせること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-028",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「仕事を人に頼んで任せること」という意味の語はどれか。",
+  "choices": [
+   "躊躇",
+   "未曾有",
+   "準備",
+   "卑近",
+   "依頼"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "「委嘱」「依頼」が「仕事を人に頼んで任せること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-029",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「考えや知識の誤り」という意味の語はどれか。",
+  "choices": [
+   "希少",
+   "達成",
+   "誤謬",
+   "綿密",
+   "欠陥"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "「誤謬」「錯誤」が「考えや知識の誤り」という意味です。"
+ },
+ {
+  "id": "tng-douigom-030",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「ちらっと見ること」という意味の語はどれか。",
+  "choices": [
+   "瑕疵",
+   "啓発",
+   "委細",
+   "一瞥",
+   "踏襲"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「一瞥」「一見」が「ちらっと見ること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-031",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「きわめて短い時間」という意味の語はどれか。",
+  "choices": [
+   "瞬間",
+   "命令",
+   "徐々",
+   "錯誤",
+   "身近"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「刹那」「瞬間」が「きわめて短い時間」という意味です。"
+ },
+ {
+  "id": "tng-douigom-032",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「ありふれていて、特に優れたところがないこと」という意味の語はどれか。",
+  "choices": [
+   "凡庸",
+   "特別",
+   "措置",
+   "運命",
+   "向上"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「凡庸」「平凡」が「ありふれていて、特に優れたところがないこと」という意味です。"
+ },
+ {
+  "id": "tng-douigom-033",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「ほかより特に優れていること」という意味の語はどれか。",
+  "choices": [
+   "寄与",
+   "決意",
+   "生涯",
+   "秀逸",
+   "釈明"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "「傑出」「秀逸」が「ほかより特に優れていること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-034",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「心が広く、人を受け入れること」という意味の語はどれか。",
+  "choices": [
+   "寛容",
+   "看病",
+   "配布",
+   "弁明",
+   "努力"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "「寛容」「寛大」が「心が広く、人を受け入れること」という意味です。"
+ },
+ {
+  "id": "tng-douigom-035",
+  "domain": "douigo",
+  "type": "single",
+  "hard": true,
+  "question": "「あるべきものが欠けていること」という意味の語はどれか。",
+  "choices": [
+   "解任",
+   "欠如",
+   "貯金",
+   "些細",
+   "架空"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "「欠如」「欠落」が「あるべきものが欠けていること」という意味です。"
+ }
+]

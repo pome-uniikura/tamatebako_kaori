@@ -44,6 +44,18 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
       <p class="small muted" id="overall-detail"></p>
     </div>
 
+    {
+      hasQuestions && (
+        <label class="hard-toggle">
+          <input type="checkbox" id="hard-mode" role="switch" />
+          <span class="hard-toggle-text">
+            <strong>高難度モード</strong>
+            <span class="small muted">オンのときは、練習も本番形式も難問だけを出題します</span>
+          </span>
+        </label>
+      )
+    }
+
     <div class="btn-row stack plan-actions" id="plan-actions">
       {
         hasQuestions && (
@@ -129,10 +141,11 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
             {qCount > 0 && (
               <div class="domain-actions above">
                 <a class="btn btn-sm" href={url(`certs/${cert.id}/quiz/?domain=${d.id}`)}>
-                  練習 {qCount} 問
+                  <span class="when-normal">練習&nbsp;{qCount}&nbsp;問</span>
+                  <span class="when-hard">難問&nbsp;{hardCount}&nbsp;問</span>
                 </a>
                 {hardCount > 0 && (
-                  <a class="btn btn-sm btn-hard" href={url(`certs/${cert.id}/quiz/?domain=${d.id}&level=hard`)}>
+                  <a class="btn btn-sm btn-hard hide-when-hard" href={url(`certs/${cert.id}/quiz/?domain=${d.id}&level=hard`)}>
                     難問 {hardCount}
                   </a>
                 )}
@@ -257,7 +270,14 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
   <script type="application/json" id="cert-line" set:html={JSON.stringify(line)} />
   <script>
     import type { CertSummary } from '../../../lib/data';
-    import { getReadingPos, loadProgress, setPlan } from '../../../lib/storage';
+    import { getReadingPos, isHardMode, loadProgress, setHardMode, setPlan } from '../../../lib/storage';
+
+    // 高難度モードの切り替え（表示はルートの data-level で CSS が切り替える）
+    const hardBox = document.getElementById('hard-mode') as HTMLInputElement | null;
+    if (hardBox) {
+      hardBox.checked = isHardMode();
+      hardBox.addEventListener('change', () => setHardMode(hardBox.checked));
+    }
     import { certProgress, daysLabel, daysUntil, domainAccuracy, nextAction, paceText, readJson, weakDomains } from '../../../lib/progress';
 
     const base = import.meta.env.BASE_URL.replace(/\/$/, '');

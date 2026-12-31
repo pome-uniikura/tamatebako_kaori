@@ -1,0 +1,518 @@
+// 難問用の本文（英語）その 3
+### Corporate Volunteering
+Many companies now give employees paid time off to volunteer for charities. Supporters say these programmes improve staff morale, help employees develop skills such as leadership and teamwork, and strengthen links between companies and local communities. Charities, however, have mixed views. Skilled volunteers, such as accountants who help with financial planning, can be extremely valuable. But groups of employees who arrive for a single day to paint a building may require more staff time to organise than the work is worth. Some charities have therefore asked companies to offer longer-term, skills-based support rather than one-off group activities.
+
+[EGAB]
+Q: Some companies pay employees while they volunteer.
+A: A
+E: "give employees paid time off to volunteer" とあります（True）。
+
+Q: Charities believe that all corporate volunteering is valuable to them.
+A: B
+E: "Charities, however, have mixed views." とあり、1 日だけの作業は手間に見合わないこともあると述べています。本文と矛盾します（False）。
+
+Q: Employees who volunteer are more likely to be promoted.
+A: C
+E: 昇進については書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why might a one-day group activity be a problem for a charity?
+- *Organising it may take more staff time than the work is worth.
+- The employees may not arrive on time.
+- The charity cannot pay the employees.
+- The activity may be too long.
+E: 本文に書かれています。
+
+Q: What have some charities asked companies to offer?
+- *Longer-term, skills-based support
+- More one-day group activities
+- Larger donations of money
+- Fewer volunteers
+E: 最後の文に書かれています。
+
+Q: Which benefit for employees is mentioned?
+- *Developing skills such as leadership and teamwork
+- Higher salaries
+- Longer holidays
+- Free training courses
+E: 本文に書かれています。
+
+Q: The word "morale" is closest in meaning to
+- *the confidence and enthusiasm of a group
+- the rules of a company
+- the number of employees
+- the income of a company
+E: staff morale は「従業員の士気」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *Corporate volunteering is most useful to charities when it is skills-based and long-term.
+- Companies should stop volunteering programmes.
+- Painting buildings is the most valuable volunteer work.
+- Charities do not need volunteers.
+E: 慈善団体の見方を踏まえ、技能を生かした継続的な支援が求められている、という流れです。
+
+Q: The phrase "one-off" is closest in meaning to
+- *happening only once
+- happening every week
+- very expensive
+- carefully planned
+E: one-off は「一回限りの」の意味です。
+
+Q: Which example of a skilled volunteer is given?
+- *An accountant helping with financial planning
+- A painter decorating a building
+- A teacher running a class
+- A driver delivering food
+E: 本文に書かれています。
+
+Q: The word "strengthen" is closest in meaning to
+- *make stronger
+- cut off
+- replace
+- measure
+E: strengthen links は「つながりを強める」の意味です。
+
+### Automated Checkouts
+Self-service checkouts have become common in supermarkets. Retailers say they reduce queues and allow staff to focus on other tasks, such as restocking shelves or helping customers find products. Many shoppers like the speed and privacy they offer, especially for small purchases. However, some customers find the machines frustrating, particularly when an item is not recognised and they must wait for a staff member to help. Studies have also found that losses from theft and scanning mistakes can be higher at self-service tills. As a result, some supermarkets have reduced the number of machines or limited them to customers buying only a few items.
+
+[EGAB]
+Q: Some supermarkets have reduced the number of self-service checkouts.
+A: A
+E: 最後の文に書かれています（True）。
+
+Q: Self-service checkouts have completely replaced staffed tills in supermarkets.
+A: C
+E: 本文から、有人レジが完全になくなったかどうかは判断できません。ただし一部のスーパーは台数を減らしています。完全に置き換えたかは書かれていません（Cannot say）。
+
+Q: Studies have found that losses from theft are lower at self-service tills.
+A: B
+E: "losses from theft and scanning mistakes can be higher at self-service tills" とあります。本文と逆です（False）。
+
+[EIMG]
+Q: Which advantage of self-service checkouts do retailers mention?
+- *They allow staff to focus on other tasks.
+- They make products cheaper.
+- They prevent theft.
+- They help customers find products.
+E: 本文に書かれています（客が商品を探すのを手伝うのは、浮いた時間で店員がする仕事です）。
+
+Q: When do customers find the machines especially frustrating?
+- *When an item is not recognised and they must wait for help
+- When they buy only a few items
+- When the supermarket is empty
+- When they pay in cash
+E: 本文に書かれています。
+
+Q: How have some supermarkets responded to the problems?
+- *By limiting the machines to customers with only a few items
+- By removing all staff from the checkouts
+- By raising prices
+- By opening longer hours
+E: 最後の文に書かれています。
+
+Q: The word "restocking" is closest in meaning to
+- *refilling
+- cleaning
+- counting
+- removing
+E: restock shelves は「棚に商品を補充する」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *The advantages and problems of self-service checkouts
+- How to design a supermarket
+- Why shoppers prefer small purchases
+- The history of supermarkets
+E: 本文全体の内容です。
+
+Q: Why do many shoppers like self-service checkouts?
+- *They are fast and private.
+- They are cheaper.
+- They are friendlier than staff.
+- They accept more types of payment.
+E: "Many shoppers like the speed and privacy they offer" とあります。
+
+Q: The word "tills" in the passage is closest in meaning to
+- *checkouts
+- shelves
+- shopping bags
+- receipts
+E: till は「レジ」の意味です。
+
+Q: What can be inferred from the last sentence?
+- *Supermarkets found that the machines did not suit every situation.
+- Supermarkets plan to remove all staff.
+- Customers buying many items prefer the machines.
+- The machines have become more popular.
+E: 台数を減らしたり、少量購入に限ったりしたことから、すべての場面に向いているわけではないと判断したことが読み取れます。
+
+### Wildlife Bridges
+Roads that cut through forests can isolate animal populations and lead to collisions with vehicles. To address this, some countries have built "wildlife bridges", green overpasses covered with soil and plants that allow animals to cross safely. Monitoring has shown that many species, from deer to small mammals, use the bridges, and that collisions on nearby roads have fallen. The bridges are expensive, however, and their success depends on location. A bridge placed far from the routes animals naturally follow may be used rarely. Planners therefore study animal movements before deciding where to build, and often add fences that guide animals towards the crossing.
+
+[EGAB]
+Q: Wildlife bridges are covered with soil and plants.
+A: A
+E: 本文に書かれています（True）。
+
+Q: All wildlife bridges are used frequently by animals.
+A: B
+E: 動物の通り道から離れた橋は "may be used rarely" とあります。本文と矛盾します（False）。
+
+Q: Wildlife bridges are cheaper to build than ordinary road bridges.
+A: C
+E: 普通の橋との費用の比較は書かれていません（"expensive" とだけあります）（Cannot say）。
+
+[EIMG]
+Q: What problems can roads through forests cause?
+- *Isolating animal populations and collisions with vehicles
+- Making forests grow faster
+- Increasing the number of deer
+- Reducing traffic
+E: 第 1 文に書かれています。
+
+Q: What has monitoring of the bridges shown?
+- *Many species use them, and nearby collisions have fallen.
+- Only deer use them.
+- Collisions have increased.
+- Animals avoid them.
+E: 本文に書かれています。
+
+Q: Why do planners study animal movements before building?
+- *A bridge far from animals' usual routes may rarely be used.
+- To count the number of animals for tourists.
+- To find the cheapest location.
+- To decide which animals to remove.
+E: 本文に書かれています。
+
+Q: The word "isolate" is closest in meaning to
+- *separate
+- protect
+- feed
+- increase
+E: isolate は「孤立させる・分断する」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Wildlife bridges can work well if they are placed carefully.
+- Wildlife bridges are a waste of money.
+- Roads should never be built through forests.
+- Fences are more effective than bridges.
+E: 効果があるが、場所選びが成功の鍵だ、というのが要点です。
+
+Q: What is the purpose of the fences mentioned in the passage?
+- *To guide animals towards the crossing
+- To keep tourists away
+- To stop animals using the bridge
+- To protect the plants on the bridge
+E: 最後の文に書かれています。
+
+Q: The word "overpasses" refers to
+- *bridges that cross over a road
+- tunnels under a road
+- roads through forests
+- areas for parking
+E: green overpasses は道路の上を渡る緑の橋のことです。
+
+Q: The phrase "depends on" is closest in meaning to
+- *is determined by
+- is separate from
+- is opposite to
+- is hidden by
+E: depend on は「〜次第である」の意味です。
+
+### Second-Hand Clothing
+Buying second-hand clothes has become increasingly popular, partly because of concerns about the environmental impact of producing new garments. Online platforms make it easy to buy and sell used items, and some fashion brands now run their own resale services. However, the rise in second-hand shopping has not necessarily reduced the number of new clothes produced. Some buyers use resale sites to purchase more items overall, and some sellers buy new clothes knowing they can resell them later. Researchers argue that the environmental benefit depends on whether second-hand purchases replace new ones or simply add to total consumption.
+
+[EGAB]
+Q: Some fashion brands run their own resale services.
+A: A
+E: 本文に書かれています（True）。
+
+Q: The popularity of second-hand clothing has clearly reduced the production of new clothes.
+A: B
+E: "has not necessarily reduced the number of new clothes produced" とあります。「明らかに減らした」は本文と矛盾します（False）。
+
+Q: Most people who buy second-hand clothes do so to save money.
+A: C
+E: 理由の一部として環境への懸念が挙げられていますが、大半の人の理由が節約かどうかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: According to researchers, what does the environmental benefit depend on?
+- *Whether second-hand purchases replace new ones or add to total consumption
+- How cheap second-hand clothes are
+- Whether the clothes are sold online
+- Which brands are resold
+E: 最後の文に書かれています。
+
+Q: Which behaviour may reduce the environmental benefit of second-hand shopping?
+- *Buying new clothes with the plan of reselling them later
+- Repairing old clothes
+- Keeping clothes for a long time
+- Buying fewer items overall
+E: 本文に書かれています。
+
+Q: Why has second-hand shopping become popular, according to the passage?
+- *Partly because of concerns about the environmental impact of new clothes
+- Because new clothes are no longer sold
+- Because online platforms are free
+- Because brands have stopped making new clothes
+E: 第 1 文に書かれています。
+
+Q: The word "garments" is closest in meaning to
+- *items of clothing
+- factories
+- shops
+- fabrics
+E: garment は「衣服」の意味です。
+
+[TGE]
+Q: What is the writer's main point?
+- *Second-hand shopping helps the environment only if it replaces new purchases.
+- Second-hand shopping always helps the environment.
+- Second-hand shopping always harms the environment.
+- Fashion brands should stop selling new clothes.
+E: 環境への利点は、新品の購入を置き換えるかどうかで決まる、というのが要点です。
+
+Q: The phrase "add to" in the last sentence is closest in meaning to
+- *increase
+- replace
+- reduce
+- describe
+E: add to total consumption は「消費の総量を増やす」の意味です。
+
+Q: The word "resale" means
+- *selling again
+- buying cheaply
+- repairing
+- giving away
+E: re-（再び）+ sale で「再販売」の意味です。
+
+Q: Which statement is supported by the passage?
+- *Some buyers purchase more items overall because of resale sites.
+- Resale sites are used only by fashion brands.
+- Selling used clothes online is difficult.
+- Second-hand clothes are always cheaper.
+E: 本文に書かれています。
+
+### Library Fines
+Many public libraries have stopped charging fines for overdue books. Librarians had found that fines discouraged some people, particularly children and low-income families, from borrowing books at all. After removing fines, several libraries reported that more borrowers returned, and that most overdue books were eventually brought back. Critics worried that without fines, items would be kept longer and fewer would be available to others. Some libraries have addressed this by sending reminders and by blocking further borrowing until overdue items are returned, rather than charging money.
+
+[EGAB]
+Q: Some libraries found that fines discouraged children from borrowing books.
+A: A
+E: 本文に書かれています（True）。
+
+Q: After removing fines, libraries reported that most overdue books were never returned.
+A: B
+E: "most overdue books were eventually brought back" とあります。本文と逆です（False）。
+
+Q: Libraries that removed fines have lost a large part of their budget.
+A: C
+E: 予算への影響は書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why did libraries stop charging fines?
+- *Fines discouraged some people from borrowing at all.
+- Fines were too difficult to collect.
+- Libraries had too much money.
+- Borrowers asked for longer loans.
+E: 本文に書かれています。
+
+Q: What did critics worry about?
+- *Items would be kept longer and fewer would be available.
+- Libraries would close.
+- Children would stop reading.
+- Librarians would lose their jobs.
+E: 本文に書かれています。
+
+Q: Instead of fines, what have some libraries done?
+- *Sent reminders and blocked further borrowing until items are returned
+- Charged higher fees for membership
+- Reduced the number of books
+- Closed on weekends
+E: 最後の文に書かれています。
+
+Q: The word "overdue" is closest in meaning to
+- *not returned by the due date
+- damaged
+- very popular
+- recently published
+E: overdue は「期限を過ぎた」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *Why libraries removed fines and how they handle late returns
+- How to find books in a library
+- Why children prefer digital books
+- How libraries choose new books
+E: 本文全体の内容です。
+
+Q: The word "eventually" is closest in meaning to
+- *in the end
+- immediately
+- never
+- partly
+E: eventually は「最終的には」の意味です。
+
+Q: The word "discouraged" in the passage is closest in meaning to
+- *made people less willing
+- encouraged
+- forced
+- reminded
+E: discourage A from doing は「A に〜する気をなくさせる」の意味です。
+
+Q: Which group is mentioned as being especially affected by fines?
+- *Low-income families
+- University students
+- Older people
+- Teachers
+E: "particularly children and low-income families" とあります。
+
+### Noise and Concentration
+Many people find it hard to concentrate in noisy environments, but not all noise has the same effect. Studies suggest that irrelevant speech, such as nearby conversations, is particularly distracting because the brain automatically tries to process words. Steady background sounds, such as rain or a fan, are often less disruptive and may even help some people focus by masking sudden noises. Individual differences are large, however: some people work best in near silence, while others prefer a moderate level of sound. Rather than following general rules, the researchers suggest that people experiment to find the conditions that suit them.
+
+[EGAB]
+Q: Nearby conversations are especially distracting, according to the studies.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Steady background sounds always improve concentration.
+A: B
+E: "often less disruptive and may even help some people" とあり、さらに個人差が大きいと述べています。"always improve" は本文と矛盾します（False）。
+
+Q: Most people work best in complete silence.
+A: C
+E: 静かな環境を好む人と、適度な音を好む人がいるとあるだけで、多数派がどちらかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why is irrelevant speech particularly distracting?
+- *The brain automatically tries to process the words.
+- It is usually louder than other noises.
+- It happens suddenly.
+- It is difficult to hear.
+E: 本文に書かれています。
+
+Q: How can steady background sounds help some people?
+- *By masking sudden noises
+- By making them sleepy
+- By making conversations louder
+- By reminding them to take breaks
+E: 本文に書かれています。
+
+Q: What do the researchers suggest?
+- *People should experiment to find what suits them.
+- Everyone should work in silence.
+- Offices should play rain sounds.
+- People should avoid working near others.
+E: 最後の文に書かれています。
+
+Q: The word "masking" is closest in meaning to
+- *covering up
+- creating
+- recording
+- repeating
+E: mask は「覆い隠す」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Different kinds of noise affect concentration differently, and individuals vary.
+- All noise harms concentration equally.
+- Silence is always best for work.
+- Conversations help people focus.
+E: 本文全体の要点です。
+
+Q: The word "irrelevant" is closest in meaning to
+- *not connected to what you are doing
+- very loud
+- interesting
+- in a foreign language
+E: irrelevant は「無関係な」の意味です。
+
+Q: Which is given as an example of a steady background sound?
+- *A fan
+- A ringing phone
+- A nearby conversation
+- A door slamming
+E: "such as rain or a fan" とあります。
+
+Q: The word "moderate" in the passage is closest in meaning to
+- *medium
+- very high
+- zero
+- changing
+E: moderate は「適度な・中程度の」の意味です。
+
+### Plant-Based Meat
+Plant-based meat substitutes have attracted consumers who want to eat less meat for health, environmental or animal welfare reasons. Sales grew quickly for several years, but in some markets growth has recently slowed. Analysts point to several possible causes: the products are often more expensive than the meat they imitate, some consumers are unhappy with the taste, and others are concerned that the products are highly processed. Manufacturers are responding by reducing prices and simplifying ingredient lists. Whether these changes will restore growth remains to be seen.
+
+[EGAB]
+Q: Sales of plant-based meat substitutes grew quickly for several years.
+A: A
+E: 本文に書かれています（True）。
+
+Q: The changes made by manufacturers have already restored sales growth.
+A: B
+E: "Whether these changes will restore growth remains to be seen." とあり、まだわかっていません。「すでに回復した」は本文と矛盾します（False）。
+
+Q: Plant-based meat substitutes are healthier than the meat they imitate.
+A: C
+E: 健康面の比較は書かれていません（Cannot say）。
+
+[EIMG]
+Q: Which reason for slower growth is NOT mentioned?
+- *Products are difficult to find in shops.
+- Products are often more expensive than meat.
+- Some consumers dislike the taste.
+- Some consumers worry that the products are highly processed.
+E: 店で見つけにくいことは書かれていません。
+
+Q: How are manufacturers responding?
+- *By reducing prices and simplifying ingredient lists
+- By stopping production
+- By adding more ingredients
+- By selling only in restaurants
+E: 本文に書かれています。
+
+Q: The phrase "remains to be seen" means
+- *is not yet known
+- is clearly visible
+- has been proved
+- is unimportant
+E: remain to be seen は「まだわからない」の意味です。
+
+Q: The word "imitate" is closest in meaning to
+- *copy
+- replace
+- cook
+- avoid
+E: imitate は「まねる」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *Growth in plant-based meat has slowed for several reasons, and its future is uncertain.
+- Plant-based meat has replaced real meat.
+- Consumers no longer care about animal welfare.
+- Plant-based meat is cheaper than real meat.
+E: 本文全体の要点です。
+
+Q: Why have some consumers chosen plant-based meat, according to the passage?
+- *For health, environmental or animal welfare reasons
+- Because it is always cheaper
+- Because it is easier to cook
+- Because it lasts longer
+E: 第 1 文に書かれています。
+
+Q: The word "analysts" refers to people who
+- *study and explain trends
+- cook meals
+- grow plants
+- sell meat
+E: analyst は「分析する専門家」の意味です。
+
+Q: The phrase "point to" in the passage is closest in meaning to
+- *suggest as reasons
+- move towards
+- argue against
+- ignore
+E: point to possible causes は「考えられる原因として挙げる」の意味です。

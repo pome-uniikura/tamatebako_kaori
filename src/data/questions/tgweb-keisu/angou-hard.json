@@ -718,5 +718,1175 @@
    0
   ],
   "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「お」は 1 行目・ 5 段目 →「25」\n「すいか」→「43・ 22・ 31」\nそのまま行と段を並べた形（33・ 12・ 21）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-041",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「SNOW」を「TMPV」と表す。この暗号で「LAKE」を表したものはどれか。",
+  "choices": [
+   "MZLD",
+   "MCNI",
+   "NZMD",
+   "MBLF",
+   "KBJF"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 1 つ後ろ、偶数番目の文字は 1 つ前にずらしています。\n例: S→T（+1）、N→M（−1）\n「LAKE」→「MZLD」"
+ },
+ {
+  "id": "tgk-angouh-042",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「WIND」を「YGPB」と表す。この暗号で「KING」を表したものはどれか。",
+  "choices": [
+   "MKPI",
+   "MGPE",
+   "NGQE",
+   "IKLI",
+   "LKQK"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 2 つ後ろ、偶数番目の文字は 2 つ前にずらしています。\n例: W→Y（+2）、I→G（−2）\n「KING」→「MGPE」"
+ },
+ {
+  "id": "tgk-angouh-043",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BELL」を「31」、「RAIN」を「42」と表す。この暗号で「LAKE」を表したものはどれか。",
+  "choices": [
+   "28",
+   "79",
+   "30",
+   "33",
+   "29"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: BELL → 2 + 5 + 12 + 12 = 31\n「LAKE」→ 12 + 1 + 11 + 5 = 29"
+ },
+ {
+  "id": "tgk-angouh-044",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「KING」を「MGPE」と表す。この暗号で「RAIN」を表したものはどれか。",
+  "choices": [
+   "SCLR",
+   "PCGP",
+   "UYLL",
+   "TCKP",
+   "TYKL"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 2 つ後ろ、偶数番目の文字は 2 つ前にずらしています。\n例: K→M（+2）、I→G（−2）\n「RAIN」→「TYKL」"
+ },
+ {
+  "id": "tgk-angouh-045",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「WIND」を「EPLA」と表す。この暗号で「SHIP」を表したものはどれか。",
+  "choices": [
+   "PJJV",
+   "OGEO",
+   "TJLT",
+   "QJIT",
+   "QKKW"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「WIND」→ 逆順「DNIW」→「EPLA」\n「SHIP」→ 逆順「PIHS」→「QKKW」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-046",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TOWN」を「72」、「CLOCK」を「44」と表す。この暗号で「PEN」を表したものはどれか。",
+  "choices": [
+   "46",
+   "38",
+   "34",
+   "35",
+   "36"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: TOWN → 20 + 15 + 23 + 14 = 72\n「PEN」→ 16 + 5 + 14 = 35"
+ },
+ {
+  "id": "tgk-angouh-047",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「ねこ」を「64・ 35」と表す。この暗号で「ほたて」を表したものはどれか。",
+  "choices": [
+   "75・51・54",
+   "57・15・45",
+   "64・35",
+   "65・41・44",
+   "66・42・45"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「ね」は 5 行目・ 4 段目 →「64」\n「ほたて」→「75・ 51・ 54」\nそのまま行と段を並べた形（65・ 41・ 44）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-048",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「たけのこ」を「51・ 34・ 65・ 35」と表す。この暗号で「ほたて」を表したものはどれか。",
+  "choices": [
+   "57・15・45",
+   "75・51・54",
+   "66・42・45",
+   "51・34・65・35",
+   "65・41・44"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「た」は 4 行目・ 1 段目 →「51」\n「ほたて」→「75・ 51・ 54」\nそのまま行と段を並べた形（65・ 41・ 44）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-049",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「GOLD」を「ENRK」と表す。この暗号で「KING」を表したものはどれか。",
+  "choices": [
+   "GOKN",
+   "LKQK",
+   "HOJL",
+   "HPLO",
+   "FLFG"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「GOLD」→ 逆順「DLOG」→「ENRK」\n「KING」→ 逆順「GNIK」→「HPLO」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-050",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TREE」を「WOHB」と表す。この暗号で「LAMP」を表したものはどれか。",
+  "choices": [
+   "PXQM",
+   "IDJS",
+   "ODPS",
+   "OXPM",
+   "MCPT"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 3 つ後ろ、偶数番目の文字は 3 つ前にずらしています。\n例: T→W（+3）、R→O（−3）\n「LAMP」→「OXPM」"
+ },
+ {
+  "id": "tgk-angouh-051",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「LIGHT」を「NGIFV」と表す。この暗号で「MOON」を表したものはどれか。",
+  "choices": [
+   "NQRR",
+   "OQQP",
+   "PMRL",
+   "KQMP",
+   "OMQL"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 2 つ後ろ、偶数番目の文字は 2 つ前にずらしています。\n例: L→N（+2）、I→G（−2）\n「MOON」→「OMQL」"
+ },
+ {
+  "id": "tgk-angouh-052",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BIRD」を「DGTB」と表す。この暗号で「MOON」を表したものはどれか。",
+  "choices": [
+   "OMQL",
+   "PMRL",
+   "NQRR",
+   "OQQP",
+   "KQMP"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 2 つ後ろ、偶数番目の文字は 2 つ前にずらしています。\n例: B→D（+2）、I→G（−2）\n「MOON」→「OMQL」"
+ },
+ {
+  "id": "tgk-angouh-053",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BIRD」を「33」、「STAR」を「58」と表す。この暗号で「LIGHT」を表したものはどれか。",
+  "choices": [
+   "61",
+   "55",
+   "57",
+   "56",
+   "79"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: BIRD → 2 + 9 + 18 + 4 = 33\n「LIGHT」→ 12 + 9 + 7 + 8 + 20 = 56"
+ },
+ {
+  "id": "tgk-angouh-054",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「SNOW」を「71」、「TOWN」を「72」と表す。この暗号で「GOLD」を表したものはどれか。",
+  "choices": [
+   "70",
+   "37",
+   "39",
+   "38",
+   "42"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: SNOW → 19 + 14 + 15 + 23 = 71\n「GOLD」→ 7 + 15 + 12 + 4 = 38"
+ },
+ {
+  "id": "tgk-angouh-055",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「CAKE」を「FMDG」と表す。この暗号で「GOLD」を表したものはどれか。",
+  "choices": [
+   "EMPH",
+   "ENRK",
+   "CJLC",
+   "DMQJ",
+   "HQOH"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「CAKE」→ 逆順「EKAC」→「FMDG」\n「GOLD」→ 逆順「DLOG」→「ENRK」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-056",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「すすき」を「43・ 43・ 32」と表す。この暗号で「すいか」を表したものはどれか。",
+  "choices": [
+   "43・22・31",
+   "34・22・13",
+   "33・12・21",
+   "43・43・32",
+   "34・13・22"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「す」は 3 行目・ 3 段目 →「43」\n「すいか」→「43・ 22・ 31」\nそのまま行と段を並べた形（33・ 12・ 21）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-057",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「GOLD」を「ENRK」と表す。この暗号で「SHIP」を表したものはどれか。",
+  "choices": [
+   "OGEO",
+   "QKKW",
+   "PJJV",
+   "QJIT",
+   "TJLT"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「GOLD」→ 逆順「DLOG」→「ENRK」\n「SHIP」→ 逆順「PIHS」→「QKKW」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-058",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「GOLD」を「ENRK」と表す。この暗号で「BIRD」を表したものはどれか。",
+  "choices": [
+   "ESJC",
+   "CKUH",
+   "ETLF",
+   "CPFX",
+   "DSKE"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「GOLD」→ 逆順「DLOG」→「ENRK」\n「BIRD」→ 逆順「DRIB」→「ETLF」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-059",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「HAND」を「EPDL」と表す。この暗号で「BIRD」を表したものはどれか。",
+  "choices": [
+   "ESJC",
+   "DSKE",
+   "ETLF",
+   "CKUH",
+   "CPFX"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「HAND」→ 逆順「DNAH」→「EPDL」\n「BIRD」→ 逆順「DRIB」→「ETLF」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-060",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BELL」を「31」、「MILK」を「45」と表す。この暗号で「RAIN」を表したものはどれか。",
+  "choices": [
+   "42",
+   "43",
+   "41",
+   "66",
+   "46"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: BELL → 2 + 5 + 12 + 12 = 31\n「RAIN」→ 18 + 1 + 9 + 14 = 42"
+ },
+ {
+  "id": "tgk-angouh-061",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「KING」を「NFQD」と表す。この暗号で「SHIP」を表したものはどれか。",
+  "choices": [
+   "WEMM",
+   "TJLT",
+   "VELM",
+   "VKLS",
+   "PKFS"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 3 つ後ろ、偶数番目の文字は 3 つ前にずらしています。\n例: K→N（+3）、I→F（−3）\n「SHIP」→「VELM」"
+ },
+ {
+  "id": "tgk-angouh-062",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「CAT」を「24」、「BIRD」を「33」と表す。この暗号で「PEN」を表したものはどれか。",
+  "choices": [
+   "35",
+   "38",
+   "46",
+   "34",
+   "36"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: CAT → 3 + 1 + 20 = 24\n「PEN」→ 16 + 5 + 14 = 35"
+ },
+ {
+  "id": "tgk-angouh-063",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「STAR」を「SCWW」と表す。この暗号で「TOWN」を表したものはどれか。",
+  "choices": [
+   "OYRX",
+   "MULP",
+   "UQZR",
+   "OXPU",
+   "NXQW"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「STAR」→ 逆順「RATS」→「SCWW」\n「TOWN」→ 逆順「NWOT」→「OYRX」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-064",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「はな」を「71・ 61」と表す。この暗号で「いぬ」を表したものはどれか。",
+  "choices": [
+   "22・63",
+   "12・53",
+   "13・54",
+   "71・61",
+   "22・36"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「は」は 6 行目・ 1 段目 →「71」\n「いぬ」→「22・ 63」\nそのまま行と段を並べた形（12・ 53）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-065",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「すすき」を「43・ 43・ 32」と表す。この暗号で「たぬき」を表したものはどれか。",
+  "choices": [
+   "42・54・23",
+   "51・63・32",
+   "15・36・23",
+   "41・53・22",
+   "43・43・32"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「す」は 3 行目・ 3 段目 →「43」\n「たぬき」→「51・ 63・ 32」\nそのまま行と段を並べた形（41・ 53・ 22）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-066",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BIRD」を「ETLF」と表す。この暗号で「SHIP」を表したものはどれか。",
+  "choices": [
+   "TJLT",
+   "PJJV",
+   "OGEO",
+   "QKKW",
+   "QJIT"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「BIRD」→ 逆順「DRIB」→「ETLF」\n「SHIP」→ 逆順「PIHS」→「QKKW」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-067",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「GOLD」を「JLOA」と表す。この暗号で「WIND」を表したものはどれか。",
+  "choices": [
+   "ZLQG",
+   "XKQH",
+   "AFRA",
+   "TLKG",
+   "ZFQA"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 3 つ後ろ、偶数番目の文字は 3 つ前にずらしています。\n例: G→J（+3）、O→L（−3）\n「WIND」→「ZFQA」"
+ },
+ {
+  "id": "tgk-angouh-068",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「STAR」を「SCWW」と表す。この暗号で「CAKE」を表したものはどれか。",
+  "choices": [
+   "FLBD",
+   "FMDG",
+   "ELCF",
+   "DCNI",
+   "DIXY"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「STAR」→ 逆順「RATS」→「SCWW」\n「CAKE」→ 逆順「EKAC」→「FMDG」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-069",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「PLANT」を「63」、「TRAIN」を「62」と表す。この暗号で「BELL」を表したものはどれか。",
+  "choices": [
+   "31",
+   "32",
+   "77",
+   "35",
+   "30"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: PLANT → 16 + 12 + 1 + 14 + 20 = 63\n「BELL」→ 2 + 5 + 12 + 12 = 31"
+ },
+ {
+  "id": "tgk-angouh-070",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「LAKE」を「FMDP」と表す。この暗号で「LIGHT」を表したものはどれか。",
+  "choices": [
+   "UIHJM",
+   "MKJLY",
+   "SFDEG",
+   "TIILP",
+   "UJJMQ"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「LAKE」→ 逆順「EKAL」→「FMDP」\n「LIGHT」→ 逆順「THGIL」→「UJJMQ」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-071",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「MILK」を「OGNI」と表す。この暗号で「TOWN」を表したものはどれか。",
+  "choices": [
+   "WMZL",
+   "VQYP",
+   "UQZR",
+   "VMYL",
+   "RQUP"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 2 つ後ろ、偶数番目の文字は 2 つ前にずらしています。\n例: M→O（+2）、I→G（−2）\n「TOWN」→「VMYL」"
+ },
+ {
+  "id": "tgk-angouh-072",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「HAND」を「EPDL」と表す。この暗号で「KING」を表したものはどれか。",
+  "choices": [
+   "LKQK",
+   "GOKN",
+   "HPLO",
+   "FLFG",
+   "HOJL"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「HAND」→ 逆順「DNAH」→「EPDL」\n「KING」→ 逆順「GNIK」→「HPLO」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-073",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BELL」を「EBOI」と表す。この暗号で「DESK」を表したものはどれか。",
+  "choices": [
+   "HBWH",
+   "GHVN",
+   "AHPN",
+   "EGVO",
+   "GBVH"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 3 つ後ろ、偶数番目の文字は 3 つ前にずらしています。\n例: B→E（+3）、E→B（−3）\n「DESK」→「GBVH」"
+ },
+ {
+  "id": "tgk-angouh-074",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「SHIP」を「TGJO」と表す。この暗号で「TREE」を表したものはどれか。",
+  "choices": [
+   "USFF",
+   "UQFD",
+   "SSDF",
+   "VQGD",
+   "UTHI"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 1 つ後ろ、偶数番目の文字は 1 つ前にずらしています。\n例: S→T（+1）、H→G（−1）\n「TREE」→「UQFD」"
+ },
+ {
+  "id": "tgk-angouh-075",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「あさひ」を「21・ 41・ 72」と表す。この暗号で「いぬ」を表したものはどれか。",
+  "choices": [
+   "22・63",
+   "22・36",
+   "21・41・72",
+   "12・53",
+   "13・54"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「あ」は 1 行目・ 1 段目 →「21」\n「いぬ」→「22・ 63」\nそのまま行と段を並べた形（12・ 53）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-076",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「LAKE」を「FMDP」と表す。この暗号で「RAIN」を表したものはどれか。",
+  "choices": [
+   "NJCU",
+   "OJBS",
+   "MGXN",
+   "SCLR",
+   "OKDV"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「LAKE」→ 逆順「EKAL」→「FMDP」\n「RAIN」→ 逆順「NIAR」→「OKDV」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-077",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「GOLD」を「38」、「PLANT」を「63」と表す。この暗号で「CAT」を表したものはどれか。",
+  "choices": [
+   "23",
+   "25",
+   "24",
+   "27",
+   "57"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: GOLD → 7 + 15 + 12 + 4 = 38\n「CAT」→ 3 + 1 + 20 = 24"
+ },
+ {
+  "id": "tgk-angouh-078",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「ねこ」を「64・ 35」と表す。この暗号で「いぬ」を表したものはどれか。",
+  "choices": [
+   "22・63",
+   "64・35",
+   "22・36",
+   "12・53",
+   "13・54"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「ね」は 5 行目・ 4 段目 →「64」\n「いぬ」→「22・ 63」\nそのまま行と段を並べた形（12・ 53）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-079",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TRAIN」を「62」、「STAR」を「58」と表す。この暗号で「PLANT」を表したものはどれか。",
+  "choices": [
+   "62",
+   "63",
+   "64",
+   "68",
+   "72"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: TRAIN → 20 + 18 + 1 + 9 + 14 = 62\n「PLANT」→ 16 + 12 + 1 + 14 + 20 = 63"
+ },
+ {
+  "id": "tgk-angouh-080",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「たけのこ」を「51・ 34・ 65・ 35」と表す。この暗号で「こけし」を表したものはどれか。",
+  "choices": [
+   "26・25・33",
+   "25・24・32",
+   "51・34・65・35",
+   "35・34・42",
+   "53・43・24"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「た」は 4 行目・ 1 段目 →「51」\n「こけし」→「35・ 34・ 42」\nそのまま行と段を並べた形（25・ 24・ 32）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-081",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TRAIN」を「62」、「RAIN」を「42」と表す。この暗号で「CAKE」を表したものはどれか。",
+  "choices": [
+   "20",
+   "24",
+   "19",
+   "88",
+   "21"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: TRAIN → 20 + 18 + 1 + 9 + 14 = 62\n「CAKE」→ 3 + 1 + 11 + 5 = 20"
+ },
+ {
+  "id": "tgk-angouh-082",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「STAR」を「58」、「CLOCK」を「44」と表す。この暗号で「ROSE」を表したものはどれか。",
+  "choices": [
+   "58",
+   "61",
+   "56",
+   "57",
+   "51"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: STAR → 19 + 20 + 1 + 18 = 58\n「ROSE」→ 18 + 15 + 19 + 5 = 57"
+ },
+ {
+  "id": "tgk-angouh-083",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「LIGHT」を「56」、「SNOW」を「71」と表す。この暗号で「TRAIN」を表したものはどれか。",
+  "choices": [
+   "73",
+   "63",
+   "67",
+   "62",
+   "61"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: LIGHT → 12 + 9 + 7 + 8 + 20 = 56\n「TRAIN」→ 20 + 18 + 1 + 9 + 14 = 62"
+ },
+ {
+  "id": "tgk-angouh-084",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「なつ」を「61・ 53」と表す。この暗号で「あさひ」を表したものはどれか。",
+  "choices": [
+   "12・14・27",
+   "12・32・63",
+   "11・31・62",
+   "61・53",
+   "21・41・72"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「な」は 5 行目・ 1 段目 →「61」\n「あさひ」→「21・ 41・ 72」\nそのまま行と段を並べた形（11・ 31・ 62）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-085",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「BELL」を「MNHF」と表す。この暗号で「RAIN」を表したものはどれか。",
+  "choices": [
+   "OKDV",
+   "NJCU",
+   "MGXN",
+   "SCLR",
+   "OJBS"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「BELL」→ 逆順「LLEB」→「MNHF」\n「RAIN」→ 逆順「NIAR」→「OKDV」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-086",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「あさひ」を「21・ 41・ 72」と表す。この暗号で「つき」を表したものはどれか。",
+  "choices": [
+   "35・23",
+   "44・23",
+   "53・32",
+   "21・41・72",
+   "43・22"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「あ」は 1 行目・ 1 段目 →「21」\n「つき」→「53・ 32」\nそのまま行と段を並べた形（43・ 22）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-087",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「MOON」を「57」、「PLANT」を「63」と表す。この暗号で「KING」を表したものはどれか。",
+  "choices": [
+   "67",
+   "40",
+   "41",
+   "42",
+   "45"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: MOON → 13 + 15 + 15 + 14 = 57\n「KING」→ 11 + 9 + 14 + 7 = 41"
+ },
+ {
+  "id": "tgk-angouh-088",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TRAIN」を「OKDVY」と表す。この暗号で「MUSIC」を表したものはどれか。",
+  "choices": [
+   "DKVYR",
+   "BGPQH",
+   "DJTVN",
+   "NWVMH",
+   "CJUXQ"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「TRAIN」→ 逆順「NIART」→「OKDVY」\n「MUSIC」→ 逆順「CISUM」→「DKVYR」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-089",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「はな」を「71・ 61」と表す。この暗号で「たぬき」を表したものはどれか。",
+  "choices": [
+   "41・53・22",
+   "51・63・32",
+   "71・61",
+   "15・36・23",
+   "42・54・23"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「は」は 6 行目・ 1 段目 →「71」\n「たぬき」→「51・ 63・ 32」\nそのまま行と段を並べた形（41・ 53・ 22）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-090",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「WATER」を「67」、「HAND」を「27」と表す。この暗号で「DESK」を表したものはどれか。",
+  "choices": [
+   "40",
+   "69",
+   "43",
+   "39",
+   "38"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: WATER → 23 + 1 + 20 + 5 + 18 = 67\n「DESK」→ 4 + 5 + 19 + 11 = 39"
+ },
+ {
+  "id": "tgk-angouh-091",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「あさひ」を「21・ 41・ 72」と表す。この暗号で「はな」を表したものはどれか。",
+  "choices": [
+   "71・61",
+   "21・41・72",
+   "61・51",
+   "17・16",
+   "62・52"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「あ」は 1 行目・ 1 段目 →「21」\n「はな」→「71・ 61」\nそのまま行と段を並べた形（61・ 51）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-092",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「CAKE」を「FMDG」と表す。この暗号で「HAND」を表したものはどれか。",
+  "choices": [
+   "CLXD",
+   "EOBI",
+   "ICQH",
+   "EPDL",
+   "DOCK"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「CAKE」→ 逆順「EKAC」→「FMDG」\n「HAND」→ 逆順「DNAH」→「EPDL」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-093",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TREE」を「FGUX」と表す。この暗号で「LAKE」を表したものはどれか。",
+  "choices": [
+   "MCNI",
+   "FMDP",
+   "FLBM",
+   "ELCO",
+   "DIXH"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「TREE」→ 逆順「EERT」→「FGUX」\n「LAKE」→ 逆順「EKAL」→「FMDP」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-094",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「SNOW」を「71」、「MOON」を「57」と表す。この暗号で「STAR」を表したものはどれか。",
+  "choices": [
+   "57",
+   "59",
+   "58",
+   "62",
+   "50"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: SNOW → 19 + 14 + 15 + 23 = 71\n「STAR」→ 19 + 20 + 1 + 18 = 58"
+ },
+ {
+  "id": "tgk-angouh-095",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「MOON」を「OQRQ」と表す。この暗号で「CAKE」を表したものはどれか。",
+  "choices": [
+   "DIXY",
+   "FLBD",
+   "ELCF",
+   "FMDG",
+   "DCNI"
+  ],
+  "answer": [
+   3
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「MOON」→ 逆順「NOOM」→「OQRQ」\n「CAKE」→ 逆順「EKAC」→「FMDG」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-096",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「WIND」を「XHOC」と表す。この暗号で「TREE」を表したものはどれか。",
+  "choices": [
+   "UTHI",
+   "USFF",
+   "VQGD",
+   "SSDF",
+   "UQFD"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "奇数番目の文字はアルファベット順で 1 つ後ろ、偶数番目の文字は 1 つ前にずらしています。\n例: W→X（+1）、I→H（−1）\n「TREE」→「UQFD」"
+ },
+ {
+  "id": "tgk-angouh-097",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「こけし」を「35・ 34・ 42」と表す。この暗号で「すいか」を表したものはどれか。",
+  "choices": [
+   "34・22・13",
+   "43・22・31",
+   "33・12・21",
+   "34・13・22",
+   "35・34・42"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「こ」は 2 行目・ 5 段目 →「35」\n「すいか」→「43・ 22・ 31」\nそのまま行と段を並べた形（33・ 12・ 21）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-098",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「TRAIN」を「OKDVY」と表す。この暗号で「BELL」を表したものはどれか。",
+  "choices": [
+   "MNHF",
+   "CGOP",
+   "MMFC",
+   "LMGE",
+   "KJBX"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「TRAIN」→ 逆順「NIART」→「OKDVY」\n「BELL」→ 逆順「LLEB」→「MNHF」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
+ },
+ {
+  "id": "tgk-angouh-099",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「WATER」を「67」、「SHIP」を「52」と表す。この暗号で「ROSE」を表したものはどれか。",
+  "choices": [
+   "57",
+   "61",
+   "51",
+   "58",
+   "56"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: WATER → 23 + 1 + 20 + 5 + 18 = 67\n「ROSE」→ 18 + 15 + 19 + 5 = 57"
+ },
+ {
+  "id": "tgk-angouh-100",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「SHIP」を「52」、「BIRD」を「33」と表す。この暗号で「SNOW」を表したものはどれか。",
+  "choices": [
+   "75",
+   "70",
+   "72",
+   "37",
+   "71"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: SHIP → 19 + 8 + 9 + 16 = 52\n「SNOW」→ 19 + 14 + 15 + 23 = 71"
+ },
+ {
+  "id": "tgk-angouh-101",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「いぬ」を「22・ 63」と表す。この暗号で「ねこ」を表したものはどれか。",
+  "choices": [
+   "55・26",
+   "46・53",
+   "54・25",
+   "22・63",
+   "64・35"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「い」は 1 行目・ 2 段目 →「22」\n「ねこ」→「64・ 35」\nそのまま行と段を並べた形（54・ 25）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-102",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「ふね」を「73・ 64」と表す。この暗号で「あさひ」を表したものはどれか。",
+  "choices": [
+   "12・32・63",
+   "11・31・62",
+   "73・64",
+   "12・14・27",
+   "21・41・72"
+  ],
+  "answer": [
+   4
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「ふ」は 6 行目・ 3 段目 →「73」\n「あさひ」→「21・ 41・ 72」\nそのまま行と段を並べた形（11・ 31・ 62）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-103",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「すすき」を「43・ 43・ 32」と表す。この暗号で「ほたて」を表したものはどれか。",
+  "choices": [
+   "65・41・44",
+   "43・43・32",
+   "75・51・54",
+   "66・42・45",
+   "57・15・45"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "五十音表の「行の番号 + 1」と「段の番号」を並べています（あ行 = 1、か行 = 2 … の 1 つ先の数）。\n例:「す」は 3 行目・ 3 段目 →「43」\n「ほたて」→「75・ 51・ 54」\nそのまま行と段を並べた形（65・ 41・ 44）と比べて、1 けた目だけが 1 大きいことに気づけるかがポイントです。"
+ },
+ {
+  "id": "tgk-angouh-104",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「DOG」を「26」、「FISH」を「42」と表す。この暗号で「SNOW」を表したものはどれか。",
+  "choices": [
+   "71",
+   "75",
+   "37",
+   "70",
+   "72"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation": "A = 1、B = 2 …… Z = 26 として、各文字の番号を足し合わせています。\n例: DOG → 4 + 15 + 7 = 26\n「SNOW」→ 19 + 14 + 15 + 23 = 71"
+ },
+ {
+  "id": "tgk-angouh-105",
+  "domain": "angou",
+  "type": "single",
+  "hard": true,
+  "question": "ある暗号では「LIGHT」を「UJJMQ」と表す。この暗号で「MUSIC」を表したものはどれか。",
+  "choices": [
+   "DJTVN",
+   "NWVMH",
+   "DKVYR",
+   "CJUXQ",
+   "BGPQH"
+  ],
+  "answer": [
+   2
+  ],
+  "explanation": "文字の順番を逆にしてから、1 文字目を 1 つ後ろ、2 文字目を 2 つ後ろ……とずらしています。\n「LIGHT」→ 逆順「THGIL」→「UJJMQ」\n「MUSIC」→ 逆順「CISUM」→「DKVYR」\n2 つの規則が組み合わさった暗号は、まず文字数・文字の種類が元の言葉と対応しているかを確かめると見抜きやすくなります。"
  }
 ]

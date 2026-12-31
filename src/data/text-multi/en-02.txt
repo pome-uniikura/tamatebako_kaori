@@ -1,0 +1,518 @@
+// 難問用の本文（英語）その 2
+### Microplastics in Food
+Microplastics, tiny pieces of plastic less than five millimetres long, have been found in seafood, salt and even drinking water. Scientists agree that people are swallowing them, but there is much less agreement about what this means for health. Laboratory studies have shown that very high doses can harm cells, yet the amounts used in such studies are often far greater than those people are likely to consume. Researchers therefore stress the need for long-term studies of real exposure. In the meantime, reducing plastic waste at its source is widely seen as the most reliable way to limit the problem, since microplastics are almost impossible to remove once they enter the environment.
+
+[EGAB]
+Q: Scientists agree that people are consuming microplastics.
+A: A
+E: "Scientists agree that people are swallowing them" とあります（True）。
+
+Q: Laboratory studies have proved that the microplastics people normally eat damage their health.
+A: B
+E: 実験の量は人が摂取する量よりはるかに多いことが多く、健康への影響についての合意は少ない、とあります。証明されたという内容は本文と矛盾します（False）。
+
+Q: Drinking water contains more microplastics than seafood.
+A: C
+E: 量の比較は書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why do researchers call for long-term studies?
+- *Laboratory studies often use far larger amounts than people actually consume.
+- Microplastics have only recently been discovered.
+- People have stopped eating seafood.
+- Laboratory studies are too expensive.
+E: 実験で使う量が実際の摂取量より多いため、実際の摂取の長期研究が必要だ、という流れです。
+
+Q: According to the passage, what is the most reliable way to limit the problem?
+- *Reducing plastic waste at its source
+- Removing microplastics from the sea
+- Avoiding salt
+- Testing all drinking water
+E: 最後の文に書かれています。
+
+Q: Why is removing microplastics from the environment difficult?
+- *They are almost impossible to remove once they are there.
+- They dissolve quickly in water.
+- They are larger than five millimetres.
+- They are protected by law.
+E: "almost impossible to remove once they enter the environment" とあります。
+
+Q: The word "consume" in the passage is closest in meaning to
+- *take in
+- produce
+- measure
+- avoid
+E: consume は「摂取する」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *The health effects of microplastics are uncertain, so reducing plastic waste is the safest response.
+- Microplastics are known to cause serious illness.
+- Seafood should be banned.
+- Microplastics are easy to remove from water.
+E: 健康影響は不確かで、発生源での削減が最も確実だ、というのが要点です。
+
+Q: The phrase "In the meantime" is closest in meaning to
+- *while waiting for that to happen
+- in the past
+- as a result
+- in contrast
+E: 長期研究の結果が出るまでの間、という意味です。
+
+Q: How large are microplastics, according to the passage?
+- *Less than five millimetres long
+- More than five millimetres long
+- About one centimetre long
+- Too small to be seen in any test
+E: 第 1 文に書かれています。
+
+Q: The word "stress" in the passage is closest in meaning to
+- *emphasise
+- worry
+- reduce
+- question
+E: stress the need for は「〜の必要性を強調する」という意味です。
+
+### Night Shifts and Health
+Around the world, millions of people work at night, from hospital staff to delivery drivers. Working against the body's natural rhythm can disturb sleep, and long-term night work has been linked to a higher risk of certain health problems. However, the link does not necessarily mean that night work itself is the direct cause; night workers may also differ in their diet, exercise and stress levels. Employers can reduce the strain by limiting the number of consecutive night shifts, providing healthy food during night hours and allowing enough time for rest between shifts. Some workers adapt better than others, and researchers are studying why.
+
+[EGAB]
+Q: Long-term night work has been linked to a higher risk of some health problems.
+A: A
+E: 本文に書かれています（True）。
+
+Q: The passage states that night work is the direct cause of these health problems.
+A: B
+E: 本文は "does not necessarily mean that night work itself is the direct cause" と述べています。本文と矛盾します（False）。
+
+Q: Hospital staff adapt to night shifts better than delivery drivers.
+A: C
+E: 職種による適応の違いは書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why might night workers have more health problems, apart from the night work itself?
+- *They may differ in diet, exercise and stress levels.
+- They are usually older than other workers.
+- They earn less money.
+- They do not see doctors.
+E: 本文に書かれています。
+
+Q: Which measure for employers is NOT mentioned?
+- *Paying night workers higher wages
+- Limiting consecutive night shifts
+- Providing healthy food at night
+- Allowing enough rest between shifts
+E: 賃金については書かれていません。
+
+Q: What are researchers studying?
+- *Why some workers adapt better to night work than others
+- How to stop all night work
+- Which food is the healthiest
+- How many people work at night
+E: 最後の文に書かれています。
+
+Q: The word "consecutive" is closest in meaning to
+- *in a row
+- difficult
+- optional
+- shortened
+E: consecutive night shifts は「連続した夜勤」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Night work may affect health, and employers can take steps to reduce its strain.
+- Night work should be banned in all industries.
+- Night workers are healthier than day workers.
+- Diet is the only cause of health problems.
+E: 健康への影響と、負担を減らす方法が述べられています。
+
+Q: The phrase "against the body's natural rhythm" means
+- *at times when the body would normally be resting
+- in a way that improves sleep
+- in a natural environment
+- with regular exercise
+E: 体の自然なリズムに反して＝通常は休んでいる時間に働く、という意味です。
+
+Q: The word "strain" in the passage is closest in meaning to
+- *pressure
+- comfort
+- payment
+- schedule
+E: reduce the strain は「負担を減らす」の意味です。
+
+Q: According to the passage, what can disturb sleep?
+- *Working against the body's natural rhythm
+- Eating healthy food at night
+- Taking enough rest between shifts
+- Working in a hospital during the day
+E: 本文に書かれています。
+
+### Language and Thought
+Do the languages we speak shape the way we think? Some researchers have found that speakers of languages with many words for colours are slightly faster at telling similar shades apart. Others have studied languages that describe directions using north, south, east and west rather than left and right, and found that their speakers keep track of compass directions remarkably well. Such findings suggest that language can influence attention and memory. However, most researchers reject the stronger claim that language determines what people are able to think. People can learn new concepts even when their language lacks a word for them, and translation between languages is almost always possible.
+
+[EGAB]
+Q: Some speakers of languages that use compass directions are good at keeping track of them.
+A: A
+E: "found that their speakers keep track of compass directions remarkably well" とあります（True）。
+
+Q: Most researchers agree that language determines what people are able to think.
+A: B
+E: "most researchers reject the stronger claim that language determines what people are able to think" とあります。本文と逆です（False）。
+
+Q: Languages with many colour words are spoken mainly in hot countries.
+A: C
+E: どの地域で話されているかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: What do the findings described in the passage suggest?
+- *Language can influence attention and memory.
+- Language determines what people can think.
+- People cannot learn new concepts.
+- Translation is usually impossible.
+E: "Such findings suggest that language can influence attention and memory." とあります。
+
+Q: Which evidence is given against the stronger claim?
+- *People can learn concepts their language has no word for.
+- Speakers of colour-rich languages see better.
+- Some languages have no words for directions.
+- Researchers disagree about colours.
+E: 最後の文に書かれています。
+
+Q: The phrase "telling similar shades apart" means
+- *distinguishing between similar colours
+- describing colours to other people
+- painting in similar colours
+- remembering the names of colours
+E: tell A apart は「A を見分ける」という意味です。
+
+Q: What is the writer's position on the question in the first sentence?
+- *Language has some influence on thought but does not limit it completely.
+- Language has no influence on thought at all.
+- Language completely controls thought.
+- The question cannot be studied.
+E: 影響はあるが、思考を決定づけるという強い主張は否定されている、という立場です。
+
+[TGE]
+Q: The word "reject" in the passage is closest in meaning to
+- *refuse to accept
+- carefully study
+- strongly support
+- explain clearly
+E: reject は「受け入れない・否定する」の意味です。
+
+Q: According to the passage, how do some languages describe directions?
+- *Using north, south, east and west
+- Using left and right only
+- Using colours
+- Using numbers
+E: 本文に書かれています。
+
+Q: The word "remarkably" is closest in meaning to
+- *surprisingly
+- slightly
+- rarely
+- slowly
+E: remarkably well は「驚くほどよく」の意味です。
+
+Q: Which statement best summarises the passage?
+- *Language may affect how we notice and remember things, but it does not decide what we can think.
+- Learning a second language changes how we see colours.
+- Directions are easier to learn in some languages.
+- Translation between languages is impossible.
+E: 本文全体の要約です。
+
+### Car-Free City Centres
+Several European cities have closed parts of their centres to private cars. Supporters point to cleaner air, fewer accidents and more space for pedestrians and cyclists. Some shopkeepers initially feared that they would lose customers who arrived by car, but in many cases sales remained stable or even rose, as more people walked through the area. Results vary, however. Where public transport is poor, residents who depend on cars, such as older people or those with disabilities, can find it harder to reach the centre. Successful schemes have usually combined the restrictions with improved buses and trams, and with exceptions for deliveries and people with limited mobility.
+
+[EGAB]
+Q: Some shopkeepers were worried about losing customers when cars were banned.
+A: A
+E: "Some shopkeepers initially feared that they would lose customers" とあります（True）。
+
+Q: In every city, sales in shops rose after the centre was closed to cars.
+A: B
+E: "in many cases sales remained stable or even rose" であり、"Results vary" ともあります。"every city" と "rose" は本文と矛盾します（False）。
+
+Q: Car-free schemes have reduced the number of cars sold in these countries.
+A: C
+E: 車の販売台数については書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why did sales often remain stable or rise?
+- *More people walked through the area.
+- Shops lowered their prices.
+- Cars were allowed to park nearby.
+- Deliveries increased.
+E: "as more people walked through the area" とあります。
+
+Q: Who may find it harder to reach the centre where public transport is poor?
+- *People who depend on cars, such as older people or those with disabilities
+- Cyclists
+- Shopkeepers
+- Tourists from other countries
+E: 本文に書かれています。
+
+Q: What have successful schemes usually included?
+- *Better buses and trams, and exceptions for deliveries and people with limited mobility
+- A complete ban on all vehicles, including deliveries
+- Free parking for shoppers
+- Higher taxes for cyclists
+E: 最後の文に書かれています。
+
+Q: The word "initially" is closest in meaning to
+- *at first
+- finally
+- strongly
+- secretly
+E: initially は「最初は」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *Car-free centres can bring benefits, but their success depends on supporting measures.
+- Car-free centres always harm local businesses.
+- All cities should ban cars immediately.
+- Public transport is no longer needed.
+E: 利点がある一方、交通の改善や例外の設定などが成功の条件だ、というのが要点です。
+
+Q: The phrase "point to" in the passage is closest in meaning to
+- *mention as evidence
+- move towards
+- argue against
+- look away from
+E: point to は「（根拠として）挙げる」の意味です。
+
+Q: The word "exceptions" is closest in meaning to
+- *cases where the rule does not apply
+- strict rules
+- extra charges
+- special events
+E: exception は「例外」の意味です。
+
+Q: Which of the following is NOT mentioned as a benefit of car-free centres?
+- *Lower rents for shops
+- Cleaner air
+- Fewer accidents
+- More space for pedestrians
+E: 家賃については書かれていません。
+
+### Sleep and Learning
+Students often stay up late before an exam, believing that extra study time will improve their results. Research suggests otherwise. During sleep, the brain strengthens memories formed during the day, so cutting sleep can reduce how much of the studied material is retained. In one experiment, students who slept normally after learning a list of words recalled more of them the next day than students who stayed awake. Sleep before learning matters too: people who are sleep-deprived find it harder to absorb new information. The researchers do not claim that sleep can replace study, but they argue that a regular sleep schedule is part of effective learning.
+
+[EGAB]
+Q: Sleep helps the brain strengthen memories formed during the day.
+A: A
+E: 本文に書かれています（True）。
+
+Q: The researchers claim that sleeping more can replace studying.
+A: B
+E: "The researchers do not claim that sleep can replace study" とあります。本文と矛盾します（False）。
+
+Q: Students who stay up late before exams always get lower scores.
+A: C
+E: 本文は記憶の定着について述べていますが、試験の点数が必ず下がるかどうかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: What happened in the experiment described in the passage?
+- *Students who slept after learning remembered more words.
+- Students who stayed awake remembered more words.
+- Both groups remembered the same number of words.
+- Students who slept learned new words faster the next day.
+E: 本文に書かれています。
+
+Q: Why is sleep before learning important?
+- *Sleep-deprived people find it harder to absorb new information.
+- It makes students feel more confident.
+- It reduces the need for study.
+- It helps students finish exams faster.
+E: 本文に書かれています。
+
+Q: What do the researchers argue?
+- *A regular sleep schedule is part of effective learning.
+- Students should study less.
+- Exams should be held in the afternoon.
+- Sleep is more important than studying.
+E: 最後の文に書かれています。
+
+Q: The word "retained" is closest in meaning to
+- *kept in memory
+- thrown away
+- written down
+- explained
+E: retain は「保持する・覚えておく」の意味です。
+
+[TGE]
+Q: What belief does the passage challenge?
+- *That staying up late to study improves exam results
+- That sleep is important for health
+- That exams test memory
+- That students should take notes
+E: 第 1・2 文で、遅くまで勉強すれば成績が上がるという考えに対し「研究は違うことを示している」と述べています。
+
+Q: The phrase "Research suggests otherwise" means that research
+- *shows something different from what students believe
+- agrees with what students believe
+- has not studied the question
+- suggests studying for longer
+E: otherwise は「そうではない」という意味です。
+
+Q: The word "sleep-deprived" is closest in meaning to
+- *not getting enough sleep
+- sleeping too much
+- unable to wake up
+- dreaming often
+E: deprived は「奪われた・不足した」の意味です。
+
+Q: According to the passage, when does the brain strengthen memories?
+- *During sleep
+- During exams
+- While reading a list
+- While staying awake
+E: 本文に書かれています。
+
+### The Gig Economy
+Platforms that connect customers with self-employed workers, such as delivery riders or freelance designers, have grown rapidly. Workers value the freedom to choose when and how much they work, and the platforms have created income opportunities for people who find it hard to work regular hours. At the same time, most gig workers are not entitled to sick pay, paid holidays or pensions, and their earnings can be unpredictable. Several countries are debating whether some of these workers should be classified as employees. Platforms argue that such a change would reduce the flexibility that workers value, while unions say that flexibility should not come at the cost of basic protections.
+
+[EGAB]
+Q: Most gig workers are entitled to paid holidays.
+A: B
+E: "most gig workers are not entitled to sick pay, paid holidays or pensions" とあります。本文と矛盾します（False）。
+
+Q: Gig platforms have created opportunities for people who find it hard to work regular hours.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Several countries have already classified gig workers as employees.
+A: C
+E: "Several countries are debating" とあるだけで、すでに分類を変えた国があるかどうかはわかりません（Cannot say）。
+
+[EIMG]
+Q: What do gig workers value about their work, according to the passage?
+- *The freedom to choose when and how much they work
+- Guaranteed earnings
+- Paid holidays
+- Pensions
+E: 本文に書かれています。
+
+Q: What is the platforms' argument against classifying workers as employees?
+- *It would reduce the flexibility that workers value.
+- It would increase workers' earnings too much.
+- It would make deliveries slower.
+- It would be illegal.
+E: 本文に書かれています。
+
+Q: What is the unions' position?
+- *Flexibility should not mean losing basic protections.
+- Workers should not have any flexibility.
+- Platforms should be closed.
+- Workers should all become freelancers.
+E: 最後の文に書かれています。
+
+Q: The word "unpredictable" is closest in meaning to
+- *changing in ways that cannot be known in advance
+- very high
+- fixed
+- paid late
+E: unpredictable は「予測できない」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *The benefits and drawbacks of gig work and the debate about workers' status
+- How to become a delivery rider
+- Why platforms are losing money
+- How unions were formed
+E: 本文全体の内容です。
+
+Q: The phrase "entitled to" is closest in meaning to
+- *having the right to receive
+- asked to pay
+- unable to use
+- named after
+E: be entitled to は「〜を受ける権利がある」の意味です。
+
+Q: The phrase "come at the cost of" means
+- *result in the loss of
+- be paid for by
+- be cheaper than
+- come before
+E: at the cost of は「〜を犠牲にして」の意味です。
+
+Q: Which of the following is mentioned as an example of a gig worker?
+- *A freelance designer
+- A school teacher
+- A hospital nurse
+- A government official
+E: 本文の冒頭に例として挙げられています。
+
+### Bilingual Children
+Parents sometimes worry that raising a child with two languages will cause confusion or delay speech. Research does not generally support this concern. Bilingual children may sometimes mix words from both languages, but this is a normal part of development rather than a sign of confusion. Some studies have found that bilingual children are better at switching between tasks, although other studies have failed to replicate this advantage, and the question remains under debate. What is clear is that children need regular, meaningful exposure to both languages; a language heard only occasionally is unlikely to be learned well.
+
+[EGAB]
+Q: Research generally shows that raising a child with two languages delays speech.
+A: B
+E: "Research does not generally support this concern." とあります。本文と矛盾します（False）。
+
+Q: Mixing words from two languages is a normal part of development for bilingual children.
+A: A
+E: 本文に書かれています（True）。
+
+Q: All studies agree that bilingual children are better at switching between tasks.
+A: B
+E: "other studies have failed to replicate this advantage" とあり、議論が続いています。"All studies agree" は本文と矛盾します（False）。
+
+[EIMG]
+Q: What does the passage say is clear?
+- *Children need regular, meaningful exposure to both languages.
+- Bilingual children are always better at switching tasks.
+- Mixing languages is a sign of confusion.
+- Children should learn one language before another.
+E: 最後の文に書かれています。
+
+Q: What is the status of the claim that bilingual children are better at switching between tasks?
+- *It is still being debated.
+- It has been proved true.
+- It has been proved false.
+- It was never studied.
+E: "the question remains under debate" とあります。
+
+Q: The word "replicate" is closest in meaning to
+- *repeat with the same result
+- question
+- publish
+- ignore
+E: replicate は「（同じ結果を）再現する」の意味です。
+
+Q: Which concern of parents is mentioned?
+- *That two languages will cause confusion or delay speech
+- That bilingual children will forget both languages
+- That bilingual children will not make friends
+- That schools will not accept bilingual children
+E: 第 1 文に書かれています。
+
+[TGE]
+Q: What is the main purpose of the passage?
+- *To address a common worry about raising bilingual children
+- To argue that children should learn only one language
+- To explain how to teach grammar
+- To compare different countries
+E: 親の心配に対して研究の結果を示す、というのが目的です。
+
+Q: The word "occasionally" is closest in meaning to
+- *from time to time
+- every day
+- never
+- loudly
+E: occasionally は「時々」の意味です。
+
+Q: According to the passage, mixing words from both languages is
+- *a normal part of development
+- a sign of confusion
+- a reason to stop teaching one language
+- something only older children do
+E: 本文に書かれています。
+
+Q: What can be inferred about a language a child hears only occasionally?
+- *The child is unlikely to learn it well.
+- The child will learn it faster.
+- The child will mix it with other languages.
+- The child will forget their first language.
+E: 最後の文に書かれています。

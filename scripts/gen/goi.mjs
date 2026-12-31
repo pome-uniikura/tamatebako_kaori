@@ -29,6 +29,39 @@ export function genDouigo(rng, { id, domain, hard = false }) {
   return out;
 }
 
+/** 意味から語を選ぶ（難問） */
+export function genDouigoMeaning(rng, { id, domain }) {
+  const all = [...DOUIGO, ...DOUIGO_HARD];
+  const out = [];
+  for (const set of DOUIGO_HARD) {
+    const answer = rng.pick(set.w);
+    const pool = others(all, set).flatMap((x) => x.w);
+    const choices = rng.shuffle([answer, ...rng.sample(pool, 4)]);
+    out.push({ id: id(), domain, type: 'single', hard: true, question: `「${set.m}」という意味の語はどれか。`, choices, answer: [choices.indexOf(answer)], explanation: `「${set.w.join('」「')}」が「${set.m}」という意味です。` });
+  }
+  return out;
+}
+
+/** 対義語の組み合わせを選ぶ（難問） */
+export function genTaigigoPair(rng, { id, domain }) {
+  const out = [];
+  const words = TAIGIGO_HARD.flatMap((p) => p.w);
+  const isPair = (a, b) => [...TAIGIGO, ...TAIGIGO_HARD].some((p) => p.w.includes(a) && p.w.includes(b));
+  for (const pair of TAIGIGO_HARD) {
+    const correct = `${pair.w[0]} ― ${pair.w[1]}`;
+    const wrong = new Set();
+    while (wrong.size < 3) {
+      const [a, b] = rng.sample(words, 2);
+      if (a === b || isPair(a, b)) continue;
+      wrong.add(`${a} ― ${b}`);
+    }
+    const choices = rng.shuffle([correct, ...wrong]);
+    const [m0, m1] = pair.m.split('／');
+    out.push({ id: id(), domain, type: 'single', hard: true, question: '対義語の組み合わせとして正しいものはどれか。', choices, answer: [choices.indexOf(correct)], explanation: `「${pair.w[0]}」（${m0}）と「${pair.w[1]}」（${m1}）が対義語です。ほかの組み合わせは、反対の意味になっていません。` });
+  }
+  return out;
+}
+
 export function genTaigigo(rng, { id, domain, hard = false }) {
   const out = [];
   const list = hard ? TAIGIGO_HARD : TAIGIGO;
@@ -141,6 +174,22 @@ export function genKotowazaHard(rng, { id, domain }) {
       choices,
       answer: [choices.indexOf(k.m)],
       explanation: `「${k.p}」は「${k.m}」という意味です。${trap ? `\n「${trap}」という意味だと誤解されやすいので注意しましょう。` : ''}`,
+    });
+  }
+  // 意味から、ことわざ・慣用句を選ぶ
+  for (const k of KOTOWAZA_HARD.filter((x) => x.kind !== 'yoji')) {
+    const same = all.filter((x) => x !== k && kindOf(x) === kindOf(k) && x.m !== k.m && (!k.tag || x.tag !== k.tag));
+    const wrong = rng.sample(same, 3).map((x) => x.p);
+    const choices = rng.shuffle([k.p, ...wrong]);
+    out.push({
+      id: id(),
+      domain,
+      type: 'single',
+      hard: true,
+      question: `「${k.m}」という意味の${label[kindOf(k)]}はどれか。`,
+      choices,
+      answer: [choices.indexOf(k.p)],
+      explanation: `「${k.p}」は「${k.m}」という意味です。`,
     });
   }
   // 意味から四字熟語を選ぶ

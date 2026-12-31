@@ -4,9 +4,13 @@
 .quiz-header-row {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
-  margin-bottom: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 4px 0 10px;
+}
+.quiz-status {
+  min-width: 0;
 }
 .quiz-header p {
   margin: 0;
@@ -293,9 +297,10 @@ kbd {
 }
 /* 数値など短い選択肢は横に並べる */
 .choices-compact {
-  grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(max(116px, var(--choice-min, 116px)), 1fr));
 }
 .choices-compact .choice {
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 .explanation {

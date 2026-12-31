@@ -133,3 +133,135 @@ export function genKeisan(rng, { count, id, domain }) {
   }
   return out;
 }
+
+/* ---------- 難問：2 段階以上の割合の計算 ---------- */
+const TH = {
+  profit(rng) {
+    const cost = rng.int(8, 60) * 100;
+    const up = rng.pick([20, 25, 30, 40, 50]);
+    const off = rng.pick([10, 15, 20, 25]);
+    const list = (cost * (100 + up)) / 100;
+    const sale = (list * (100 - off)) / 100;
+    const gain = sale - cost;
+    if (!Number.isInteger(sale) || gain === 0) return null;
+    return {
+      q: `原価 ${comma(cost)} 円の商品に ${up}% の利益を見込んで定価をつけたが、売れなかったので定価の ${off}% 引きで売った。利益（損失のときはマイナス）はいくらか。`,
+      c: gain,
+      unit: '円',
+      signed: true,
+      exp: `定価 = ${comma(cost)} × ${(100 + up) / 100} = ${comma(list)} 円\n売価 = ${comma(list)} × ${(100 - off) / 100} = ${comma(sale)} 円\n利益 = ${comma(sale)} − ${comma(cost)} = ${comma(gain)} 円\n「${up}% − ${off}%」のように率を引き算するのは誤りです。`,
+      extra: [(cost * (up - off)) / 100],
+    };
+  },
+  salt(rng) {
+    const a = rng.int(2, 8) * 50;
+    const b = rng.int(2, 8) * 50;
+    const p = rng.pick([4, 5, 6, 8, 10, 12]);
+    const q = rng.pick([2, 3, 15, 16, 20]);
+    const salt = (a * p) / 100 + (b * q) / 100;
+    const c = (salt / (a + b)) * 100;
+    return {
+      q: `${p}% の食塩水 ${a} g と ${q}% の食塩水 ${b} g を混ぜると、何 % の食塩水になるか。`,
+      c: Math.round(c * 10) / 10,
+      digits: 1,
+      unit: '%',
+      exp: `食塩の量: ${a} × ${p / 100} + ${b} × ${q / 100} = ${Math.round(salt * 100) / 100} g\n濃度 = ${Math.round(salt * 100) / 100} ÷ ${a + b} × 100 ≒ ${Math.round(c * 10) / 10}%\n濃度どうしの平均（${(p + q) / 2}%）をとるのは、食塩水の量が同じときだけです。`,
+      extra: [(p + q) / 2],
+    };
+  },
+  compound(rng) {
+    const r = [rng.pick([10, 20, 25, 30]), -rng.pick([10, 20, 25]), rng.pick([10, 15, 20])];
+    const f = r.reduce((acc, x) => acc * (1 + x / 100), 1);
+    const v = (f - 1) * 100;
+    if (Math.abs(v) < 0.5) return null;
+    return {
+      q: `ある商品の価格が、1 年目に ${r[0]}% 上がり、2 年目に ${-r[1]}% 下がり、3 年目に ${r[2]}% 上がった。最初と比べて約何 % ${v > 0 ? '上がった' : '下がった'}か。`,
+      c: Math.round(Math.abs(v) * 10) / 10,
+      digits: 1,
+      unit: '%',
+      exp: `(1 + ${r[0] / 100}) × (1 − ${-r[1] / 100}) × (1 + ${r[2] / 100}) = ${Math.round(f * 10000) / 10000}\nよって約 ${Math.round(Math.abs(v) * 10) / 10}% ${v > 0 ? '上昇' : '下落'}。足し算（${r[0] + r[1] + r[2]}%）では求められません。`,
+      extra: [Math.abs(r[0] + r[1] + r[2])],
+    };
+  },
+  nestedReverse(rng) {
+    const a = rng.pick([20, 25, 30, 40, 60]);
+    const b = rng.pick([15, 20, 25, 35, 40]);
+    const total = rng.int(4, 30) * 100;
+    const x = (total * a * b) / 10000;
+    if (!Number.isInteger(x)) return null;
+    return {
+      q: `ある会社の社員のうち ${a}% が技術職で、技術職のうち ${b}% が女性である。技術職の女性が ${x} 人のとき、社員は全部で何人か。`,
+      c: total,
+      unit: '人',
+      exp: `技術職の女性は社員全体の ${a / 100} × ${b / 100} = ${(a * b) / 10000}（${(a * b) / 100}%）。\n社員 = ${x} ÷ ${(a * b) / 10000} = ${comma(total)} 人`,
+      extra: [(x * 100) / a, (x * 100) / b],
+    };
+  },
+  average(rng) {
+    const n = rng.int(4, 9);
+    const m1 = rng.int(55, 80);
+    const m2 = m1 + rng.pick([1, 2, 3, -1, -2]);
+    const x = m2 * (n + 1) - m1 * n;
+    if (x <= 0 || x > 100) return null;
+    return {
+      q: `${n} 人のテストの平均点は ${m1} 点だった。そこに 1 人が加わったところ、${n + 1} 人の平均点は ${m2} 点になった。加わった人の点数は何点か。`,
+      c: x,
+      unit: '点',
+      exp: `合計点で考えます。\n${n} 人の合計 = ${m1} × ${n} = ${m1 * n} 点、${n + 1} 人の合計 = ${m2} × ${n + 1} = ${m2 * (n + 1)} 点\n加わった人 = ${m2 * (n + 1)} − ${m1 * n} = ${x} 点`,
+      extra: [m2 + (m2 - m1), m2],
+    };
+  },
+  work(rng) {
+    const pairs = [[10, 15], [12, 18], [6, 12], [20, 30], [12, 24], [10, 40], [9, 18], [15, 30]];
+    const [a, b] = rng.pick(pairs);
+    const days = (a * b) / (a + b);
+    return {
+      q: `ある仕事を、A は 1 人で ${a} 日、B は 1 人で ${b} 日で終える。2 人が一緒に働くと何日で終えるか。`,
+      c: Math.round(days * 10) / 10,
+      digits: 1,
+      unit: '日',
+      exp: `仕事全体を 1 とすると、1 日あたり A は 1/${a}、B は 1/${b}。\n2 人で 1/${a} + 1/${b} = ${a + b}/${a * b}\n日数 = 1 ÷ ${a + b}/${a * b} = ${a * b}/${a + b} = ${Math.round(days * 10) / 10} 日`,
+      extra: [(a + b) / 2],
+    };
+  },
+  speed(rng) {
+    const pairs = [[40, 60], [30, 60], [60, 90], [40, 80], [45, 90], [50, 75]];
+    const [a, b] = rng.pick(pairs);
+    const v = (2 * a * b) / (a + b);
+    return {
+      q: `ある道のりを、行きは時速 ${a} km、帰りは時速 ${b} km で往復した。往復の平均の速さは時速何 km か。`,
+      c: Math.round(v * 10) / 10,
+      digits: 1,
+      unit: 'km',
+      exp: `道のりを ${a * b} km（${a} と ${b} の公倍数）とすると、行き ${b} 時間・帰り ${a} 時間。\n平均の速さ = 往復 ${2 * a * b} km ÷ ${a + b} 時間 = ${Math.round(v * 10) / 10} km\n（${a} + ${b}）÷ 2 = ${(a + b) / 2} とするのは誤りです。`,
+      extra: [(a + b) / 2],
+    };
+  },
+};
+
+export function genKeisanHard(rng, { count, id, domain }) {
+  const names = Object.keys(TH);
+  const out = [];
+  const seen = new Set();
+  while (out.length < count) {
+    const t = TH[rng.pick(names)](rng);
+    if (!t || seen.has(t.q)) continue;
+    seen.add(t.q);
+    const digits = t.digits ?? 0;
+    const unit = t.unit ?? '';
+    const fmt = (v) => `${comma(v, digits)}${unit === '%' ? '%' : ` ${unit}`}`;
+    let choices;
+    let answer;
+    if (t.signed) {
+      // 利益・損失は正負をまたぐ選択肢にする
+      const base = Math.abs(t.c) || 100;
+      const cands = [t.c, -t.c, t.c + base * 0.5, t.c - base * 0.5, ...(t.extra ?? [])].map((v) => Math.round(v)).filter((v, i, a) => a.indexOf(v) === i);
+      const pick = [t.c, ...rng.sample(cands.filter((v) => v !== t.c), 3)].sort((a, b) => a - b);
+      if (pick.length < 4) continue;
+      choices = pick.map((v) => `${v < 0 ? '−' : ''}${comma(Math.abs(v))} 円`);
+      answer = pick.indexOf(t.c);
+    } else ({ choices, answer } = spreadChoices(rng, t.c, { n: 4, digits, step: 0.1, extra: t.extra ?? [], format: fmt }));
+    out.push({ id: id(), domain, type: 'single', hard: true, question: t.q, choices, answer: [answer], explanation: t.exp });
+  }
+  return out;
+}

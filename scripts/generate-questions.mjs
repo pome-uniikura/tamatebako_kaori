@@ -7,11 +7,13 @@ import { idMaker, makeRng } from './gen/lib.mjs';
 import { genShisoku } from './gen/shisoku.mjs';
 import { genZuhyo } from './gen/zuhyo.mjs';
 import { genKuuran } from './gen/kuuran.mjs';
-import { genKeisan } from './gen/keisan.mjs';
+import { genKeisan, genKeisanHard } from './gen/keisan.mjs';
 import { genAngou, genDice, genHitofude, genShugo, genSuiron, genTenkai } from './gen/tgweb.mjs';
-import { parseTextQuestions } from './gen/textq.mjs';
-import { genDouigo, genKotowaza, genKotowazaHard, genTaigigo } from './gen/goi.mjs';
+import { parseMultiFiles, parseTextQuestions } from './gen/textq.mjs';
+import { genDouigo, genDouigoMeaning, genKotowaza, genKotowazaHard, genTaigigo, genTaigigoPair } from './gen/goi.mjs';
 import { genUsotsuki, genUsotsukiRandom } from './gen/usotsuki.mjs';
+import { genSetsuzoku } from './gen/setsuzoku.mjs';
+import { genNarabekae } from './gen/narabekae.mjs';
 import { genAngouHard, genDiceHard, genDiceNet, genHitofudeHard, genShugoHard } from './gen/tgweb-hard.mjs';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -32,6 +34,8 @@ function write(cert, name, data) {
 
 // はじめに: 計算の基礎
 write('guide', 'keisan-generated', genKeisan(makeRng(101), { count: 140, id: idMaker('gd-keisan'), domain: 'keisan' }));
+
+write('guide', 'keisan-hard', genKeisanHard(makeRng(111), { count: 110, id: idMaker('gd-keisanh'), domain: 'keisan' }));
 
 // 玉手箱 計数
 write('tamatebako-keisu', 'shisoku-generated', genShisoku(makeRng(201), { count: 300, id: idMaker('tbk-shisoku'), domain: 'shisoku' }));
@@ -91,12 +95,15 @@ write(
 write('tgweb-keisu', 'suiron-hard', genSuiron(makeRng(413), { count: 60, id: idMaker('tgk-suironh'), domain: 'suiron', people: 6, hard: true }));
 write('tgweb-keisu', 'usotsuki-hard', genUsotsukiRandom(makeRng(417), { count: 40, id: idMaker('tgk-usoh'), domain: 'suiron' }));
 write('tgweb-keisu', 'zukei-hard', [
-  ...genDiceNet(makeRng(414), { count: 30, id: idMaker('tgk-dicenet'), domain: 'zukei' }),
-  ...genHitofudeHard(makeRng(415), { count: 25, id: idMaker('tgk-hitofudeh'), domain: 'zukei' }),
-  ...genDiceHard(makeRng(416), { count: 25, id: idMaker('tgk-diceh'), domain: 'zukei' }),
+  ...genDiceNet(makeRng(414), { count: 40, id: idMaker('tgk-dicenet'), domain: 'zukei' }),
+  ...genHitofudeHard(makeRng(415), { count: 30, id: idMaker('tgk-hitofudeh'), domain: 'zukei' }),
+  ...genDiceHard(makeRng(416), { count: 35, id: idMaker('tgk-diceh'), domain: 'zukei' }),
 ]);
-write('tgweb-keisu', 'shugo-hard', genShugoHard(makeRng(412), { count: 70, id: idMaker('tgk-shugoh'), domain: 'shugo' }));
-write('tgweb-keisu', 'angou-hard', genAngouHard(makeRng(411), { count: 40, id: idMaker('tgk-angouh'), domain: 'angou' }));
+write('tgweb-keisu', 'shugo-hard', genShugoHard(makeRng(412), { count: 105, id: idMaker('tgk-shugoh'), domain: 'shugo' }));
+write('tgweb-keisu', 'angou-hard', genAngouHard(makeRng(411), { count: 105, id: idMaker('tgk-angouh'), domain: 'angou' }));
+
+write('tgweb-gengo', 'narabekae-hard', genNarabekae(makeRng(422), { dir: join(root, 'src/data/narabekae'), id: idMaker('tgg-narh'), domain: 'narabekae' }));
+write('tgweb-gengo', 'kuuran-setsuzoku', genSetsuzoku(makeRng(421), { root, id: idMaker('tgg-kuuset'), domain: 'kuuran' }));
 
 // TG-WEB 新型 言語（語彙の一覧から作る）
 write('tgweb-new-gengo', 'douigo-generated', genDouigo(makeRng(501), { id: idMaker('tng-douigo'), domain: 'douigo' }));
@@ -104,6 +111,8 @@ write('tgweb-new-gengo', 'taigigo-generated', genTaigigo(makeRng(502), { id: idM
 write('tgweb-new-gengo', 'kotowaza-generated', genKotowaza(makeRng(503), { id: idMaker('tng-kotowaza'), domain: 'kotowaza' }));
 write('tgweb-new-gengo', 'douigo-hard', genDouigo(makeRng(511), { id: idMaker('tng-douigoh'), domain: 'douigo', hard: true }));
 write('tgweb-new-gengo', 'taigigo-hard', genTaigigo(makeRng(512), { id: idMaker('tng-taigigoh'), domain: 'taigigo', hard: true }));
+write('tgweb-new-gengo', 'douigo-meaning', genDouigoMeaning(makeRng(514), { id: idMaker('tng-douigom'), domain: 'douigo' }));
+write('tgweb-new-gengo', 'taigigo-pair', genTaigigoPair(makeRng(515), { id: idMaker('tng-taigigop'), domain: 'taigigo' }));
 write('tgweb-new-gengo', 'kotowaza-hard', genKotowazaHard(makeRng(513), { id: idMaker('tng-kotowazah'), domain: 'kotowaza' }));
 
 // 手書きの問題（src/data/text/<科目>/<名前>.txt → src/data/questions/<科目>/<名前>.json）
@@ -113,4 +122,11 @@ for (const cert of existsSync(textDir) ? readdirSync(textDir) : []) {
     const data = parseTextQuestions(join(textDir, cert, file));
     write(cert, file.replace(/\.txt$/, ''), data.passages.length ? data : data.questions);
   }
+}
+
+// 1 つの本文に複数の形式の問題を書いたファイル（src/data/text-multi/*.txt）
+const multiDir = join(root, 'src/data/text-multi');
+if (existsSync(multiDir)) {
+  const files = readdirSync(multiDir).filter((f) => f.endsWith('.txt')).sort().map((f) => join(multiDir, f));
+  for (const t of Object.values(parseMultiFiles(files))) if (t.data.questions.length) write(t.cert, t.name, t.data);
 }

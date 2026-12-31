@@ -31,6 +31,18 @@ const names = Object.fromEntries([
     </div>
   </section>
 
+  <section class="card" aria-labelledby="level-title">
+    <h2 id="level-title">出題の難しさ</h2>
+    <div class="setting">
+      <span class="setting-label" id="level-label">高難度モード</span>
+      <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+        <label><input type="radio" name="level" value="normal" /><span>オフ</span></label>
+        <label><input type="radio" name="level" value="hard" /><span>オン</span></label>
+      </div>
+    </div>
+    <p class="small muted">オンにすると、練習も本番形式も<strong>難問だけ</strong>から出題します。どの形式にも難問を 100&nbsp;問以上用意しています。</p>
+  </section>
+
   <section class="card" id="listen-section" aria-labelledby="listen-title" hidden>
     <h2 id="listen-title">読み上げ（聞く）</h2>
     <p class="small muted">「はじめに」「言語」「性格検査」のレッスンで使えます。端末に入っている日本語の声で、本文を読み上げます。</p>
@@ -171,7 +183,7 @@ const names = Object.fromEntries([
 
     // 表示の設定
     const prefs = loadPrefs();
-    for (const name of ['theme', 'size'] as const) {
+    for (const name of ['theme', 'size', 'level'] as const) {
       document.querySelectorAll<HTMLInputElement>(`input[name="${name}"]`).forEach((input) => {
         input.checked = input.value === prefs[name];
         input.addEventListener('change', () => {

@@ -33,7 +33,11 @@ export const PRESETS = {
 };
 
 export function parseTextQuestions(path) {
-  const lines = readFileSync(path, 'utf8').split('\n');
+  return parseTextString(readFileSync(path, 'utf8'), path);
+}
+
+export function parseTextString(text, path) {
+  const lines = text.split('\n');
   const passages = [];
   const questions = [];
   let domain = null;
@@ -138,7 +142,10 @@ export function parseTextQuestions(path) {
       return;
     }
     if (mode === 'passage') passage.text += `${line}\n`;
-    else if (mode === 'q' && line) cur.question += `\n${line}`;
+    else if (mode === 'q' && line) {
+      if (/^[A-Z]:/.test(line)) err(i, `「${line}」は書き方の誤りです（Q: A: E: - のどれか）`);
+      cur.question += `\n${line}`;
+    }
     else if (mode === 'e' && line) cur.explanation += `\n${line}`;
     else if (line) err(i, `どこに属するかわからない行です: ${line.slice(0, 30)}`);
   });
@@ -159,4 +166,41 @@ export function parseTextQuestions(path) {
   }
   for (const q of out) delete q.mix;
   return { passages, questions: out };
+}
+
+/*
+ * 1 つの本文に、複数の形式の問題をまとめて書くファイル（src/data/text-multi/*.txt）。
+ *   ### タイトル
+ *   本文
+ *   [GAB] / [IMG] / [SHU] / [CHO] / [TAN] / [EGAB] / [EIMG] / [TGE]
+ *   Q: … （その形式の問題）
+ * 区切りごとに、決まった科目・形式・ID の先頭で問題を作る。本文は形式ごとに複製する。
+ * すべて難問（hard）。
+ */
+export const MULTI_TARGETS = {
+  GAB: { cert: 'tamatebako-gengo', name: 'gab-multi', head: '@domain gab\n@prefix tbg-gabx\n@choices gab\n@mix on' },
+  IMG: { cert: 'tamatebako-gengo', name: 'images-multi', head: '@domain images\n@prefix tbg-imgx\n@choices images\n@mix on' },
+  SHU: { cert: 'tamatebako-gengo', name: 'shushi-multi', head: '@domain shushi\n@prefix tbg-shux\n@shuffle on' },
+  CHO: { cert: 'tgweb-gengo', name: 'choubun-multi', head: '@domain choubun\n@prefix tgg-chox\n@shuffle on' },
+  TAN: { cert: 'tgweb-new-gengo', name: 'tanbun-multi', head: '@domain tanbun\n@prefix tng-tanx\n@shuffle on' },
+  EGAB: { cert: 'tamatebako-eigo', name: 'eng-gab-multi', head: '@domain eng-gab\n@prefix tbe-gabx\n@choices eng-gab\n@lang en\n@mix on' },
+  EIMG: { cert: 'tamatebako-eigo', name: 'eng-images-multi', head: '@domain eng-images\n@prefix tbe-imgx\n@shuffle on\n@lang en' },
+  TGE: { cert: 'tgweb-eigo', name: 'eng-reading-multi', head: '@domain eng-reading\n@prefix tge-readx\n@shuffle on\n@lang en' },
+};
+
+export function parseMultiFiles(paths) {
+  const parts = Object.fromEntries(Object.keys(MULTI_TARGETS).map((k) => [k, [`${MULTI_TARGETS[k].head}\n@hard on\n`]]));
+  for (const path of paths) {
+    const blocks = readFileSync(path, 'utf8').split(/^(?=### )/m);
+    for (const block of blocks) {
+      if (!block.startsWith('### ')) continue;
+      const [head, ...rest] = block.split(/^\[([A-Z]+)\]\s*$/m);
+      for (let i = 0; i < rest.length; i += 2) {
+        const key = rest[i];
+        if (!MULTI_TARGETS[key]) throw new Error(`${path}: 不明な区切り [${key}]`);
+        parts[key].push(`${head.trimEnd()}\n\n${rest[i + 1].trim()}\n`);
+      }
+    }
+  }
+  return Object.fromEntries(Object.entries(parts).map(([k, chunks]) => [k, { ...MULTI_TARGETS[k], data: parseTextString(chunks.join('\n'), `multi:${k}`) }]));
 }

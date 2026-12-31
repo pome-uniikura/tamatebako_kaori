@@ -1,0 +1,518 @@
+// 難問用の本文（英語）その 4
+### Open-Book Exams
+Some universities have replaced traditional closed-book exams with open-book exams, in which students may consult notes and textbooks. Supporters argue that this reflects real working life, where professionals look things up rather than rely solely on memory, and that it encourages students to focus on understanding and applying ideas. Critics respond that some students prepare less, assuming they can find the answers during the exam. In practice, research suggests that students who prepare poorly for open-book exams tend to run out of time, because searching for information is slow. Well-designed open-book exams therefore ask questions that cannot be answered simply by copying from a book.
+
+[EGAB]
+Q: In open-book exams, students are allowed to use their notes.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Research shows that students who prepare poorly for open-book exams finish early.
+A: B
+E: 準備不足の学生は "tend to run out of time" とあります。本文と逆です（False）。
+
+Q: Open-book exams are now used by most universities.
+A: C
+E: "Some universities" とあるだけで、大半が使っているかどうかはわかりません（Cannot say）。
+
+[EIMG]
+Q: According to supporters, how do open-book exams reflect real working life?
+- *Professionals look information up rather than relying only on memory.
+- Professionals never need to remember anything.
+- Professionals work under strict time limits.
+- Professionals always work in groups.
+E: 本文に書かれています。
+
+Q: Why do poorly prepared students tend to run out of time?
+- *Searching for information takes a long time.
+- The exams are longer than closed-book exams.
+- They are not allowed to use textbooks.
+- They spend too long checking their answers.
+E: 本文に書かれています。
+
+Q: What do well-designed open-book exams do?
+- *Ask questions that cannot be answered by simply copying from a book
+- Allow unlimited time
+- Ban textbooks
+- Ask only factual questions
+E: 最後の文に書かれています。
+
+Q: The word "consult" in the passage is closest in meaning to
+- *refer to
+- argue with
+- write
+- hide
+E: consult notes は「ノートを参照する」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Open-book exams can work well if they are designed to test understanding.
+- Open-book exams are easier than closed-book exams.
+- Universities should ban open-book exams.
+- Students do not need to study for open-book exams.
+E: 本文全体の要点です。
+
+Q: The phrase "run out of time" means
+- *have no time left
+- arrive late
+- finish early
+- take a break
+E: run out of は「〜を使い果たす」の意味です。
+
+Q: What do critics of open-book exams say?
+- *Some students prepare less.
+- They are too difficult.
+- They test only memory.
+- They take too long to mark.
+E: 本文に書かれています。
+
+Q: The word "solely" is closest in meaning to
+- *only
+- partly
+- rarely
+- quickly
+E: rely solely on は「〜だけに頼る」の意味です。
+
+### Ageing Populations and Work
+In many developed countries, the share of older people in the population is rising, and fewer young people are entering the workforce. Governments have responded in several ways, including raising the retirement age and encouraging older people to continue working. Many older workers say they value the social contact and sense of purpose that work provides. However, not everyone is able to work longer: people in physically demanding jobs may find it difficult, and health varies widely with age. Experts therefore recommend flexible options, such as part-time roles and retraining, rather than a single rule for everyone.
+
+[EGAB]
+Q: Some governments have raised the retirement age.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Experts recommend applying a single rule about retirement to everyone.
+A: B
+E: 専門家は "rather than a single rule for everyone" と、柔軟な選択肢を勧めています。本文と矛盾します（False）。
+
+Q: Older workers are more productive than younger workers.
+A: C
+E: 生産性の比較は書かれていません（Cannot say）。
+
+[EIMG]
+Q: What do many older workers value about work?
+- *Social contact and a sense of purpose
+- Higher pay than younger workers
+- Shorter working hours
+- Physical exercise
+E: 本文に書かれています。
+
+Q: Who may find it difficult to work longer?
+- *People in physically demanding jobs
+- People in part-time roles
+- People who enjoy social contact
+- People who have retrained
+E: 本文に書かれています。
+
+Q: Which option do experts recommend?
+- *Part-time roles and retraining
+- Ending retirement altogether
+- Lowering the retirement age
+- Requiring all older people to work
+E: 最後の文に書かれています。
+
+Q: The word "demanding" is closest in meaning to
+- *requiring a lot of effort
+- well paid
+- popular
+- dangerous
+E: physically demanding は「体力的にきつい」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *How countries are responding to ageing populations in the workforce
+- Why young people do not want to work
+- How to plan for retirement
+- Why older people retire early
+E: 本文全体の内容です。
+
+Q: The phrase "share of older people" is closest in meaning to
+- *the proportion of older people
+- the money older people have
+- the help older people give
+- the homes older people live in
+E: share は「割合」の意味です。
+
+Q: Why are experts against a single rule for everyone?
+- *Abilities and health vary widely among older people.
+- Older people do not want to work.
+- Governments cannot afford it.
+- Young people prefer it.
+E: 健康状態や仕事の内容によって働ける程度が違うため、という文脈です。
+
+Q: The word "retraining" means
+- *learning new skills for a different job
+- stopping work
+- working longer hours
+- moving to another country
+E: re-（再び）+ training で「再訓練」の意味です。
+
+### Paper Receipts
+Many shops now offer digital receipts by email or app instead of paper ones. The change saves paper and gives customers a record that is easy to search and less likely to be lost. However, digital receipts require customers to share contact details, which some people are reluctant to do. Retailers can use these details for marketing, and customers may receive more promotional messages than they want. Some environmental groups also note that thermal paper used for receipts can contain chemicals that make it hard to recycle, so reducing paper receipts may bring benefits beyond saving paper.
+
+[EGAB]
+Q: Digital receipts are easier to search than paper receipts.
+A: A
+E: "a record that is easy to search" とあります（True）。
+
+Q: All customers are happy to share their contact details for digital receipts.
+A: B
+E: "some people are reluctant to do" とあります。本文と矛盾します（False）。
+
+Q: Digital receipts are more popular than paper receipts.
+A: C
+E: どちらが多く使われているかは書かれていません（Cannot say）。
+
+[EIMG]
+Q: Why are some customers reluctant to use digital receipts?
+- *They must share contact details, which may be used for marketing.
+- They are harder to search.
+- They are more easily lost.
+- They cost more.
+E: 本文に書かれています。
+
+Q: What do some environmental groups point out about thermal paper?
+- *It can contain chemicals that make it hard to recycle.
+- It is cheaper than ordinary paper.
+- It cannot be printed on.
+- It is used only in some countries.
+E: 本文に書かれています。
+
+Q: Which benefit of digital receipts is NOT mentioned?
+- *They help customers get discounts.
+- They save paper.
+- They are less likely to be lost.
+- They are easy to search.
+E: 割引については書かれていません。
+
+Q: The word "reluctant" is closest in meaning to
+- *unwilling
+- eager
+- able
+- forced
+E: reluctant は「気が進まない」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *Digital receipts have advantages but also raise concerns about personal information.
+- Paper receipts should be banned.
+- Digital receipts are always better than paper receipts.
+- Thermal paper is easy to recycle.
+E: 利点と、連絡先の共有に関する懸念の両方が述べられています。
+
+Q: The word "promotional" is closest in meaning to
+- *advertising
+- personal
+- urgent
+- official
+E: promotional messages は「宣伝のメッセージ」の意味です。
+
+Q: What does "beyond saving paper" suggest?
+- *There may be additional benefits besides using less paper.
+- Saving paper is not important.
+- Paper receipts save more paper.
+- Digital receipts use more paper.
+E: 紙の節約以外にも利点がある、という意味です。
+
+Q: According to the passage, how are digital receipts sent?
+- *By email or app
+- By post
+- By text message only
+- By fax
+E: 第 1 文に書かれています。
+
+### Desk Design and Movement
+Office workers often spend most of the day sitting, which has been associated with health problems. Standing desks have been promoted as a solution, but research suggests that standing for long periods brings its own problems, such as discomfort in the legs and back. The key factor appears to be variety: changing position regularly and moving around during the day. Some offices encourage this by placing printers and water stations away from desks, so that employees naturally walk more. Experts caution that equipment alone will not change behaviour; workplace culture, such as whether it is acceptable to stand during meetings, also matters.
+
+[EGAB]
+Q: Standing for long periods can cause discomfort.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Experts believe that buying standing desks is enough to change how employees behave.
+A: B
+E: "equipment alone will not change behaviour" とあります。本文と矛盾します（False）。
+
+Q: Offices that move printers away from desks have fewer sick days.
+A: C
+E: 病欠の日数については書かれていません（Cannot say）。
+
+[EIMG]
+Q: According to the passage, what seems to be the key factor for health?
+- *Changing position and moving regularly
+- Standing all day
+- Sitting with good posture
+- Using expensive chairs
+E: "The key factor appears to be variety" とあります。
+
+Q: Why do some offices place printers away from desks?
+- *So that employees walk more naturally
+- To reduce noise
+- To save space
+- To prevent paper waste
+E: 本文に書かれています。
+
+Q: What else matters besides equipment, according to experts?
+- *Workplace culture
+- The colour of the office
+- The number of employees
+- The price of desks
+E: 最後の文に書かれています。
+
+Q: The phrase "associated with" is closest in meaning to
+- *linked to
+- caused by machines
+- separated from
+- popular with
+E: be associated with は「〜と関連がある」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Regular movement and a supportive culture matter more than any single piece of equipment.
+- Standing desks solve all health problems.
+- Office workers should never sit.
+- Printers should be placed next to desks.
+E: 本文全体の要点です。
+
+Q: The word "promoted" in the passage is closest in meaning to
+- *recommended
+- given a higher job
+- banned
+- invented
+E: promote には「昇進させる」の意味もありますが、ここでは「勧める・宣伝する」の意味です。
+
+Q: Which example of workplace culture is given?
+- *Whether it is acceptable to stand during meetings
+- Whether employees can work from home
+- Whether lunch is provided
+- Whether offices have windows
+E: 最後の文に書かれています。
+
+Q: The word "variety" is closest in meaning to
+- *change and difference
+- comfort
+- speed
+- quietness
+E: variety は「多様さ・変化」の意味で、ここでは姿勢を変えることを指しています。
+
+### Citizen Science
+Citizen science projects invite members of the public to help collect or analyse scientific data. Volunteers count birds, record weather conditions or classify galaxies in online images. These projects allow researchers to gather far more data than they could on their own, and participants often report learning more about science. Concerns about data quality have been raised, since volunteers may lack training. However, studies comparing volunteer and expert data have often found them to be similar, particularly when projects provide clear instructions and check results using several independent volunteers.
+
+[EGAB]
+Q: Citizen science allows researchers to collect more data than they could alone.
+A: A
+E: 本文に書かれています（True）。
+
+Q: Studies have always found volunteer data to be less accurate than expert data.
+A: B
+E: 比較した研究では "often found them to be similar" とあります。本文と矛盾します（False）。
+
+Q: Most volunteers in citizen science projects are university students.
+A: C
+E: 参加者の属性は書かれていません（Cannot say）。
+
+[EIMG]
+Q: Which activity is given as an example of citizen science?
+- *Classifying galaxies in online images
+- Building telescopes
+- Writing research papers
+- Teaching science classes
+E: 本文に書かれています。
+
+Q: Why have concerns about data quality been raised?
+- *Volunteers may lack training.
+- Volunteers work too slowly.
+- Experts do not trust computers.
+- There is too little data.
+E: 本文に書かれています。
+
+Q: When is volunteer data especially likely to be similar to expert data?
+- *When projects give clear instructions and check results with several volunteers
+- When volunteers work alone
+- When projects have no instructions
+- When experts are not involved
+E: 最後の文に書かれています。
+
+Q: The word "independent" in the passage is closest in meaning to
+- *working separately from each other
+- rich
+- experienced
+- official
+E: several independent volunteers は「互いに独立した複数のボランティア」の意味です。
+
+[TGE]
+Q: What is the main point of the passage?
+- *Citizen science can produce useful data, especially with good project design.
+- Volunteers should not be involved in science.
+- Experts are no longer needed.
+- Citizen science is only about birds.
+E: 本文全体の要点です。
+
+Q: What benefit do participants often report?
+- *Learning more about science
+- Earning money
+- Becoming famous
+- Getting jobs as researchers
+E: 本文に書かれています。
+
+Q: The word "analyse" is closest in meaning to
+- *examine in detail
+- delete
+- invent
+- sell
+E: analyse は「分析する」の意味です。
+
+Q: Which statement is supported by the passage?
+- *Clear instructions can improve the quality of volunteer data.
+- Volunteer data is never used by researchers.
+- Only experts can count birds.
+- Online images are not used in science.
+E: 最後の文から読み取れます。
+
+### Packaging-Free Shops
+Packaging-free shops allow customers to bring their own containers and buy only the amount of food or household products they need. Supporters say this reduces plastic waste and food waste, since customers do not have to buy large packs. However, these shops face challenges. Prices are often higher than in supermarkets, and shopping can take longer because containers must be weighed and filled. Hygiene rules can also make it difficult to sell certain products in this way. As a result, packaging-free shops remain a small part of the market, though some large supermarkets have started to offer refill stations for selected items.
+
+[EGAB]
+Q: Packaging-free shops allow customers to buy small amounts.
+A: A
+E: "buy only the amount ... they need" とあります（True）。
+
+Q: Packaging-free shops are usually cheaper than supermarkets.
+A: B
+E: "Prices are often higher than in supermarkets" とあります。本文と矛盾します（False）。
+
+Q: Packaging-free shops will soon replace supermarkets.
+A: C
+E: 本文は小さな市場にとどまっていると述べていますが、将来についての予測は書かれていません（Cannot say）。
+
+[EIMG]
+Q: How do packaging-free shops reduce food waste?
+- *Customers do not have to buy large packs.
+- Food is sold at lower prices.
+- Food lasts longer in containers.
+- Shops donate unsold food.
+E: 本文に書かれています。
+
+Q: Why can shopping take longer in these shops?
+- *Containers must be weighed and filled.
+- There are fewer staff.
+- The shops are far from homes.
+- Customers must pay in cash.
+E: 本文に書かれています。
+
+Q: What have some large supermarkets started to do?
+- *Offer refill stations for selected items
+- Close their packaging departments
+- Sell only packaging-free products
+- Ban plastic bags
+E: 最後の文に書かれています。
+
+Q: The word "hygiene" is closest in meaning to
+- *cleanliness for health
+- taste
+- price
+- packaging
+E: hygiene は「衛生」の意味です。
+
+[TGE]
+Q: What is the passage mainly about?
+- *The benefits and challenges of packaging-free shops
+- How to recycle plastic
+- How supermarkets set prices
+- Why people shop online
+E: 本文全体の内容です。
+
+Q: The phrase "remain a small part of the market" means that packaging-free shops
+- *are still not common
+- are growing quickly
+- are disappearing
+- are owned by supermarkets
+E: まだ市場のごく一部にとどまっている、という意味です。
+
+Q: Which challenge is NOT mentioned?
+- *A lack of customers who care about the environment
+- Higher prices
+- Longer shopping time
+- Hygiene rules
+E: 環境を気にする客が少ないことは書かれていません。
+
+Q: The word "selected" in the passage is closest in meaning to
+- *chosen
+- expensive
+- packaged
+- fresh
+E: selected items は「選ばれた一部の商品」の意味です。
+
+### Public Art and Cities
+Many cities invest in public art, such as murals and sculptures, hoping to make neighbourhoods more attractive. Supporters say public art can give a place a distinct identity, draw visitors and encourage people to spend time in public spaces. However, decisions about public art are sometimes made without consulting residents, and works that local people do not relate to may be ignored or even resented. Some cities now involve communities in choosing themes and artists, which can take longer but tends to produce works that residents value. Maintenance is another issue, since outdoor works can be damaged by weather and require ongoing funding.
+
+[EGAB]
+Q: Public art can help attract visitors to a place.
+A: A
+E: "draw visitors" とあります（True）。
+
+Q: Involving communities in choosing public art makes the process faster.
+A: B
+E: "which can take longer" とあります。本文と逆です（False）。
+
+Q: Murals are more popular with residents than sculptures.
+A: C
+E: 壁画と彫刻の人気の比較は書かれていません（Cannot say）。
+
+[EIMG]
+Q: What problem can occur when residents are not consulted?
+- *The works may be ignored or resented.
+- The works may be too expensive.
+- The works may attract too many visitors.
+- The works may be finished too quickly.
+E: 本文に書かれています。
+
+Q: What tends to happen when communities are involved?
+- *Residents value the resulting works.
+- The works are cheaper.
+- The works last longer.
+- Fewer visitors come.
+E: 本文に書かれています。
+
+Q: Why is maintenance an issue?
+- *Outdoor works can be damaged by weather and need ongoing funding.
+- Residents refuse to clean them.
+- Artists ask for more money.
+- The works are moved often.
+E: 最後の文に書かれています。
+
+Q: The word "resented" is closest in meaning to
+- *felt angry about
+- admired
+- forgotten
+- repaired
+E: resent は「不快に思う・憤る」の意味です。
+
+[TGE]
+Q: What is the main idea of the passage?
+- *Public art can benefit cities, especially when residents are involved and it is maintained.
+- Public art is a waste of money.
+- Cities should only buy sculptures.
+- Residents should pay for public art.
+E: 本文全体の要点です。
+
+Q: The phrase "relate to" is closest in meaning to
+- *feel a connection with
+- tell a story about
+- be related by family
+- report to
+E: relate to は「共感する・つながりを感じる」の意味です。
+
+Q: The word "distinct" is closest in meaning to
+- *clearly different
+- old
+- famous
+- quiet
+E: a distinct identity は「はっきりした独自の個性」の意味です。
+
+Q: The word "ongoing" is closest in meaning to
+- *continuing
+- one-time
+- large
+- private
+E: ongoing funding は「継続的な資金」の意味です。

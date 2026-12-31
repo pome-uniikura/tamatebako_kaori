@@ -16,6 +16,8 @@ export interface QuizOptions {
   passages: Record<string, Passage>;
   mode: 'practice' | 'mock';
   title: string;
+  /** 高難度モード（難問だけ）で出題しているか */
+  hard?: boolean;
   domains: DomainInfo[];
   /** 模擬試験の設定 */
   mock?: { certId: string; domain?: string; minutes: number; passingScore: number | null; scoreLabel?: string };
@@ -25,6 +27,9 @@ export interface QuizOptions {
   backHref: string;
   backLabel: string;
 }
+
+/** 数字と単位などの間のスペースを、改行しないスペースにする */
+const nb = (t: string) => t.replace(/ /g, '\u00a0');
 
 interface Item {
   q: QuizQuestion;
@@ -251,7 +256,9 @@ export function runQuiz(opts: QuizOptions): void {
     const answered = items.filter((i) => (mode === 'mock' ? i.selected.size > 0 : i.submitted)).length;
     const correct = items.filter((i) => i.submitted && isCorrect(i)).length;
     const status =
-      mode === 'mock' ? `問題 ${index + 1} / ${items.length} ・ 回答済み ${answered}` : `問題 ${index + 1} / ${items.length} ・ 正解 ${correct} / ${answered}`;
+      mode === 'mock'
+        ? nb(`問題 ${index + 1} / ${items.length}`) + ' ・ ' + nb(`回答済み ${answered}`)
+        : nb(`問題 ${index + 1} / ${items.length}`) + ' ・ ' + nb(`正解 ${correct} / ${answered}`);
     const bar = el('span');
     bar.style.width = `${(answered / items.length) * 100}%`;
     const item = items[index];
@@ -266,7 +273,8 @@ export function runQuiz(opts: QuizOptions): void {
     return el(
       'div',
       { class: 'quiz-header' },
-      el('div', { class: 'quiz-header-row' }, el('div', {}, el('p', { class: 'quiz-title' }, opts.title), el('p', { class: 'small muted' }, status)), side),
+      el('p', { class: 'quiz-title' }, opts.hard ? el('span', { class: 'hard-badge' }, '高難度') : '', opts.hard ? ' ' : '', opts.title),
+      el('div', { class: 'quiz-header-row' }, el('p', { class: 'small muted quiz-status' }, status), side),
       el('div', { class: 'progress', 'aria-hidden': 'true' }, bar),
     );
   }
@@ -278,8 +286,12 @@ export function runQuiz(opts: QuizOptions): void {
     const inputType = q.type === 'multi' ? 'checkbox' : 'radio';
     if (mode === 'practice' && !item.submitted) item.shownAt ??= Date.now();
 
-    const compact = q.choices.every((c) => c.length <= 10);
+    // 選択肢が短いときは横に並べる。列の幅は一番長い選択肢が 1 行に収まる幅にして、途中で改行させない
+    const emWidth = (t: string) => [...t].reduce((w, ch) => w + (/[\u0000-\u024f]/.test(ch) ? 0.6 : 1), 0);
+    const widest = Math.max(...q.choices.map(emWidth));
+    const compact = widest <= 9;
     const choices = el('div', { class: `choices${compact ? ' choices-compact' : ''}`, role: q.type === 'multi' ? 'group' : 'radiogroup' });
+    if (compact) choices.style.setProperty('--choice-min', `calc(88px + ${Math.ceil(widest * 10) / 10}em)`);
     item.order.forEach((orig, pos) => {
       const id = `c-${pos}`;
       const input = el('input', { type: inputType, name: 'choice', id, value: String(orig) }) as HTMLInputElement;
