@@ -120,6 +120,14 @@ export function nextPosition(a: Application): { stage: number; step: number } | 
   return list[i + 1] ? { stage: list[i + 1].stage, step: list[i + 1].step } : null;
 }
 
+/** 1 つ前のステータス。不合格・辞退のときは「選考中に戻す」なので今の位置 */
+export function prevPosition(a: Application): { stage: number; step: number } | null {
+  if (a.outcome === 'rejected' || a.outcome === 'declined') return { stage: a.current, step: a.step ?? 0 };
+  const list = allSteps(a);
+  const i = progressIndex(a);
+  return i > 0 ? { stage: list[i - 1].stage, step: list[i - 1].step } : null;
+}
+
 /* ---------- 元に戻す（直前の 1 操作） ---------- */
 let snapshot: CareerData | null = null;
 
@@ -237,6 +245,14 @@ export function advance(id: string): void {
 }
 
 /** ステータスを直接選ぶ（飛ばす・押し間違いの修正） */
+/** ステータスを 1 つ戻す（不合格・辞退なら選考中に戻す） */
+export function goBack(id: string): void {
+  withApp(id, (a) => {
+    const p = prevPosition(a);
+    if (p) moveTo(a, p.stage, p.step);
+  });
+}
+
 export function setPosition(id: string, stage: number, step = 0): void {
   withApp(id, (a) => {
     if (stage < 0 || stage >= a.stages.length) return;

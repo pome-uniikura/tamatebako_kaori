@@ -12,6 +12,8 @@ import {
   DEFAULT_STAGES,
   deleteApp,
   editApp,
+  goBack,
+  prevPosition,
   isMyTurn,
   loadCareer,
   newStage,
@@ -311,7 +313,10 @@ export async function openDetailSheet(env: CareerEnv, appId: string): Promise<vo
     ${sub ? `<p class="small muted detail-sub">${sub}</p>` : ''}
     <div class="detail-status${isMyTurn(a) ? ' is-me' : ''}">${statusBar(a)}<p>${statusHtml(a)}</p></div>
     <div class="detail-main">
-      ${nextButton(a, 'btn-primary detail-next')}
+      <div class="detail-move">
+        ${backButton(a)}
+        ${nextButton(a, 'btn-primary detail-next')}
+      </div>
       ${live(a) && (step.owner === 'me' || step.owner === 'event') ? `<button type="button" class="btn" data-d="ask">${step.owner === 'event' ? '日時を変える' : '期限を変える'}</button>` : ''}
       ${cert ? `<a class="btn" href="${env.base}/certs/${cert.id}/">${esc(cert.name)}を対策する</a>` : ''}
     </div>
@@ -323,17 +328,18 @@ export async function openDetailSheet(env: CareerEnv, appId: string): Promise<vo
         live(a)
           ? `${a.outcome === 'active' ? '<button type="button" class="btn btn-sm btn-outline-danger" data-d="rejected">不合格</button>' : ''}
              <button type="button" class="btn btn-sm" data-d="declined">${a.outcome === 'offer' ? '内定を辞退' : '辞退'}</button>`
-          : '<button type="button" class="btn btn-sm" data-d="reopen">選考中に戻す</button>'
+          : ''
       }
     </div>`;
   const { dlg, close } = sheet(esc(a.company), body, '閉じる');
   dlg.querySelector('[data-cancel]')?.remove();
   dlg.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-d], [data-act="next"]');
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-d], [data-act="next"], [data-act="back"]');
     if (!b) return;
-    const act = b.dataset.d ?? 'next';
+    const act = b.dataset.d ?? b.dataset.act;
     close();
     if (act === 'next') return doNext(env, a);
+    if (act === 'back') return doBack(env, a);
     if (act === 'ask') return void openAskSheet(env, a.id);
     if (act === 'pick') return void openPickSheet(env, a.id);
     if (act === 'edit') return void openAppSheet(env, a);
@@ -343,6 +349,20 @@ export async function openDetailSheet(env: CareerEnv, appId: string): Promise<vo
       toast(env, `${a.company}：${act === 'rejected' ? '不合格' : act === 'declined' ? '辞退' : '選考中に戻しました'}`);
     }
   });
+}
+
+function backButton(a: Application): string {
+  const p = prevPosition(a);
+  if (!p) return '';
+  const label = live(a) ? `${a.stages[p.stage].name}：${stepsOf(a, p.stage)[p.step].label}` : '選考中';
+  return `<button type="button" class="btn btn-back" data-act="back" data-app="${a.id}"><span>← 戻す</span><small>${esc(label)}</small></button>`;
+}
+
+function doBack(env: CareerEnv, a: Application): void {
+  goBack(a.id);
+  env.rerender();
+  const moved = loadCareer().apps.find((x) => x.id === a.id)!;
+  toast(env, `${a.company}：${statusText(moved)}に戻しました`);
 }
 
 function doNext(env: CareerEnv, a: Application): void {
@@ -478,6 +498,7 @@ export function wireActions(env: CareerEnv, root: HTMLElement): void {
     if (btn.dataset.act === 'add') openAppSheet(env);
     if (!app) return;
     if (btn.dataset.act === 'next') doNext(env, app);
+    if (btn.dataset.act === 'back') doBack(env, app);
     if (btn.dataset.act === 'detail') openDetailSheet(env, app.id);
   });
 }
