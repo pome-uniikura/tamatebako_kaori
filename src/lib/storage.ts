@@ -38,9 +38,15 @@ export interface CertPlan {
 
 /* ---------- 転職活動 ---------- */
 
+/** 段階の種類。種類ごとに細かいステータス（応募待ち → 結果待ち など）が決まる */
+export type StageType = 'docs' | 'webtest' | 'interview' | 'offer' | 'other';
+
 export interface Stage {
   id: string;
   name: string;
+  type?: StageType;
+  /** WEB テストの科目 */
+  certId?: string;
   /** この段階に進んだ日時（ISO） */
   at?: string;
   /** 面接などの予定日時（YYYY-MM-DDTHH:mm）。未定なら undefined */
@@ -58,6 +64,10 @@ export interface Application {
   stages: Stage[];
   /** いまの段階（stages の位置） */
   current: number;
+  /** 段階の中の細かいステータスの位置 */
+  step?: number;
+  /** いまのステータスの期限（YYYY-MM-DD）。自分の番のときに使う */
+  due?: string;
   outcome: Outcome;
   outcomeAt?: string;
   createdAt: string;

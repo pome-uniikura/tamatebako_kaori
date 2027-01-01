@@ -30,8 +30,8 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
 
   <script type="application/json" id="cert-options" set:html={JSON.stringify(certOptions)} />
   <script>
-    import { counts, loadCareer } from '../lib/career';
-    import { agendaHtml, esc, fmtWhen, openAppSheet, openTaskSheet, wireActions, type CareerEnv, type CertOption } from '../lib/career-ui';
+    import { counts, currentStep, isMyTurn, loadCareer } from '../lib/career';
+    import { agendaHtml, appRowHtml, openAppSheet, openTaskSheet, wireActions, type CareerEnv, type CertOption } from '../lib/career-ui';
     import { readJson, studyStreak } from '../lib/progress';
     import { loadProgress } from '../lib/storage';
 
@@ -45,39 +45,23 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
       if (!c.apps.length && !c.tasks.length) {
         root.innerHTML = `<section class="card welcome">
           <h2>まずは応募を登録しましょう</h2>
-          <p class="small muted">社名・部門・役職を入れると、書類 → 一次 → 二次 → 内定 の段階をワンタップで進められます。WEBテストの案内が来たら、応募に「WEBテスト 未受験」を付けると、ここに期限順で出ます。</p>
+          <p class="small muted">社名・部門・役職を入れると、各社のステータス（書類 応募待ち → 書類 結果待ち → WEBテスト 受験待ち …）をワンタップで進められます。あなたがやらないといけないステータスは、ここに赤く表示されます。</p>
           <div class="btn-row"><button type="button" class="btn btn-primary" data-new-app>＋ 応募を追加</button></div>
         </section>`;
       } else {
         const tile = (label: string, value: number, cls = '', href = '') =>
           `<${href ? `a href="${href}"` : 'div'} class="stat ${cls}${href ? ' stat-link' : ''}"><span class="stat-label">${label}</span><span class="stat-value">${value}<small>社</small></span></${href ? 'a' : 'div'}>`;
-        const pendingTests = c.tasks.filter((t) => !t.doneAt && t.kind === 'webtest').length;
-        const pendingOther = c.tasks.filter((t) => !t.doneAt && t.kind !== 'webtest').length;
-        const stages = n.stageCounts.length
-          ? `<p class="small stage-summary"><span class="muted">選考中の内訳</span> ${n.stageCounts.map((s) => `<span class="stage-pill">${esc(s.name)}\u00a0<strong>${s.count}</strong></span>`).join('')}</p>`
-          : '';
-        const pendingLine =
-          pendingTests || pendingOther
-            ? `<p class="small stage-summary"><span class="muted">未対応</span>${pendingTests ? `<span class="status-pill is-webtest">WEBテスト 未受験\u00a0<strong>${pendingTests}</strong></span>` : ''}${pendingOther ? `<span class="status-pill is-reply">回答・提出など\u00a0<strong>${pendingOther}</strong></span>` : ''}</p>`
-            : '';
-        const active = c.apps.filter((a) => a.outcome === 'active' || a.outcome === 'offer');
-        const rows = active
-          .map((a) => {
-            const s = a.stages[a.current];
-            const when = a.outcome === 'active' && s.schedule ? `<span class="small muted nowrap">📅 ${fmtWhen(s.schedule)}</span>` : '';
-            const next = a.stages[a.current + 1];
-            return `<li class="app-row">
-              <a class="app-row-main" href="${base}/career/#app-${a.id}">
-                <span class="app-row-name">${esc(a.company)}</span>
-                <span class="small muted app-row-sub">${[a.dept, a.role].filter(Boolean).map(esc).join(' ・ ')}</span>
-              </a>
-              <span class="app-row-stage"><span class="stage-pill ${a.outcome === 'offer' ? 'is-offer' : ''}">${esc(s.name)}</span>${when}</span>
-              ${a.outcome === 'active' && next ? `<button type="button" class="btn btn-sm" data-act="next" data-app="${a.id}" aria-label="${esc(a.company)}を${esc(next.name)}へ進める">${esc(next.name)}へ</button>` : ''}
-            </li>`;
-          })
-          .join('');
+        const live = c.apps.filter((a) => a.outcome === 'active' || a.outcome === 'offer');
+        // 自分の番の会社を先に
+        const rank = (a: (typeof live)[number]) => (isMyTurn(a) ? 0 : currentStep(a).owner === 'event' ? 1 : 2);
+        live.sort((x, y) => rank(x) - rank(y) || (x.due ?? '9').localeCompare(y.due ?? '9'));
         root.innerHTML = `
           <section aria-label="全体の数字">
+            <div class="turn-stats">
+              <a class="turn turn-me${n.mine ? ' has' : ''}" href="#agenda-title"><span>あなたの番</span><strong>${n.mine}</strong><small>件</small></a>
+              <div class="turn turn-them"><span>先方待ち</span><strong>${n.waiting}</strong><small>社</small></div>
+              <div class="turn turn-event"><span>面接の予定</span><strong>${n.events}</strong><small>社</small></div>
+            </div>
             <div class="stats career-stats">
               ${tile('応募', n.total, '', `${base}/career/#all`)}
               ${tile('選考中', n.active, 'is-active', `${base}/career/`)}
@@ -85,24 +69,22 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
               ${tile('不合格', n.rejected, '', `${base}/career/#closed`)}
               ${tile('辞退', n.declined, '', `${base}/career/#closed`)}
             </div>
-            ${stages}
-            ${pendingLine}
           </section>
 
-          <section class="card" aria-labelledby="agenda-title">
-            <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" data-new-task>＋ WEBテスト</button></div>
-            <p class="small muted agenda-lead">応募に付けた「WEBテスト 未受験」「未回答」などのステータスと、面接の予定を期限順に並べています。</p>
+          <section class="card agenda-card${n.mine ? ' has-mine' : ''}" aria-labelledby="agenda-title">
+            <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" data-new-task>＋ ほかの対応</button></div>
+            <p class="small muted agenda-lead">各社のステータスのうち、あなたの番のもの（赤）と面接の予定を、期限の近い順に並べています。</p>
             ${agendaHtml(env, c, 8)}
           </section>
 
           <section class="card" aria-labelledby="apps-title">
-            <div class="card-head"><h2 id="apps-title">選考中の応募</h2><button type="button" class="btn btn-sm" data-new-app>＋ 応募</button></div>
-            ${rows ? `<ul class="app-rows">${rows}</ul>` : '<p class="small muted">選考中の応募はありません。</p>'}
+            <div class="card-head"><h2 id="apps-title">各社の状況</h2><button type="button" class="btn btn-sm" data-new-app>＋ 応募</button></div>
+            ${live.length ? `<ul class="app-rows">${live.map((a) => appRowHtml(env, a)).join('')}</ul>` : '<p class="small muted">選考中の応募はありません。</p>'}
             <p class="small more"><a href="${base}/career/">すべての応募を見る・編集する →</a></p>
           </section>`;
       }
       root.querySelectorAll('[data-new-app]').forEach((b) => b.addEventListener('click', () => openAppSheet(env)));
-      root.querySelectorAll('[data-new-task]').forEach((b) => b.addEventListener('click', () => openTaskSheet(env, { kind: 'webtest' })));
+      root.querySelectorAll('[data-new-task]').forEach((b) => b.addEventListener('click', () => openTaskSheet(env)));
 
       // WEB テストの学習
       const data = loadProgress();

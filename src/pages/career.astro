@@ -23,7 +23,7 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
   <div id="apps"></div>
 
   <section class="card" id="agenda" aria-labelledby="agenda-title">
-    <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" id="new-task">＋ WEBテスト</button></div>
+    <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" id="new-task">＋ ほかの対応</button></div>
     <div id="agenda-list"></div>
     <details class="done-tasks" id="done-wrap">
       <summary class="small">対応済み</summary>
@@ -33,7 +33,7 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
 
   <script type="application/json" id="cert-options" set:html={JSON.stringify(certOptions)} />
   <script>
-    import { loadCareer } from '../lib/career';
+    import { currentStep, isMyTurn, loadCareer } from '../lib/career';
     import { agendaHtml, appCardHtml, esc, fmtWhen, openAppSheet, openTaskSheet, wireActions, type CareerEnv, type CertOption } from '../lib/career-ui';
     import { readJson } from '../lib/progress';
 
@@ -61,7 +61,9 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
         all: c.apps,
       };
       for (const [k, list] of Object.entries(groups)) document.querySelector(`[data-count="${k}"]`)!.textContent = String(list.length);
-      const list = groups[filter] ?? groups.active;
+      // あなたの番の応募を先に、期限の近い順
+      const rank = (a: (typeof c.apps)[number]) => (isMyTurn(a) ? 0 : currentStep(a).owner === 'event' ? 1 : 2);
+      const list = [...(groups[filter] ?? groups.active)].sort((x, y) => rank(x) - rank(y) || (x.due ?? '9').localeCompare(y.due ?? '9'));
       document.getElementById('apps')!.innerHTML = list.length
         ? list.map((a) => appCardHtml(env, a, c.tasks)).join('')
         : `<p class="card muted small">${c.apps.length ? 'この区分の応募はありません。' : 'まだ応募がありません。「＋ 応募を追加」から登録しましょう。'}</p>`;
@@ -77,7 +79,7 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
     }
 
     document.getElementById('new-app')!.addEventListener('click', () => openAppSheet(env));
-    document.getElementById('new-task')!.addEventListener('click', () => openTaskSheet(env, { kind: 'webtest' }));
+    document.getElementById('new-task')!.addEventListener('click', () => openTaskSheet(env));
     wireActions(env, main);
     render();
     if (startApp) document.getElementById(hash)?.scrollIntoView({ block: 'start' });

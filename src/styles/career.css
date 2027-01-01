@@ -645,3 +645,287 @@
   padding: 4px 0;
 }
 .toast-error { background: var(--danger); }
+
+/* ---------- 誰の番か ---------- */
+.owner {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+  vertical-align: 0.05em;
+}
+.owner-me {
+  background: var(--danger);
+  color: #fff;
+}
+.owner-them {
+  background: var(--surface-2);
+  color: var(--text-muted);
+}
+.owner-event {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.turn-stats {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.turn {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  column-gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: inherit;
+  text-decoration: none;
+}
+.turn span {
+  grid-column: 1 / -1;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.turn strong {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+.turn small {
+  color: var(--text-muted);
+  justify-self: start;
+}
+.turn-me.has {
+  background: var(--danger);
+  border-color: var(--danger);
+}
+.turn-me.has span,
+.turn-me.has strong,
+.turn-me.has small {
+  color: #fff;
+}
+.turn-event strong {
+  color: var(--accent);
+}
+.career-stats {
+  margin-bottom: 14px;
+}
+.agenda-card.has-mine {
+  border: 2px solid var(--danger);
+}
+.agenda-item.is-me {
+  border-left: 4px solid var(--danger);
+  padding-left: 10px;
+  margin-left: -2px;
+}
+.agenda-item.is-event {
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+  margin-left: -2px;
+}
+.agenda-item,
+.agenda-item.is-schedule {
+  grid-template-columns: minmax(0, 1fr);
+}
+.agenda-status {
+  margin: 2px 0 0 !important;
+  font-weight: 600;
+}
+a.plain {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- ステータスの行 ---------- */
+.status-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 6px 0 0;
+}
+.status-text {
+  font: inherit;
+  font-weight: 700;
+  background: none;
+  border: 0;
+  padding: 2px 0;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline dotted var(--border-strong);
+  text-underline-offset: 4px;
+}
+.status-line.is-me .status-text {
+  color: var(--danger);
+}
+.status-when {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  color: var(--text-muted);
+}
+
+/* ---------- 各社のステータスバー ---------- */
+.sbar {
+  display: flex;
+  gap: 4px;
+  width: 100%;
+  margin: 10px 0 2px;
+  padding: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.sbar-stage {
+  flex: 1 1 0;
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+}
+.sbar-segs {
+  display: flex;
+  gap: 2px;
+}
+.seg {
+  flex: 1;
+  height: 8px;
+  border-radius: 3px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.seg.done {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.seg.now {
+  background: var(--text-muted);
+  border-color: var(--text-muted);
+}
+.seg.now.is-me {
+  background: var(--danger);
+  border-color: var(--danger);
+}
+.seg.now.is-event {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.seg.now.is-done {
+  background: var(--success);
+  border-color: var(--success);
+}
+.seg.stopped {
+  background: var(--danger-soft);
+  border-color: var(--danger);
+}
+.app-card.is-offer .seg.done {
+  background: var(--success);
+  border-color: var(--success);
+}
+.sbar-name {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+.sbar-stage.is-now .sbar-name {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* ---------- 応募の行・カード ---------- */
+.app-row {
+  display: block;
+  padding: 12px 0;
+}
+.app-row.is-me {
+  border-left: 4px solid var(--danger);
+  padding-left: 10px;
+  margin-left: -2px;
+}
+.app-row-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+}
+.app-row-btns {
+  margin-top: 8px;
+}
+.app-card.is-me {
+  border-left: 5px solid var(--danger);
+}
+
+/* ---------- 入力シートの追加部品 ---------- */
+.stage-editor li {
+  grid-template-columns: minmax(0, 1fr) 108px 36px;
+}
+.stage-editor select {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+}
+.add-stage-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+[data-start-detail] {
+  display: grid;
+  gap: 12px;
+}
+[data-start-detail] [hidden] {
+  display: none;
+}
+.pick-group {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.pick-group legend {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+.pick-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.pick-row input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+.pick-row span:first-of-type {
+  flex: 1;
+}
+.pick-row:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
