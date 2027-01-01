@@ -20,7 +20,7 @@ let snapshot: CareerData | null = null;
 
 function mutate(fn: (c: CareerData) => void): void {
   update((d) => {
-    snapshot = structuredClone(d.career);
+    snapshot = JSON.parse(JSON.stringify(d.career)) as CareerData;
     fn(d.career);
   });
 }

@@ -23,10 +23,10 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
   <div id="apps"></div>
 
   <section class="card" id="agenda" aria-labelledby="agenda-title">
-    <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" id="new-task">＋ タスク</button></div>
+    <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" id="new-task">＋ WEBテスト</button></div>
     <div id="agenda-list"></div>
     <details class="done-tasks" id="done-wrap">
-      <summary class="small">完了したタスク</summary>
+      <summary class="small">対応済み</summary>
       <ul class="done-list small" id="done-list"></ul>
     </details>
   </section>
@@ -71,13 +71,13 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
       document.getElementById('done-list')!.innerHTML = done
         .map((t) => {
           const app = c.apps.find((a) => a.id === t.appId);
-          return `<li><label class="task-check"><input type="checkbox" checked data-act="task-toggle" data-task="${t.id}" aria-label="「${esc(t.title)}」を未完了に戻す" /></label> ${app ? `${esc(app.company)} ` : ''}${esc(t.title)} <span class="muted nowrap">${fmtWhen(t.doneAt!.slice(0, 10))} 完了</span></li>`;
+          return `<li>${app ? `${esc(app.company)} ` : ''}${esc(t.kind === 'webtest' ? 'WEBテスト' : t.title)} <span class="muted nowrap">${fmtWhen(t.doneAt!.slice(0, 10))}</span> <button type="button" class="link-btn" data-act="task-done" data-task="${t.id}">未対応に戻す</button></li>`;
         })
         .join('');
     }
 
     document.getElementById('new-app')!.addEventListener('click', () => openAppSheet(env));
-    document.getElementById('new-task')!.addEventListener('click', () => openTaskSheet(env));
+    document.getElementById('new-task')!.addEventListener('click', () => openTaskSheet(env, { kind: 'webtest' }));
     wireActions(env, main);
     render();
     if (startApp) document.getElementById(hash)?.scrollIntoView({ block: 'start' });

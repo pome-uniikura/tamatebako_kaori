@@ -45,15 +45,21 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
       if (!c.apps.length && !c.tasks.length) {
         root.innerHTML = `<section class="card welcome">
           <h2>まずは応募を登録しましょう</h2>
-          <p class="small muted">社名・部門・役職を入れると、書類 → 一次 → 二次 → 内定 の段階をワンタップで進められます。段階は応募ごとに追加できます。</p>
-          <div class="btn-row"><button type="button" class="btn btn-primary" data-new-app>＋ 応募を追加</button><button type="button" class="btn" data-new-task>＋ タスクを追加</button></div>
+          <p class="small muted">社名・部門・役職を入れると、書類 → 一次 → 二次 → 内定 の段階をワンタップで進められます。WEBテストの案内が来たら、応募に「WEBテスト 未受験」を付けると、ここに期限順で出ます。</p>
+          <div class="btn-row"><button type="button" class="btn btn-primary" data-new-app>＋ 応募を追加</button></div>
         </section>`;
       } else {
         const tile = (label: string, value: number, cls = '', href = '') =>
           `<${href ? `a href="${href}"` : 'div'} class="stat ${cls}${href ? ' stat-link' : ''}"><span class="stat-label">${label}</span><span class="stat-value">${value}<small>社</small></span></${href ? 'a' : 'div'}>`;
+        const pendingTests = c.tasks.filter((t) => !t.doneAt && t.kind === 'webtest').length;
+        const pendingOther = c.tasks.filter((t) => !t.doneAt && t.kind !== 'webtest').length;
         const stages = n.stageCounts.length
           ? `<p class="small stage-summary"><span class="muted">選考中の内訳</span> ${n.stageCounts.map((s) => `<span class="stage-pill">${esc(s.name)}\u00a0<strong>${s.count}</strong></span>`).join('')}</p>`
           : '';
+        const pendingLine =
+          pendingTests || pendingOther
+            ? `<p class="small stage-summary"><span class="muted">未対応</span>${pendingTests ? `<span class="status-pill is-webtest">WEBテスト 未受験\u00a0<strong>${pendingTests}</strong></span>` : ''}${pendingOther ? `<span class="status-pill is-reply">回答・提出など\u00a0<strong>${pendingOther}</strong></span>` : ''}</p>`
+            : '';
         const active = c.apps.filter((a) => a.outcome === 'active' || a.outcome === 'offer');
         const rows = active
           .map((a) => {
@@ -80,10 +86,12 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
               ${tile('辞退', n.declined, '', `${base}/career/#closed`)}
             </div>
             ${stages}
+            ${pendingLine}
           </section>
 
           <section class="card" aria-labelledby="agenda-title">
-            <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" data-new-task>＋ タスク</button></div>
+            <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" data-new-task>＋ WEBテスト</button></div>
+            <p class="small muted agenda-lead">応募に付けた「WEBテスト 未受験」「未回答」などのステータスと、面接の予定を期限順に並べています。</p>
             ${agendaHtml(env, c, 8)}
           </section>
 
@@ -94,7 +102,7 @@ const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).l
           </section>`;
       }
       root.querySelectorAll('[data-new-app]').forEach((b) => b.addEventListener('click', () => openAppSheet(env)));
-      root.querySelectorAll('[data-new-task]').forEach((b) => b.addEventListener('click', () => openTaskSheet(env)));
+      root.querySelectorAll('[data-new-task]').forEach((b) => b.addEventListener('click', () => openTaskSheet(env, { kind: 'webtest' })));
 
       // WEB テストの学習
       const data = loadProgress();
