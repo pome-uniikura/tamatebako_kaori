@@ -36,6 +36,54 @@ export interface CertPlan {
   passedDate?: string;
 }
 
+/* ---------- 転職活動 ---------- */
+
+export interface Stage {
+  id: string;
+  name: string;
+  /** この段階に進んだ日時（ISO） */
+  at?: string;
+  /** 面接などの予定日時（YYYY-MM-DDTHH:mm）。未定なら undefined */
+  schedule?: string;
+}
+
+export type Outcome = 'active' | 'offer' | 'rejected' | 'declined';
+
+export interface Application {
+  id: string;
+  company: string;
+  dept: string;
+  role: string;
+  note: string;
+  stages: Stage[];
+  /** いまの段階（stages の位置） */
+  current: number;
+  outcome: Outcome;
+  outcomeAt?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type TaskKind = 'webtest' | 'reply' | 'docs' | 'other';
+
+export interface CareerTask {
+  id: string;
+  appId?: string;
+  kind: TaskKind;
+  title: string;
+  /** WEB テストの科目 */
+  certId?: string;
+  /** 期限（YYYY-MM-DD）。未定なら undefined */
+  due?: string;
+  doneAt?: string;
+  createdAt: string;
+}
+
+export interface CareerData {
+  apps: Application[];
+  tasks: CareerTask[];
+}
+
 export interface ProgressData {
   version: number;
   updatedAt: string;
@@ -46,6 +94,8 @@ export interface ProgressData {
   plans: Record<string, CertPlan>;
   /** 日付（YYYY-MM-DD、端末の時刻）→ その日に回答した問題と読了したレッスンの数 */
   activity: Record<string, number>;
+  /** 転職活動の応募とタスク */
+  career: CareerData;
 }
 
 export interface StorageAdapter {
@@ -66,6 +116,7 @@ export function emptyProgress(): ProgressData {
     mocks: [],
     plans: {},
     activity: {},
+    career: { apps: [], tasks: [] },
   };
 }
 
@@ -117,6 +168,10 @@ function normalize(data: Partial<ProgressData>): ProgressData {
     mocks: Array.isArray(data.mocks) ? data.mocks : [],
     plans: data.plans ?? {},
     activity: data.activity ?? {},
+    career: {
+      apps: Array.isArray(data.career?.apps) ? data.career.apps : [],
+      tasks: Array.isArray(data.career?.tasks) ? data.career.tasks : [],
+    },
   };
 }
 
@@ -131,7 +186,7 @@ function countActivity(d: ProgressData): void {
   d.activity[key] = (d.activity[key] ?? 0) + 1;
 }
 
-function update(mutator: (d: ProgressData) => void): ProgressData {
+export function update(mutator: (d: ProgressData) => void): ProgressData {
   const data = loadProgress();
   mutator(data);
   data.updatedAt = new Date().toISOString();

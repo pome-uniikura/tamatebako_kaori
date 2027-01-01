@@ -23,7 +23,7 @@ const settings = {
 
 <Base title={`演習 - ${shortName}`}>
   <nav class="breadcrumb">
-    <a href={url()}>ホーム</a> › <a href={url(`certs/${cert.id}/`)}>{shortName}</a> › 演習
+    <a href={url('study/')}>WEBテスト</a> › <a href={url(`certs/${cert.id}/`)}>{shortName}</a> › 演習
   </nav>
   <div id="quiz"><p class="muted">読み込み中…</p></div>
   <script type="application/json" id="quiz-settings" set:html={JSON.stringify(settings)} />

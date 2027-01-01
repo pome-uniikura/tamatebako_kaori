@@ -20,7 +20,7 @@ const domainNames = Object.fromEntries(cert.domains.map((d) => [d.id, d.name]));
 
 <Base title={shortName}>
   <nav class="breadcrumb" aria-label="現在の位置">
-    <a href={url()}>ホーム</a><span aria-hidden="true">›</span><span>{step.title}</span>
+    <a href={url('study/')}>WEBテスト</a><span aria-hidden="true">›</span><span>{step.title}</span>
   </nav>
 
   <header class="cert-head" style={`--step-color: var(--step-${step.id})`}>

@@ -7,7 +7,7 @@ const certName = (id: string) => (() => { const c = certs.find((x) => x.id === i
 const usedCerts = certs.filter((c) => terms.some((t) => t.certs.includes(c.id)));
 ---
 
-<Base title="用語集" nav="glossary">
+<Base title="用語集" nav="study">
   <h1>用語集</h1>
   <p class="muted intro">{terms.length} 語。テストや科目をまたいで検索できます。</p>
   <div class="filters" role="search">

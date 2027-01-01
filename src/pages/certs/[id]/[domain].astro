@@ -43,7 +43,7 @@ const otherHours = study.otherMinutes ? Math.round(study.otherMinutes / 30) / 2 
   <div class="layout" style={`--step-color: var(--step-${step.id})`}>
     <div class="main-col">
       <nav class="breadcrumb" aria-label="現在の位置">
-        <a href={url()}>ホーム</a><span aria-hidden="true">›</span><a href={url(`certs/${cert.id}/`)}>{shortName}</a>
+        <a href={url('study/')}>WEBテスト</a><span aria-hidden="true">›</span><a href={url(`certs/${cert.id}/`)}>{shortName}</a>
       </nav>
 
       <header class="lesson-head">
