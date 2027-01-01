@@ -10,7 +10,7 @@ const names = Object.fromEntries([
 
 <Base title="記録と設定" nav="settings">
   <h1>記録と設定</h1>
-  <p class="muted">学習記録と応募・タスクの記録は、このブラウザの中だけに保存されています（外部には送りません）。別の端末やブラウザで続けるときは、書き出したファイルを読み込んでください。</p>
+  <p class="muted">学習記録と応募の記録は、このブラウザの中だけに保存されています（外部には送りません）。別の端末やブラウザで続けるときは、書き出したファイルを読み込んでください。</p>
 
   <section class="card" aria-labelledby="display-title">
     <h2 id="display-title">表示</h2>
@@ -132,7 +132,7 @@ const names = Object.fromEntries([
 
   <section class="card danger-zone" aria-labelledby="reset-title">
     <h2 id="reset-title">記録の削除</h2>
-    <p class="small muted">学習記録と、応募・タスクの記録をすべて消します。元に戻せないので、先に書き出しておくことをおすすめします。</p>
+    <p class="small muted">学習記録と、応募の記録をすべて消します。元に戻せないので、先に書き出しておくことをおすすめします。</p>
     <button class="btn btn-danger" type="button" id="reset">すべての記録を削除</button>
   </section>
 
@@ -208,7 +208,6 @@ const names = Object.fromEntries([
         tile('本番形式', d.mocks.length, '回'),
         tile('連続学習', streak, '日'),
         tile('応募', d.career.apps.length, '社'),
-        tile('タスク', d.career.tasks.filter((t) => !t.doneAt).length, '件'),
       ].join('');
       document.getElementById('updated')!.textContent = `最終更新: ${new Date(d.updatedAt).toLocaleString('ja-JP')}`;
       const mocks = d.mocks.slice().reverse();

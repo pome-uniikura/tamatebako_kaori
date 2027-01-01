@@ -24,10 +24,8 @@ const icons = {
 };
 
 const navItems = [
-  { key: 'home', label: 'ホーム', short: 'ホーム', href: url() },
-  { key: 'career', label: '応募', short: '応募', href: url('career/') },
-  { key: 'study', label: 'WEBテスト', short: '学習', href: url('study/') },
-  { key: 'review', label: '復習', short: '復習', href: url('review/') },
+  { key: 'home', label: '転職', short: '転職', href: url() },
+  { key: 'study', label: 'WEBテスト', short: 'WEBテスト', href: url('study/') },
   { key: 'settings', label: '記録と設定', short: '設定', href: url('settings/') },
 ] as const;
 ---
@@ -105,7 +103,7 @@ const navItems = [
                   <span class="nav-long">{item.label}</span>
                   <span class="nav-short">{item.short}</span>
                 </span>
-                {item.key === 'review' && <span class="badge-count" data-review-count aria-label="復習待ちの問題数" />}
+                {item.key === 'study' && <span class="badge-count" data-review-count aria-label="復習待ちの問題数" />}
               </a>
             ))
           }

@@ -3,126 +3,85 @@ import Base from '../layouts/Base.astro';
 import { certs, displayName, getQuestions, url } from '../lib/data';
 import '../styles/career.css';
 
-// WEB テストのタスクで選べる科目（問題のある科目。「はじめに」は除く）
+// WEB テストで選べる科目（問題のある科目。「はじめに」は除く）
 const certOptions = certs.filter((c) => c.id !== 'guide' && getQuestions(c.id).length > 0).map((c) => ({ id: c.id, name: displayName(c) }));
 ---
 
-<Base title="転職ダッシュボード" nav="home">
-  <header class="page-head">
-    <h1>転職ダッシュボード</h1>
-    <p class="small muted">応募の状況と、期限のあるやることをまとめて見られます。記録はこの端末の中だけに保存されます。</p>
-  </header>
-
+<Base title="転職" nav="home">
   <div id="dash"><p class="muted">読み込み中…</p></div>
 
-  <section class="card study-entry" aria-labelledby="study-title">
-    <div class="study-entry-head">
-      <h2 id="study-title">WEBテスト対策</h2>
-      <a class="btn btn-primary" href={url('study/')}>学習する</a>
-    </div>
-    <p class="small muted">玉手箱・TG-WEB の練習問題と本番形式。</p>
-    <div class="stats study-stats">
-      <div class="stat"><span class="stat-label">今日の学習</span><span class="stat-value"><span id="today-count">0</span><small>件</small></span></div>
-      <div class="stat"><span class="stat-label">連続学習</span><span class="stat-value"><span id="streak">0</span><small>日</small></span></div>
-      <a class="stat stat-link" href={url('review/')}><span class="stat-label">復習待ち</span><span class="stat-value"><span id="review-total">0</span><small>問</small></span></a>
-    </div>
-  </section>
+  <a class="study-link" href={url('study/')}>
+    <span><strong>WEBテスト対策</strong><span class="small muted" id="study-line"></span></span>
+    <span aria-hidden="true">›</span>
+  </a>
 
   <script type="application/json" id="cert-options" set:html={JSON.stringify(certOptions)} />
   <script>
     import { counts, currentStep, isMyTurn, loadCareer } from '../lib/career';
-    import { agendaHtml, appRowHtml, openAppSheet, openTaskSheet, wireActions, type CareerEnv, type CertOption } from '../lib/career-ui';
+    import { openDetailSheet, rowHtml, wireActions, type CareerEnv, type CertOption } from '../lib/career-ui';
     import { readJson, studyStreak } from '../lib/progress';
     import { loadProgress } from '../lib/storage';
+    import type { Application } from '../lib/storage';
 
     const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     const root = document.getElementById('dash')!;
     const env: CareerEnv = { base, certs: readJson<CertOption[]>('cert-options'), rerender: render };
 
+    // あなたの番 → 面接の予定 → 先方待ち、それぞれ期限・日時の近い順
+    const rank = (a: Application) => (isMyTurn(a) ? 0 : currentStep(a).owner === 'event' ? 1 : 2);
+    const when = (a: Application) => (isMyTurn(a) ? a.due : a.stages[a.current]?.schedule) ?? '9';
+
     function render() {
       const c = loadCareer();
       const n = counts(c);
-      if (!c.apps.length && !c.tasks.length) {
-        root.innerHTML = `<section class="card welcome">
-          <h2>まずは応募を登録しましょう</h2>
-          <p class="small muted">社名・部門・役職を入れると、各社のステータス（書類 応募待ち → 書類 結果待ち → WEBテスト 受験待ち …）をワンタップで進められます。あなたがやらないといけないステータスは、ここに赤く表示されます。</p>
-          <div class="btn-row"><button type="button" class="btn btn-primary" data-new-app>＋ 応募を追加</button></div>
-        </section>`;
-      } else {
-        const tile = (label: string, value: number, cls = '', href = '') =>
-          `<${href ? `a href="${href}"` : 'div'} class="stat ${cls}${href ? ' stat-link' : ''}"><span class="stat-label">${label}</span><span class="stat-value">${value}<small>社</small></span></${href ? 'a' : 'div'}>`;
-        const live = c.apps.filter((a) => a.outcome === 'active' || a.outcome === 'offer');
-        // 自分の番の会社を先に
-        const rank = (a: (typeof live)[number]) => (isMyTurn(a) ? 0 : currentStep(a).owner === 'event' ? 1 : 2);
-        live.sort((x, y) => rank(x) - rank(y) || (x.due ?? '9').localeCompare(y.due ?? '9'));
-        root.innerHTML = `
-          <section aria-label="全体の数字">
-            <div class="turn-stats">
-              <a class="turn turn-me${n.mine ? ' has' : ''}" href="#agenda-title"><span>あなたの番</span><strong>${n.mine}</strong><small>件</small></a>
-              <div class="turn turn-them"><span>先方待ち</span><strong>${n.waiting}</strong><small>社</small></div>
-              <div class="turn turn-event"><span>面接の予定</span><strong>${n.events}</strong><small>社</small></div>
-            </div>
-            <div class="stats career-stats">
-              ${tile('応募', n.total, '', `${base}/career/#all`)}
-              ${tile('選考中', n.active, 'is-active', `${base}/career/`)}
-              ${tile('内定', n.offer, 'is-offer', `${base}/career/#offer`)}
-              ${tile('不合格', n.rejected, '', `${base}/career/#closed`)}
-              ${tile('辞退', n.declined, '', `${base}/career/#closed`)}
-            </div>
-          </section>
+      const open = c.apps.filter((a) => a.outcome === 'active' || a.outcome === 'offer').sort((x, y) => rank(x) - rank(y) || when(x).localeCompare(when(y)));
+      const closed = c.apps.filter((a) => a.outcome === 'rejected' || a.outcome === 'declined');
+      const mine = open.filter(isMyTurn).length;
+      root.innerHTML = c.apps.length
+        ? `<p class="summary-line"><span class="sum-me${mine ? ' has' : ''}">あなたの番 <strong>${mine}</strong>件</span><span class="muted">先方待ち ${n.waiting}</span><span class="muted">面接 ${n.events}</span></p>
+           <ul class="co-list">${open.map(rowHtml).join('') || '<li class="muted small co-empty">選考中の会社はありません</li>'}</ul>
+           <button type="button" class="btn btn-block add-btn" data-act="add">＋ 応募を追加</button>
+           ${
+             closed.length
+               ? `<details class="closed"><summary class="small">終了した応募（${closed.length}）</summary><ul class="co-list">${closed.map(rowHtml).join('')}</ul></details>`
+               : ''
+           }
+           <p class="small muted totals">応募 ${n.total} ・ 選考中 ${n.active} ・ 内定 ${n.offer} ・ 不合格 ${n.rejected} ・ 辞退 ${n.declined}</p>`
+        : `<div class="card welcome">
+             <h1>転職の状況</h1>
+             <p class="small muted">応募した会社を追加すると、各社のステータス（書類 応募待ち → 結果待ち → WEBテスト 受験待ち …）をボタン 1 つで進められます。あなたがやることは赤で表示します。</p>
+             <button type="button" class="btn btn-primary btn-block" data-act="add">＋ 応募を追加</button>
+           </div>`;
 
-          <section class="card agenda-card${n.mine ? ' has-mine' : ''}" aria-labelledby="agenda-title">
-            <div class="card-head"><h2 id="agenda-title">やること</h2><button type="button" class="btn btn-sm" data-new-task>＋ ほかの対応</button></div>
-            <p class="small muted agenda-lead">各社のステータスのうち、あなたの番のもの（赤）と面接の予定を、期限の近い順に並べています。</p>
-            ${agendaHtml(env, c, 8)}
-          </section>
-
-          <section class="card" aria-labelledby="apps-title">
-            <div class="card-head"><h2 id="apps-title">各社の状況</h2><button type="button" class="btn btn-sm" data-new-app>＋ 応募</button></div>
-            ${live.length ? `<ul class="app-rows">${live.map((a) => appRowHtml(env, a)).join('')}</ul>` : '<p class="small muted">選考中の応募はありません。</p>'}
-            <p class="small more"><a href="${base}/career/">すべての応募を見る・編集する →</a></p>
-          </section>`;
-      }
-      root.querySelectorAll('[data-new-app]').forEach((b) => b.addEventListener('click', () => openAppSheet(env)));
-      root.querySelectorAll('[data-new-task]').forEach((b) => b.addEventListener('click', () => openTaskSheet(env)));
-
-      // WEB テストの学習
       const data = loadProgress();
       const { streak, today } = studyStreak(data.activity);
-      document.getElementById('today-count')!.textContent = String(today);
-      document.getElementById('streak')!.textContent = String(streak);
-      document.getElementById('review-total')!.textContent = String(Object.values(data.questions).filter((q) => q.inReview).length);
+      const review = Object.values(data.questions).filter((q) => q.inReview).length;
+      document.getElementById('study-line')!.textContent = ` 今日 ${today} 件 ・ 連続 ${streak} 日${review ? ` ・ 復習 ${review} 問` : ''}`;
     }
 
-    wireActions(env, root);
+    wireActions(env, document.getElementById('main')!);
     render();
+    // 古いリンク（#app-...）で開いたら、その会社の詳細を開く
+    const m = /^#app-(.+)$/.exec(location.hash);
+    if (m) openDetailSheet(env, m[1]);
   </script>
 </Base>
 
 <style>
-  .page-head {
-    margin-bottom: 16px;
-  }
-  .page-head p {
-    margin: 0;
-  }
-  .study-entry {
-    margin-top: 16px;
-  }
-  .study-entry-head {
+  .study-link {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    margin-top: 24px;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: inherit;
+    text-decoration: none;
   }
-  .study-entry-head h2 {
-    margin: 0;
-    font-size: 1.1rem;
-  }
-  .study-entry p {
-    margin: 4px 0 12px;
-  }
-  .study-stats {
-    grid-template-columns: repeat(3, 1fr);
+  .study-link > span:first-child {
+    display: grid;
   }
 </style>

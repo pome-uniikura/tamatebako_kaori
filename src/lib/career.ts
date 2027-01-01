@@ -358,7 +358,7 @@ export function counts(c: CareerData) {
     offer: by('offer'),
     rejected: by('rejected'),
     declined: by('declined'),
-    mine: live.filter((a) => currentStep(a).owner === 'me').length + c.tasks.filter((t) => !t.doneAt).length,
+    mine: live.filter((a) => currentStep(a).owner === 'me').length,
     waiting: live.filter((a) => currentStep(a).owner === 'them').length,
     events: live.filter((a) => currentStep(a).owner === 'event').length,
   };
